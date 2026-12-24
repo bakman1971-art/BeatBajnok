@@ -1,0 +1,6 @@
+{
+  "name": "Csak egy dal kell, s egy jó barát...",
+  "description": "Hitster-szerű, pass-and-play zenei idővonal-játék magyar és nemzetközi slágerekkel, taktikai zsetonokkal és szpojlervédelemmel.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

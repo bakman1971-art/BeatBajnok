@@ -1,0 +1,7127 @@
+[
+  {
+    "id": "int_001",
+    "title": "Yesterday",
+    "artist": "The Beatles",
+    "year": 1965,
+    "decade": 1960,
+    "tags": [
+      "international",
+      "pop",
+      "classic"
+    ],
+    "audioRef": "The Beatles Yesterday",
+    "hint": "Egy szál akusztikus gitár és vonósnégyes."
+  },
+  {
+    "id": "int_002",
+    "title": "Hey Jude",
+    "artist": "The Beatles",
+    "year": 1968,
+    "decade": 1960,
+    "tags": [
+      "international",
+      "rock",
+      "classic",
+      "karaoke"
+    ],
+    "audioRef": "The Beatles Hey Jude",
+    "hint": "Zongorás kezdet, hosszú na-na-na finálé."
+  },
+  {
+    "id": "int_003",
+    "title": "Let It Be",
+    "artist": "The Beatles",
+    "year": 1970,
+    "decade": 1970,
+    "tags": [
+      "international",
+      "rock",
+      "classic",
+      "karaoke"
+    ],
+    "audioRef": "The Beatles Let It Be",
+    "hint": "Megnyugtató zongoraakkordok és gospel-hangulat."
+  },
+  {
+    "id": "int_004",
+    "title": "Help!",
+    "artist": "The Beatles",
+    "year": 1965,
+    "decade": 1960,
+    "tags": [
+      "international",
+      "rock",
+      "classic"
+    ],
+    "audioRef": "The Beatles Help",
+    "hint": "Segélykérő kórus az első másodperctől."
+  },
+  {
+    "id": "int_005",
+    "title": "Come Together",
+    "artist": "The Beatles",
+    "year": 1969,
+    "decade": 1960,
+    "tags": [
+      "international",
+      "rock",
+      "classic"
+    ],
+    "audioRef": "The Beatles Come Together",
+    "hint": "Suttogott dob-basszus bevezető."
+  },
+  {
+    "id": "int_006",
+    "title": "(I Can't Get No) Satisfaction",
+    "artist": "The Rolling Stones",
+    "year": 1965,
+    "decade": 1960,
+    "tags": [
+      "international",
+      "rock",
+      "classic"
+    ],
+    "audioRef": "The Rolling Stones Satisfaction",
+    "hint": "Torzított háromhangos gitárriff."
+  },
+  {
+    "id": "int_007",
+    "title": "Paint It Black",
+    "artist": "The Rolling Stones",
+    "year": 1966,
+    "decade": 1960,
+    "tags": [
+      "international",
+      "rock",
+      "classic"
+    ],
+    "audioRef": "The Rolling Stones Paint It Black",
+    "hint": "Egzotikus szitár-dallam és sötét lendület."
+  },
+  {
+    "id": "int_008",
+    "title": "Sympathy for the Devil",
+    "artist": "The Rolling Stones",
+    "year": 1968,
+    "decade": 1960,
+    "tags": [
+      "international",
+      "rock",
+      "classic"
+    ],
+    "audioRef": "The Rolling Stones Sympathy for the Devil",
+    "hint": "Törzsi ütősök és hipnotikus zongora."
+  },
+  {
+    "id": "int_009",
+    "title": "Respect",
+    "artist": "Aretha Franklin",
+    "year": 1967,
+    "decade": 1960,
+    "tags": [
+      "international",
+      "soul",
+      "classic"
+    ],
+    "audioRef": "Aretha Franklin Respect",
+    "hint": "Soul-himnusz lendületes fúvósokkal és betűzéssel."
+  },
+  {
+    "id": "int_010",
+    "title": "I Say a Little Prayer",
+    "artist": "Aretha Franklin",
+    "year": 1968,
+    "decade": 1960,
+    "tags": [
+      "international",
+      "soul",
+      "classic"
+    ],
+    "audioRef": "Aretha Franklin I Say a Little Prayer",
+    "hint": "Lágy vokálok és örömteli tempóváltás."
+  },
+  {
+    "id": "int_011",
+    "title": "Stand by Me",
+    "artist": "Ben E. King",
+    "year": 1961,
+    "decade": 1960,
+    "tags": [
+      "international",
+      "soul",
+      "classic",
+      "karaoke"
+    ],
+    "audioRef": "Ben E. King Stand by Me",
+    "hint": "Halhatatlan, sétáló basszusvonal."
+  },
+  {
+    "id": "int_012",
+    "title": "My Girl",
+    "artist": "The Temptations",
+    "year": 1964,
+    "decade": 1960,
+    "tags": [
+      "international",
+      "soul",
+      "classic"
+    ],
+    "audioRef": "The Temptations My Girl",
+    "hint": "Napsütötte Motown-basszus és gitár."
+  },
+  {
+    "id": "int_013",
+    "title": "Ain't No Mountain High Enough",
+    "artist": "Marvin Gaye & Tammi Terrell",
+    "year": 1967,
+    "decade": 1960,
+    "tags": [
+      "international",
+      "soul",
+      "classic"
+    ],
+    "audioRef": "Marvin Gaye Ain't No Mountain High Enough",
+    "hint": "Örömteli soul-duett fúvósokkal."
+  },
+  {
+    "id": "int_014",
+    "title": "I Heard It Through the Grapevine",
+    "artist": "Marvin Gaye",
+    "year": 1968,
+    "decade": 1960,
+    "tags": [
+      "international",
+      "soul",
+      "classic"
+    ],
+    "audioRef": "Marvin Gaye I Heard It Through the Grapevine",
+    "hint": "Feszült tamburin és mély basszus."
+  },
+  {
+    "id": "int_015",
+    "title": "What a Wonderful World",
+    "artist": "Louis Armstrong",
+    "year": 1967,
+    "decade": 1960,
+    "tags": [
+      "international",
+      "jazz",
+      "classic"
+    ],
+    "audioRef": "Louis Armstrong What a Wonderful World",
+    "hint": "Rekedtes, meleg hang és lágy vonósok."
+  },
+  {
+    "id": "int_016",
+    "title": "Can't Help Falling in Love",
+    "artist": "Elvis Presley",
+    "year": 1961,
+    "decade": 1960,
+    "tags": [
+      "international",
+      "pop",
+      "classic"
+    ],
+    "audioRef": "Elvis Presley Can't Help Falling in Love",
+    "hint": "Édes, lassú keringős ballada."
+  },
+  {
+    "id": "int_017",
+    "title": "Suspicious Minds",
+    "artist": "Elvis Presley",
+    "year": 1969,
+    "decade": 1960,
+    "tags": [
+      "international",
+      "rock",
+      "classic"
+    ],
+    "audioRef": "Elvis Presley Suspicious Minds",
+    "hint": "Csillogó gitárbevezető és drámai refrén."
+  },
+  {
+    "id": "int_018",
+    "title": "Good Vibrations",
+    "artist": "The Beach Boys",
+    "year": 1966,
+    "decade": 1960,
+    "tags": [
+      "international",
+      "pop",
+      "classic"
+    ],
+    "audioRef": "The Beach Boys Good Vibrations",
+    "hint": "Teremin-hang és gazdag harmóniák."
+  },
+  {
+    "id": "int_019",
+    "title": "Mrs. Robinson",
+    "artist": "Simon & Garfunkel",
+    "year": 1968,
+    "decade": 1960,
+    "tags": [
+      "international",
+      "folk",
+      "movie"
+    ],
+    "audioRef": "Simon & Garfunkel Mrs Robinson",
+    "hint": "Akusztikus gitár és di-di-di dúdolás."
+  },
+  {
+    "id": "int_020",
+    "title": "The Sound of Silence",
+    "artist": "Simon & Garfunkel",
+    "year": 1965,
+    "decade": 1960,
+    "tags": [
+      "international",
+      "folk",
+      "classic"
+    ],
+    "audioRef": "Simon & Garfunkel The Sound of Silence",
+    "hint": "Finom, ikervokálos bevezető."
+  },
+  {
+    "id": "int_021",
+    "title": "Light My Fire",
+    "artist": "The Doors",
+    "year": 1967,
+    "decade": 1960,
+    "tags": [
+      "international",
+      "rock",
+      "classic"
+    ],
+    "audioRef": "The Doors Light My Fire",
+    "hint": "Ikonikus, pszichedelikus orgona-riff."
+  },
+  {
+    "id": "int_022",
+    "title": "Purple Haze",
+    "artist": "Jimi Hendrix",
+    "year": 1967,
+    "decade": 1960,
+    "tags": [
+      "international",
+      "rock",
+      "classic"
+    ],
+    "audioRef": "Jimi Hendrix Purple Haze",
+    "hint": "Nyers, kísérletező elektromos gitár."
+  },
+  {
+    "id": "int_023",
+    "title": "Fortunate Son",
+    "artist": "Creedence Clearwater Revival",
+    "year": 1969,
+    "decade": 1960,
+    "tags": [
+      "international",
+      "rock",
+      "movie"
+    ],
+    "audioRef": "Creedence Clearwater Revival Fortunate Son",
+    "hint": "Pörgős, lázadó gitár-bevezető."
+  },
+  {
+    "id": "int_024",
+    "title": "Brown Eyed Girl",
+    "artist": "Van Morrison",
+    "year": 1967,
+    "decade": 1960,
+    "tags": [
+      "international",
+      "rock",
+      "classic"
+    ],
+    "audioRef": "Van Morrison Brown Eyed Girl",
+    "hint": "Vidám, csengő elektromos gitár."
+  },
+  {
+    "id": "int_025",
+    "title": "Sweet Caroline",
+    "artist": "Neil Diamond",
+    "year": 1969,
+    "decade": 1960,
+    "tags": [
+      "international",
+      "pop",
+      "karaoke"
+    ],
+    "audioRef": "Neil Diamond Sweet Caroline",
+    "hint": "Stadionokban skandált fúvós refrén."
+  },
+  {
+    "id": "int_026",
+    "title": "Space Oddity",
+    "artist": "David Bowie",
+    "year": 1969,
+    "decade": 1960,
+    "tags": [
+      "international",
+      "rock",
+      "classic"
+    ],
+    "audioRef": "David Bowie Space Oddity",
+    "hint": "Visszaszámlálás az űrbe akusztikus gitárral."
+  },
+  {
+    "id": "int_027",
+    "title": "Bohemian Rhapsody",
+    "artist": "Queen",
+    "year": 1975,
+    "decade": 1970,
+    "tags": [
+      "international",
+      "rock",
+      "classic",
+      "karaoke"
+    ],
+    "audioRef": "Queen Bohemian Rhapsody",
+    "hint": "Operai többtételes rockeposz."
+  },
+  {
+    "id": "int_028",
+    "title": "We Will Rock You",
+    "artist": "Queen",
+    "year": 1977,
+    "decade": 1970,
+    "tags": [
+      "international",
+      "rock",
+      "classic",
+      "karaoke"
+    ],
+    "audioRef": "Queen We Will Rock You",
+    "hint": "Két lábdobogás és egy taps."
+  },
+  {
+    "id": "int_029",
+    "title": "We Are the Champions",
+    "artist": "Queen",
+    "year": 1977,
+    "decade": 1970,
+    "tags": [
+      "international",
+      "rock",
+      "classic",
+      "karaoke"
+    ],
+    "audioRef": "Queen We Are the Champions",
+    "hint": "Zongorás győzelmi himnusz."
+  },
+  {
+    "id": "int_030",
+    "title": "Don't Stop Me Now",
+    "artist": "Queen",
+    "year": 1978,
+    "decade": 1970,
+    "tags": [
+      "international",
+      "rock",
+      "classic",
+      "karaoke"
+    ],
+    "audioRef": "Queen Don't Stop Me Now",
+    "hint": "Megállíthatatlan, vidám zongorás-rock energia."
+  },
+  {
+    "id": "int_031",
+    "title": "Dancing Queen",
+    "artist": "ABBA",
+    "year": 1976,
+    "decade": 1970,
+    "tags": [
+      "international",
+      "disco",
+      "pop",
+      "karaoke"
+    ],
+    "audioRef": "ABBA Dancing Queen",
+    "hint": "Csillogó zongoracsúszás a táncparketten."
+  },
+  {
+    "id": "int_032",
+    "title": "Mamma Mia",
+    "artist": "ABBA",
+    "year": 1975,
+    "decade": 1970,
+    "tags": [
+      "international",
+      "disco",
+      "pop",
+      "karaoke"
+    ],
+    "audioRef": "ABBA Mamma Mia",
+    "hint": "Marimba-riff és pattogó popdallam."
+  },
+  {
+    "id": "int_033",
+    "title": "Gimme! Gimme! Gimme!",
+    "artist": "ABBA",
+    "year": 1979,
+    "decade": 1970,
+    "tags": [
+      "international",
+      "disco",
+      "pop"
+    ],
+    "audioRef": "ABBA Gimme Gimme Gimme",
+    "hint": "Különleges, csengő szintetizátor-motívum."
+  },
+  {
+    "id": "int_034",
+    "title": "Waterloo",
+    "artist": "ABBA",
+    "year": 1974,
+    "decade": 1970,
+    "tags": [
+      "international",
+      "pop",
+      "disco"
+    ],
+    "audioRef": "ABBA Waterloo",
+    "hint": "Eurovíziós győztes pörgős zongorával."
+  },
+  {
+    "id": "int_035",
+    "title": "Stayin' Alive",
+    "artist": "Bee Gees",
+    "year": 1977,
+    "decade": 1970,
+    "tags": [
+      "international",
+      "disco",
+      "movie"
+    ],
+    "audioRef": "Bee Gees Stayin Alive",
+    "hint": "Sétáló diszkóritmus egy legendás filmből."
+  },
+  {
+    "id": "int_036",
+    "title": "Night Fever",
+    "artist": "Bee Gees",
+    "year": 1977,
+    "decade": 1970,
+    "tags": [
+      "international",
+      "disco",
+      "movie"
+    ],
+    "audioRef": "Bee Gees Night Fever",
+    "hint": "Selymes falzett és hetvenes évekbeli diszkó."
+  },
+  {
+    "id": "int_037",
+    "title": "Hotel California",
+    "artist": "Eagles",
+    "year": 1976,
+    "decade": 1970,
+    "tags": [
+      "international",
+      "rock",
+      "classic"
+    ],
+    "audioRef": "Eagles Hotel California",
+    "hint": "Tizenkét húros akusztikus gitárbevezető."
+  },
+  {
+    "id": "int_038",
+    "title": "Imagine",
+    "artist": "John Lennon",
+    "year": 1971,
+    "decade": 1970,
+    "tags": [
+      "international",
+      "pop",
+      "classic"
+    ],
+    "audioRef": "John Lennon Imagine",
+    "hint": "Minimalista fehér zongoraakkordok."
+  },
+  {
+    "id": "int_039",
+    "title": "I Will Survive",
+    "artist": "Gloria Gaynor",
+    "year": 1978,
+    "decade": 1970,
+    "tags": [
+      "international",
+      "disco",
+      "karaoke"
+    ],
+    "audioRef": "Gloria Gaynor I Will Survive",
+    "hint": "Drámai bevezető után felszabadító diszkótempó."
+  },
+  {
+    "id": "int_040",
+    "title": "Highway to Hell",
+    "artist": "AC/DC",
+    "year": 1979,
+    "decade": 1970,
+    "tags": [
+      "international",
+      "rock",
+      "classic"
+    ],
+    "audioRef": "AC DC Highway to Hell",
+    "hint": "Három száraz gitárakkord, azonnal beindítja a rockot."
+  },
+  {
+    "id": "int_041",
+    "title": "Stairway to Heaven",
+    "artist": "Led Zeppelin",
+    "year": 1971,
+    "decade": 1970,
+    "tags": [
+      "international",
+      "rock",
+      "classic"
+    ],
+    "audioRef": "Led Zeppelin Stairway to Heaven",
+    "hint": "Ikonikus akusztikus gitárpengetés."
+  },
+  {
+    "id": "int_042",
+    "title": "Another Brick in the Wall, Pt. 2",
+    "artist": "Pink Floyd",
+    "year": 1979,
+    "decade": 1970,
+    "tags": [
+      "international",
+      "rock",
+      "classic"
+    ],
+    "audioRef": "Pink Floyd Another Brick in the Wall",
+    "hint": "Funkos basszus és gyermekkórus."
+  },
+  {
+    "id": "int_043",
+    "title": "Wish You Were Here",
+    "artist": "Pink Floyd",
+    "year": 1975,
+    "decade": 1970,
+    "tags": [
+      "international",
+      "rock",
+      "classic"
+    ],
+    "audioRef": "Pink Floyd Wish You Were Here",
+    "hint": "Rádiós recsegés után akusztikus gitárszóló."
+  },
+  {
+    "id": "int_044",
+    "title": "Dreams",
+    "artist": "Fleetwood Mac",
+    "year": 1977,
+    "decade": 1970,
+    "tags": [
+      "international",
+      "rock",
+      "pop"
+    ],
+    "audioRef": "Fleetwood Mac Dreams",
+    "hint": "Hipnotikus, lágy dob-basszus lüktetés."
+  },
+  {
+    "id": "int_045",
+    "title": "Go Your Own Way",
+    "artist": "Fleetwood Mac",
+    "year": 1976,
+    "decade": 1970,
+    "tags": [
+      "international",
+      "rock",
+      "classic"
+    ],
+    "audioRef": "Fleetwood Mac Go Your Own Way",
+    "hint": "Pörgős, csengő gitárok és energikus refrén."
+  },
+  {
+    "id": "int_046",
+    "title": "Superstition",
+    "artist": "Stevie Wonder",
+    "year": 1972,
+    "decade": 1970,
+    "tags": [
+      "international",
+      "funk",
+      "soul"
+    ],
+    "audioRef": "Stevie Wonder Superstition",
+    "hint": "Táncolható clavinet-riff és fúvósok."
+  },
+  {
+    "id": "int_047",
+    "title": "Isn't She Lovely",
+    "artist": "Stevie Wonder",
+    "year": 1976,
+    "decade": 1970,
+    "tags": [
+      "international",
+      "soul",
+      "pop"
+    ],
+    "audioRef": "Stevie Wonder Isn't She Lovely",
+    "hint": "Szájharmonika és derűs lüktetés."
+  },
+  {
+    "id": "int_048",
+    "title": "Y.M.C.A.",
+    "artist": "Village People",
+    "year": 1978,
+    "decade": 1970,
+    "tags": [
+      "international",
+      "disco",
+      "karaoke"
+    ],
+    "audioRef": "Village People YMCA",
+    "hint": "Betűformálós örökzöld bulisláger."
+  },
+  {
+    "id": "int_049",
+    "title": "September",
+    "artist": "Earth, Wind & Fire",
+    "year": 1978,
+    "decade": 1970,
+    "tags": [
+      "international",
+      "funk",
+      "disco",
+      "karaoke"
+    ],
+    "audioRef": "Earth Wind and Fire September",
+    "hint": "Felhőtlen fúvósok és őszi dátum."
+  },
+  {
+    "id": "int_050",
+    "title": "Le Freak",
+    "artist": "Chic",
+    "year": 1978,
+    "decade": 1970,
+    "tags": [
+      "international",
+      "disco",
+      "funk"
+    ],
+    "audioRef": "Chic Le Freak",
+    "hint": "Tiszta, pattogó diszkó-ritmusgitár."
+  },
+  {
+    "id": "int_051",
+    "title": "Daddy Cool",
+    "artist": "Boney M.",
+    "year": 1976,
+    "decade": 1970,
+    "tags": [
+      "international",
+      "disco",
+      "retro"
+    ],
+    "audioRef": "Boney M Daddy Cool",
+    "hint": "Ikonikus basszus-dobogás és mély narráció."
+  },
+  {
+    "id": "int_052",
+    "title": "Rasputin",
+    "artist": "Boney M.",
+    "year": 1978,
+    "decade": 1970,
+    "tags": [
+      "international",
+      "disco",
+      "karaoke"
+    ],
+    "audioRef": "Boney M Rasputin",
+    "hint": "Oroszos dallam pörgős diszkótempóban."
+  },
+  {
+    "id": "int_053",
+    "title": "No Woman, No Cry",
+    "artist": "Bob Marley",
+    "year": 1974,
+    "decade": 1970,
+    "tags": [
+      "international",
+      "reggae",
+      "classic"
+    ],
+    "audioRef": "Bob Marley No Woman No Cry",
+    "hint": "Meleg, nyugodt reggae-orgona."
+  },
+  {
+    "id": "int_054",
+    "title": "Piano Man",
+    "artist": "Billy Joel",
+    "year": 1973,
+    "decade": 1970,
+    "tags": [
+      "international",
+      "pop",
+      "karaoke"
+    ],
+    "audioRef": "Billy Joel Piano Man",
+    "hint": "Bárzongora és szájharmonika keringőritmusban."
+  },
+  {
+    "id": "int_055",
+    "title": "Rocket Man",
+    "artist": "Elton John",
+    "year": 1972,
+    "decade": 1970,
+    "tags": [
+      "international",
+      "pop",
+      "classic"
+    ],
+    "audioRef": "Elton John Rocket Man",
+    "hint": "Melankolikus zongorás űrutazás."
+  },
+  {
+    "id": "int_056",
+    "title": "Your Song",
+    "artist": "Elton John",
+    "year": 1970,
+    "decade": 1970,
+    "tags": [
+      "international",
+      "pop",
+      "classic"
+    ],
+    "audioRef": "Elton John Your Song",
+    "hint": "Egyszerű, meghitt zongorás szerelmes vallomás."
+  },
+  {
+    "id": "int_057",
+    "title": "Sultans of Swing",
+    "artist": "Dire Straits",
+    "year": 1978,
+    "decade": 1970,
+    "tags": [
+      "international",
+      "rock",
+      "classic"
+    ],
+    "audioRef": "Dire Straits Sultans of Swing",
+    "hint": "Kristálytiszta, virtuóz ujjas gitárjáték."
+  },
+  {
+    "id": "int_058",
+    "title": "Smoke on the Water",
+    "artist": "Deep Purple",
+    "year": 1972,
+    "decade": 1970,
+    "tags": [
+      "international",
+      "rock",
+      "classic"
+    ],
+    "audioRef": "Deep Purple Smoke on the Water",
+    "hint": "A világ legismertebb négyakkordos gitárriffje."
+  },
+  {
+    "id": "int_059",
+    "title": "Mr. Blue Sky",
+    "artist": "Electric Light Orchestra",
+    "year": 1977,
+    "decade": 1970,
+    "tags": [
+      "international",
+      "rock",
+      "pop"
+    ],
+    "audioRef": "ELO Mr Blue Sky",
+    "hint": "Csilingelő harangok és szimfonikus vidámság."
+  },
+  {
+    "id": "int_060",
+    "title": "Roxanne",
+    "artist": "The Police",
+    "year": 1978,
+    "decade": 1970,
+    "tags": [
+      "international",
+      "rock",
+      "reggae"
+    ],
+    "audioRef": "The Police Roxanne",
+    "hint": "Rövid gitárütések és nevetés az intróban."
+  },
+  {
+    "id": "int_061",
+    "title": "London Calling",
+    "artist": "The Clash",
+    "year": 1979,
+    "decade": 1970,
+    "tags": [
+      "international",
+      "punk",
+      "rock"
+    ],
+    "audioRef": "The Clash London Calling",
+    "hint": "Vészjósló gitárütések és menetelős basszus."
+  },
+  {
+    "id": "int_062",
+    "title": "Heart of Glass",
+    "artist": "Blondie",
+    "year": 1978,
+    "decade": 1970,
+    "tags": [
+      "international",
+      "disco",
+      "newwave"
+    ],
+    "audioRef": "Blondie Heart of Glass",
+    "hint": "Selymes szintetizátor-pulzálás és diszkódob."
+  },
+  {
+    "id": "int_063",
+    "title": "Don't Stop 'Til You Get Enough",
+    "artist": "Michael Jackson",
+    "year": 1979,
+    "decade": 1970,
+    "tags": [
+      "international",
+      "disco",
+      "funk"
+    ],
+    "audioRef": "Michael Jackson Don't Stop Til You Get Enough",
+    "hint": "Fényes vonósok és ikonikus falzett."
+  },
+  {
+    "id": "int_064",
+    "title": "Jolene",
+    "artist": "Dolly Parton",
+    "year": 1973,
+    "decade": 1970,
+    "tags": [
+      "international",
+      "country",
+      "classic"
+    ],
+    "audioRef": "Dolly Parton Jolene",
+    "hint": "Gyors, sürgető akusztikus gitár."
+  },
+  {
+    "id": "int_065",
+    "title": "Take Me Home, Country Roads",
+    "artist": "John Denver",
+    "year": 1971,
+    "decade": 1970,
+    "tags": [
+      "international",
+      "country",
+      "karaoke"
+    ],
+    "audioRef": "John Denver Take Me Home Country Roads",
+    "hint": "Közösen énekelhető, meleg akusztikus himnusz."
+  },
+  {
+    "id": "int_066",
+    "title": "Ain't No Sunshine",
+    "artist": "Bill Withers",
+    "year": 1971,
+    "decade": 1970,
+    "tags": [
+      "international",
+      "soul",
+      "classic"
+    ],
+    "audioRef": "Bill Withers Ain't No Sunshine",
+    "hint": "Minimalista gitár és ismétlődő sóhaj."
+  },
+  {
+    "id": "int_067",
+    "title": "Heroes",
+    "artist": "David Bowie",
+    "year": 1977,
+    "decade": 1970,
+    "tags": [
+      "international",
+      "rock",
+      "classic"
+    ],
+    "audioRef": "David Bowie Heroes",
+    "hint": "Zümmögő, epikus berlini gitárhangzás."
+  },
+  {
+    "id": "int_068",
+    "title": "My Sharona",
+    "artist": "The Knack",
+    "year": 1979,
+    "decade": 1970,
+    "tags": [
+      "international",
+      "rock",
+      "pop"
+    ],
+    "audioRef": "The Knack My Sharona",
+    "hint": "Pattogó dob-bevezető és csattogó basszus."
+  },
+  {
+    "id": "int_069",
+    "title": "Layla",
+    "artist": "Derek and the Dominos",
+    "year": 1970,
+    "decade": 1970,
+    "tags": [
+      "international",
+      "rock",
+      "classic"
+    ],
+    "audioRef": "Derek and the Dominos Layla",
+    "hint": "Villámgyors, érzelmes gitár-bevezető."
+  },
+  {
+    "id": "int_070",
+    "title": "Paranoid",
+    "artist": "Black Sabbath",
+    "year": 1970,
+    "decade": 1970,
+    "tags": [
+      "international",
+      "metal",
+      "rock"
+    ],
+    "audioRef": "Black Sabbath Paranoid",
+    "hint": "A heavy metal alap-riffje."
+  },
+  {
+    "id": "int_071",
+    "title": "Billie Jean",
+    "artist": "Michael Jackson",
+    "year": 1982,
+    "decade": 1980,
+    "tags": [
+      "international",
+      "pop",
+      "classic"
+    ],
+    "audioRef": "Michael Jackson Billie Jean",
+    "hint": "A popzene egyik leghíresebb dob- és basszusbevezetője."
+  },
+  {
+    "id": "int_072",
+    "title": "Beat It",
+    "artist": "Michael Jackson",
+    "year": 1982,
+    "decade": 1980,
+    "tags": [
+      "international",
+      "pop",
+      "rock"
+    ],
+    "audioRef": "Michael Jackson Beat It",
+    "hint": "Dübörgő gong után ikonikus gitárriff."
+  },
+  {
+    "id": "int_073",
+    "title": "Thriller",
+    "artist": "Michael Jackson",
+    "year": 1982,
+    "decade": 1980,
+    "tags": [
+      "international",
+      "pop",
+      "funk"
+    ],
+    "audioRef": "Michael Jackson Thriller",
+    "hint": "Kísérteties ajtónyikorgás és funkos basszus."
+  },
+  {
+    "id": "int_074",
+    "title": "Smooth Criminal",
+    "artist": "Michael Jackson",
+    "year": 1987,
+    "decade": 1980,
+    "tags": [
+      "international",
+      "pop",
+      "funk"
+    ],
+    "audioRef": "Michael Jackson Smooth Criminal",
+    "hint": "Feszes szívdobbanás és gyors basszus."
+  },
+  {
+    "id": "int_075",
+    "title": "Take On Me",
+    "artist": "a-ha",
+    "year": 1984,
+    "decade": 1980,
+    "tags": [
+      "international",
+      "synthpop",
+      "karaoke"
+    ],
+    "audioRef": "a-ha Take On Me",
+    "hint": "Villámgyors szintetizátor-riff és fejhang."
+  },
+  {
+    "id": "int_076",
+    "title": "Sweet Child o' Mine",
+    "artist": "Guns N' Roses",
+    "year": 1987,
+    "decade": 1980,
+    "tags": [
+      "international",
+      "rock",
+      "classic"
+    ],
+    "audioRef": "Guns N Roses Sweet Child O Mine",
+    "hint": "Magas, csengő elektromos gitármotívum."
+  },
+  {
+    "id": "int_077",
+    "title": "Welcome to the Jungle",
+    "artist": "Guns N' Roses",
+    "year": 1987,
+    "decade": 1980,
+    "tags": [
+      "international",
+      "rock",
+      "classic"
+    ],
+    "audioRef": "Guns N Roses Welcome to the Jungle",
+    "hint": "Visszhangzó gitár és vad sikoly."
+  },
+  {
+    "id": "int_078",
+    "title": "Like a Prayer",
+    "artist": "Madonna",
+    "year": 1989,
+    "decade": 1980,
+    "tags": [
+      "international",
+      "pop",
+      "classic"
+    ],
+    "audioRef": "Madonna Like a Prayer",
+    "hint": "Gospel-kórus találkozik a nyolcvanas évek popjával."
+  },
+  {
+    "id": "int_079",
+    "title": "Like a Virgin",
+    "artist": "Madonna",
+    "year": 1984,
+    "decade": 1980,
+    "tags": [
+      "international",
+      "pop",
+      "classic"
+    ],
+    "audioRef": "Madonna Like a Virgin",
+    "hint": "Pattogó szintetizátoros basszus."
+  },
+  {
+    "id": "int_080",
+    "title": "Material Girl",
+    "artist": "Madonna",
+    "year": 1984,
+    "decade": 1980,
+    "tags": [
+      "international",
+      "pop",
+      "retro"
+    ],
+    "audioRef": "Madonna Material Girl",
+    "hint": "Játékos, csillogó nyolcvanas évekbeli pop."
+  },
+  {
+    "id": "int_081",
+    "title": "Africa",
+    "artist": "Toto",
+    "year": 1982,
+    "decade": 1980,
+    "tags": [
+      "international",
+      "pop",
+      "rock",
+      "karaoke"
+    ],
+    "audioRef": "Toto Africa",
+    "hint": "Meleg billentyűs szőnyeg és egzotikus ütősök."
+  },
+  {
+    "id": "int_082",
+    "title": "Every Breath You Take",
+    "artist": "The Police",
+    "year": 1983,
+    "decade": 1980,
+    "tags": [
+      "international",
+      "rock",
+      "pop"
+    ],
+    "audioRef": "The Police Every Breath You Take",
+    "hint": "Letompított, ismétlődő gitár-arpeggio."
+  },
+  {
+    "id": "int_083",
+    "title": "Livin' on a Prayer",
+    "artist": "Bon Jovi",
+    "year": 1986,
+    "decade": 1980,
+    "tags": [
+      "international",
+      "rock",
+      "karaoke"
+    ],
+    "audioRef": "Bon Jovi Livin on a Prayer",
+    "hint": "Talk-box gitáreffekt és stadionszintű refrén."
+  },
+  {
+    "id": "int_084",
+    "title": "Purple Rain",
+    "artist": "Prince",
+    "year": 1984,
+    "decade": 1980,
+    "tags": [
+      "international",
+      "rock",
+      "movie"
+    ],
+    "audioRef": "Prince Purple Rain",
+    "hint": "Lassú, égbe törő gitárszóló."
+  },
+  {
+    "id": "int_085",
+    "title": "When Doves Cry",
+    "artist": "Prince",
+    "year": 1984,
+    "decade": 1980,
+    "tags": [
+      "international",
+      "pop",
+      "funk"
+    ],
+    "audioRef": "Prince When Doves Cry",
+    "hint": "Basszus nélküli, merész nyolcvanas évekbeli sláger."
+  },
+  {
+    "id": "int_086",
+    "title": "Sweet Dreams (Are Made of This)",
+    "artist": "Eurythmics",
+    "year": 1983,
+    "decade": 1980,
+    "tags": [
+      "international",
+      "synthpop",
+      "classic"
+    ],
+    "audioRef": "Eurythmics Sweet Dreams",
+    "hint": "Hideg, azonnal felismerhető analóg szinti-riff."
+  },
+  {
+    "id": "int_087",
+    "title": "Girls Just Want to Have Fun",
+    "artist": "Cyndi Lauper",
+    "year": 1983,
+    "decade": 1980,
+    "tags": [
+      "international",
+      "pop",
+      "karaoke"
+    ],
+    "audioRef": "Cyndi Lauper Girls Just Want to Have Fun",
+    "hint": "Csengő, gondtalan nyolcvanas évekbeli himnusz."
+  },
+  {
+    "id": "int_088",
+    "title": "Time After Time",
+    "artist": "Cyndi Lauper",
+    "year": 1983,
+    "decade": 1980,
+    "tags": [
+      "international",
+      "pop",
+      "classic"
+    ],
+    "audioRef": "Cyndi Lauper Time After Time",
+    "hint": "Lágy, álmodozó gitárballada."
+  },
+  {
+    "id": "int_089",
+    "title": "Another One Bites the Dust",
+    "artist": "Queen",
+    "year": 1980,
+    "decade": 1980,
+    "tags": [
+      "international",
+      "rock",
+      "funk"
+    ],
+    "audioRef": "Queen Another One Bites the Dust",
+    "hint": "A legfunkosabb basszusvonal a rockban."
+  },
+  {
+    "id": "int_090",
+    "title": "Under Pressure",
+    "artist": "Queen & David Bowie",
+    "year": 1981,
+    "decade": 1980,
+    "tags": [
+      "international",
+      "rock",
+      "classic"
+    ],
+    "audioRef": "Queen David Bowie Under Pressure",
+    "hint": "Ikonikus basszus-duett és csettintés."
+  },
+  {
+    "id": "int_091",
+    "title": "Eye of the Tiger",
+    "artist": "Survivor",
+    "year": 1982,
+    "decade": 1980,
+    "tags": [
+      "international",
+      "rock",
+      "movie"
+    ],
+    "audioRef": "Survivor Eye of the Tiger",
+    "hint": "Bokszfilmes, lüktető gitárütések."
+  },
+  {
+    "id": "int_092",
+    "title": "The Final Countdown",
+    "artist": "Europe",
+    "year": 1986,
+    "decade": 1980,
+    "tags": [
+      "international",
+      "rock",
+      "synthpop",
+      "karaoke"
+    ],
+    "audioRef": "Europe The Final Countdown",
+    "hint": "Fényes, fanfárszerű szintetizátor."
+  },
+  {
+    "id": "int_093",
+    "title": "Back in Black",
+    "artist": "AC/DC",
+    "year": 1980,
+    "decade": 1980,
+    "tags": [
+      "international",
+      "rock",
+      "classic"
+    ],
+    "audioRef": "AC DC Back in Black",
+    "hint": "Lassú, sziklaszilárd hard rock riff."
+  },
+  {
+    "id": "int_094",
+    "title": "Don't Stop Believin'",
+    "artist": "Journey",
+    "year": 1981,
+    "decade": 1980,
+    "tags": [
+      "international",
+      "rock",
+      "karaoke"
+    ],
+    "audioRef": "Journey Don't Stop Believin",
+    "hint": "Zongorás felvezetés és stadionos refrén."
+  },
+  {
+    "id": "int_095",
+    "title": "Wake Me Up Before You Go-Go",
+    "artist": "Wham!",
+    "year": 1984,
+    "decade": 1980,
+    "tags": [
+      "international",
+      "pop",
+      "karaoke"
+    ],
+    "audioRef": "Wham Wake Me Up Before You Go-Go",
+    "hint": "Taps, ujjcsettintés és tiszta jókedv."
+  },
+  {
+    "id": "int_096",
+    "title": "Careless Whisper",
+    "artist": "George Michael",
+    "year": 1984,
+    "decade": 1980,
+    "tags": [
+      "international",
+      "pop",
+      "soul",
+      "karaoke"
+    ],
+    "audioRef": "George Michael Careless Whisper",
+    "hint": "A popzene leghíresebb szaxofonszólója."
+  },
+  {
+    "id": "int_097",
+    "title": "Last Christmas",
+    "artist": "Wham!",
+    "year": 1984,
+    "decade": 1980,
+    "tags": [
+      "international",
+      "pop",
+      "holiday"
+    ],
+    "audioRef": "Wham Last Christmas",
+    "hint": "Száncsengő és édes-bús szintipop."
+  },
+  {
+    "id": "int_098",
+    "title": "I Wanna Dance with Somebody",
+    "artist": "Whitney Houston",
+    "year": 1987,
+    "decade": 1980,
+    "tags": [
+      "international",
+      "pop",
+      "karaoke"
+    ],
+    "audioRef": "Whitney Houston I Wanna Dance with Somebody",
+    "hint": "Euforikus, nyolcvanas évekbeli táncos pop."
+  },
+  {
+    "id": "int_099",
+    "title": "What's Love Got to Do with It",
+    "artist": "Tina Turner",
+    "year": 1984,
+    "decade": 1980,
+    "tags": [
+      "international",
+      "pop",
+      "rock"
+    ],
+    "audioRef": "Tina Turner What's Love Got to Do with It",
+    "hint": "Késleltetett szintis-reggae ritmus."
+  },
+  {
+    "id": "int_100",
+    "title": "The Best",
+    "artist": "Tina Turner",
+    "year": 1989,
+    "decade": 1980,
+    "tags": [
+      "international",
+      "rock",
+      "pop",
+      "karaoke"
+    ],
+    "audioRef": "Tina Turner The Best",
+    "hint": "Erőteljes, szaxofonszólós győzelmi himnusz."
+  },
+  {
+    "id": "int_101",
+    "title": "In the Air Tonight",
+    "artist": "Phil Collins",
+    "year": 1981,
+    "decade": 1980,
+    "tags": [
+      "international",
+      "rock",
+      "pop"
+    ],
+    "audioRef": "Phil Collins In the Air Tonight",
+    "hint": "Vészjósló szintik után a híres dobszóló."
+  },
+  {
+    "id": "int_102",
+    "title": "Running Up That Hill",
+    "artist": "Kate Bush",
+    "year": 1985,
+    "decade": 1980,
+    "tags": [
+      "international",
+      "synthpop",
+      "classic"
+    ],
+    "audioRef": "Kate Bush Running Up That Hill",
+    "hint": "Lüktető dob és éteri, drámai szintetizátor."
+  },
+  {
+    "id": "int_103",
+    "title": "Blue Monday",
+    "artist": "New Order",
+    "year": 1983,
+    "decade": 1980,
+    "tags": [
+      "international",
+      "electronic",
+      "synthpop"
+    ],
+    "audioRef": "New Order Blue Monday",
+    "hint": "Legendás dobgép-kezdés a klubzene hajnaláról."
+  },
+  {
+    "id": "int_104",
+    "title": "Just Can't Get Enough",
+    "artist": "Depeche Mode",
+    "year": 1981,
+    "decade": 1980,
+    "tags": [
+      "international",
+      "synthpop",
+      "electronic"
+    ],
+    "audioRef": "Depeche Mode Just Can't Get Enough",
+    "hint": "Pattogó, vidám brit szintipop."
+  },
+  {
+    "id": "int_105",
+    "title": "Enjoy the Silence",
+    "artist": "Depeche Mode",
+    "year": 1990,
+    "decade": 1990,
+    "tags": [
+      "international",
+      "synthpop",
+      "electronic"
+    ],
+    "audioRef": "Depeche Mode Enjoy the Silence",
+    "hint": "Finom gitár és sötét, táncolható szintihimnusz."
+  },
+  {
+    "id": "int_106",
+    "title": "Tainted Love",
+    "artist": "Soft Cell",
+    "year": 1981,
+    "decade": 1980,
+    "tags": [
+      "international",
+      "synthpop",
+      "pop"
+    ],
+    "audioRef": "Soft Cell Tainted Love",
+    "hint": "Két jellegzetes szinti-pöttyintés."
+  },
+  {
+    "id": "int_107",
+    "title": "Everybody Wants to Rule the World",
+    "artist": "Tears for Fears",
+    "year": 1985,
+    "decade": 1980,
+    "tags": [
+      "international",
+      "synthpop",
+      "rock"
+    ],
+    "audioRef": "Tears for Fears Everybody Wants to Rule the World",
+    "hint": "Lágy, hömpölygő nyolcvanas évekbeli gitár-szinti."
+  },
+  {
+    "id": "int_108",
+    "title": "Forever Young",
+    "artist": "Alphaville",
+    "year": 1984,
+    "decade": 1980,
+    "tags": [
+      "international",
+      "synthpop",
+      "karaoke"
+    ],
+    "audioRef": "Alphaville Forever Young",
+    "hint": "Nosztalgikus, lassú szintiballada."
+  },
+  {
+    "id": "int_109",
+    "title": "Big in Japan",
+    "artist": "Alphaville",
+    "year": 1984,
+    "decade": 1980,
+    "tags": [
+      "international",
+      "synthpop",
+      "electronic"
+    ],
+    "audioRef": "Alphaville Big in Japan",
+    "hint": "Keleties hangulatú német szintipop."
+  },
+  {
+    "id": "int_110",
+    "title": "99 Luftballons",
+    "artist": "Nena",
+    "year": 1983,
+    "decade": 1980,
+    "tags": [
+      "international",
+      "newwave",
+      "pop"
+    ],
+    "audioRef": "Nena 99 Luftballons",
+    "hint": "Pörgős német újhullámos gitár-szinti."
+  },
+  {
+    "id": "int_111",
+    "title": "Modern Love",
+    "artist": "David Bowie",
+    "year": 1983,
+    "decade": 1980,
+    "tags": [
+      "international",
+      "pop",
+      "rock"
+    ],
+    "audioRef": "David Bowie Modern Love",
+    "hint": "Pattogó zongora és táncos lendület."
+  },
+  {
+    "id": "int_112",
+    "title": "Let's Dance",
+    "artist": "David Bowie",
+    "year": 1983,
+    "decade": 1980,
+    "tags": [
+      "international",
+      "pop",
+      "funk"
+    ],
+    "audioRef": "David Bowie Let's Dance",
+    "hint": "Funkos fúvósok és súlyos dob."
+  },
+  {
+    "id": "int_113",
+    "title": "With or Without You",
+    "artist": "U2",
+    "year": 1987,
+    "decade": 1980,
+    "tags": [
+      "international",
+      "rock",
+      "classic"
+    ],
+    "audioRef": "U2 With or Without You",
+    "hint": "Végtelenül hömpölygő basszus és gitár."
+  },
+  {
+    "id": "int_114",
+    "title": "Where the Streets Have No Name",
+    "artist": "U2",
+    "year": 1987,
+    "decade": 1980,
+    "tags": [
+      "international",
+      "rock",
+      "classic"
+    ],
+    "audioRef": "U2 Where the Streets Have No Name",
+    "hint": "Hosszú, visszhangos orgona- és gitárbevezető."
+  },
+  {
+    "id": "int_115",
+    "title": "Summer of '69",
+    "artist": "Bryan Adams",
+    "year": 1984,
+    "decade": 1980,
+    "tags": [
+      "international",
+      "rock",
+      "karaoke"
+    ],
+    "audioRef": "Bryan Adams Summer of 69",
+    "hint": "Nosztalgikus, nyári gitárriff."
+  },
+  {
+    "id": "int_116",
+    "title": "Walk Like an Egyptian",
+    "artist": "The Bangles",
+    "year": 1986,
+    "decade": 1980,
+    "tags": [
+      "international",
+      "pop",
+      "retro"
+    ],
+    "audioRef": "The Bangles Walk Like an Egyptian",
+    "hint": "Fütyülős, játékos nyolcvanas évekbeli sláger."
+  },
+  {
+    "id": "int_117",
+    "title": "Don't Worry, Be Happy",
+    "artist": "Bobby McFerrin",
+    "year": 1988,
+    "decade": 1980,
+    "tags": [
+      "international",
+      "pop",
+      "a_cappella"
+    ],
+    "audioRef": "Bobby McFerrin Don't Worry Be Happy",
+    "hint": "Hangszer nélkül, csak emberi hanggal és füttyel."
+  },
+  {
+    "id": "int_118",
+    "title": "Never Gonna Give You Up",
+    "artist": "Rick Astley",
+    "year": 1987,
+    "decade": 1980,
+    "tags": [
+      "international",
+      "pop",
+      "retro",
+      "karaoke"
+    ],
+    "audioRef": "Rick Astley Never Gonna Give You Up",
+    "hint": "Az internet leghíresebb táncos szintipopja."
+  },
+  {
+    "id": "int_119",
+    "title": "Total Eclipse of the Heart",
+    "artist": "Bonnie Tyler",
+    "year": 1983,
+    "decade": 1980,
+    "tags": [
+      "international",
+      "pop",
+      "rock",
+      "karaoke"
+    ],
+    "audioRef": "Bonnie Tyler Total Eclipse of the Heart",
+    "hint": "Hatalmas, teátrális zongorás power-ballada."
+  },
+  {
+    "id": "int_120",
+    "title": "Karma Chameleon",
+    "artist": "Culture Club",
+    "year": 1983,
+    "decade": 1980,
+    "tags": [
+      "international",
+      "pop",
+      "retro"
+    ],
+    "audioRef": "Culture Club Karma Chameleon",
+    "hint": "Vidám szájharmonika és énekelhető refrén."
+  },
+  {
+    "id": "int_121",
+    "title": "Flashdance... What a Feeling",
+    "artist": "Irene Cara",
+    "year": 1983,
+    "decade": 1980,
+    "tags": [
+      "international",
+      "pop",
+      "movie"
+    ],
+    "audioRef": "Irene Cara What a Feeling",
+    "hint": "Lassan induló, aztán robbanó filmzene."
+  },
+  {
+    "id": "int_122",
+    "title": "(I've Had) The Time of My Life",
+    "artist": "Bill Medley & Jennifer Warnes",
+    "year": 1987,
+    "decade": 1980,
+    "tags": [
+      "international",
+      "pop",
+      "movie",
+      "karaoke"
+    ],
+    "audioRef": "Bill Medley Jennifer Warnes Time of My Life",
+    "hint": "Legendás táncfilm felejthetetlen duettje."
+  },
+  {
+    "id": "int_123",
+    "title": "Jump",
+    "artist": "Van Halen",
+    "year": 1983,
+    "decade": 1980,
+    "tags": [
+      "international",
+      "rock",
+      "synthpop"
+    ],
+    "audioRef": "Van Halen Jump",
+    "hint": "Hatalmas, fényes szintetizátor-akkordok."
+  },
+  {
+    "id": "int_124",
+    "title": "Down Under",
+    "artist": "Men at Work",
+    "year": 1981,
+    "decade": 1980,
+    "tags": [
+      "international",
+      "rock",
+      "pop"
+    ],
+    "audioRef": "Men at Work Down Under",
+    "hint": "Vidám fuvolaminták Ausztráliából."
+  },
+  {
+    "id": "int_125",
+    "title": "True Colors",
+    "artist": "Cyndi Lauper",
+    "year": 1986,
+    "decade": 1980,
+    "tags": [
+      "international",
+      "pop",
+      "classic"
+    ],
+    "audioRef": "Cyndi Lauper True Colors",
+    "hint": "Lassú, vigasztaló szintiballada."
+  },
+  {
+    "id": "int_126",
+    "title": "I Love Rock 'n' Roll",
+    "artist": "Joan Jett & the Blackhearts",
+    "year": 1981,
+    "decade": 1980,
+    "tags": [
+      "international",
+      "rock",
+      "karaoke"
+    ],
+    "audioRef": "Joan Jett I Love Rock N Roll",
+    "hint": "Ütős, tökéletes gitár- és tapsritmus."
+  },
+  {
+    "id": "int_127",
+    "title": "Nothing's Gonna Stop Us Now",
+    "artist": "Starship",
+    "year": 1987,
+    "decade": 1980,
+    "tags": [
+      "international",
+      "pop",
+      "movie"
+    ],
+    "audioRef": "Starship Nothing's Gonna Stop Us Now",
+    "hint": "Nagyívű nyolcvanas évekbeli film-ballada."
+  },
+  {
+    "id": "int_128",
+    "title": "Cheri Cheri Lady",
+    "artist": "Modern Talking",
+    "year": 1985,
+    "decade": 1980,
+    "tags": [
+      "international",
+      "eurodance",
+      "disco"
+    ],
+    "audioRef": "Modern Talking Cheri Cheri Lady",
+    "hint": "Csillogó német diszkó és magas vokálok."
+  },
+  {
+    "id": "int_129",
+    "title": "You're My Heart, You're My Soul",
+    "artist": "Modern Talking",
+    "year": 1984,
+    "decade": 1980,
+    "tags": [
+      "international",
+      "eurodance",
+      "disco"
+    ],
+    "audioRef": "Modern Talking You're My Heart You're My Soul",
+    "hint": "Nyolcvanas évekbeli europop-alapmű."
+  },
+  {
+    "id": "int_130",
+    "title": "Walk This Way",
+    "artist": "Run-DMC feat. Aerosmith",
+    "year": 1986,
+    "decade": 1980,
+    "tags": [
+      "international",
+      "hiphop",
+      "rock"
+    ],
+    "audioRef": "Run DMC Aerosmith Walk This Way",
+    "hint": "A rap és a rock történelmi találkozása."
+  },
+  {
+    "id": "int_131",
+    "title": "Smells Like Teen Spirit",
+    "artist": "Nirvana",
+    "year": 1991,
+    "decade": 1990,
+    "tags": [
+      "international",
+      "rock",
+      "grunge"
+    ],
+    "audioRef": "Nirvana Smells Like Teen Spirit",
+    "hint": "Négy nyers, torzított gitárütés."
+  },
+  {
+    "id": "int_132",
+    "title": "Come as You Are",
+    "artist": "Nirvana",
+    "year": 1991,
+    "decade": 1990,
+    "tags": [
+      "international",
+      "rock",
+      "grunge"
+    ],
+    "audioRef": "Nirvana Come as You Are",
+    "hint": "Vizes, chorus-effektes gitárriff."
+  },
+  {
+    "id": "int_133",
+    "title": "Wonderwall",
+    "artist": "Oasis",
+    "year": 1995,
+    "decade": 1990,
+    "tags": [
+      "international",
+      "rock",
+      "karaoke"
+    ],
+    "audioRef": "Oasis Wonderwall",
+    "hint": "A tábortűzi akusztikus gitározások alapköve."
+  },
+  {
+    "id": "int_134",
+    "title": "Don't Look Back in Anger",
+    "artist": "Oasis",
+    "year": 1995,
+    "decade": 1990,
+    "tags": [
+      "international",
+      "rock",
+      "karaoke"
+    ],
+    "audioRef": "Oasis Don't Look Back in Anger",
+    "hint": "Zongorás britpop stadionhimnusz."
+  },
+  {
+    "id": "int_135",
+    "title": "I Will Always Love You",
+    "artist": "Whitney Houston",
+    "year": 1992,
+    "decade": 1990,
+    "tags": [
+      "international",
+      "pop",
+      "movie",
+      "karaoke"
+    ],
+    "audioRef": "Whitney Houston I Will Always Love You",
+    "hint": "A cappella kezdés után óriási zenekari robbanás."
+  },
+  {
+    "id": "int_136",
+    "title": "Wannabe",
+    "artist": "Spice Girls",
+    "year": 1996,
+    "decade": 1990,
+    "tags": [
+      "international",
+      "pop",
+      "karaoke"
+    ],
+    "audioRef": "Spice Girls Wannabe",
+    "hint": "Kacagós kezdés és lánycsapat-energia."
+  },
+  {
+    "id": "int_137",
+    "title": "...Baby One More Time",
+    "artist": "Britney Spears",
+    "year": 1998,
+    "decade": 1990,
+    "tags": [
+      "international",
+      "pop",
+      "retro"
+    ],
+    "audioRef": "Britney Spears Baby One More Time",
+    "hint": "Három ikonikus mély zongoraütés."
+  },
+  {
+    "id": "int_138",
+    "title": "My Heart Will Go On",
+    "artist": "Celine Dion",
+    "year": 1997,
+    "decade": 1990,
+    "tags": [
+      "international",
+      "pop",
+      "movie"
+    ],
+    "audioRef": "Celine Dion My Heart Will Go On",
+    "hint": "Ír furulya egy tragikus hajós filmből."
+  },
+  {
+    "id": "int_139",
+    "title": "Gangsta's Paradise",
+    "artist": "Coolio",
+    "year": 1995,
+    "decade": 1990,
+    "tags": [
+      "international",
+      "hiphop",
+      "movie"
+    ],
+    "audioRef": "Coolio Gangstas Paradise",
+    "hint": "Komor kórusminta és súlyos hiphop."
+  },
+  {
+    "id": "int_140",
+    "title": "Nothing Compares 2 U",
+    "artist": "Sinéad O'Connor",
+    "year": 1990,
+    "decade": 1990,
+    "tags": [
+      "international",
+      "pop",
+      "classic"
+    ],
+    "audioRef": "Sinead OConnor Nothing Compares 2 U",
+    "hint": "Visszafogott, fájdalmasan őszinte ballada."
+  },
+  {
+    "id": "int_141",
+    "title": "Losing My Religion",
+    "artist": "R.E.M.",
+    "year": 1991,
+    "decade": 1990,
+    "tags": [
+      "international",
+      "rock",
+      "indie"
+    ],
+    "audioRef": "REM Losing My Religion",
+    "hint": "Ikonikus mandolin-motívum."
+  },
+  {
+    "id": "int_142",
+    "title": "Creep",
+    "artist": "Radiohead",
+    "year": 1992,
+    "decade": 1990,
+    "tags": [
+      "international",
+      "rock",
+      "indie"
+    ],
+    "audioRef": "Radiohead Creep",
+    "hint": "Lágy kezdet, majd két dühös gitárütés."
+  },
+  {
+    "id": "int_143",
+    "title": "Under the Bridge",
+    "artist": "Red Hot Chili Peppers",
+    "year": 1991,
+    "decade": 1990,
+    "tags": [
+      "international",
+      "rock",
+      "classic"
+    ],
+    "audioRef": "Red Hot Chili Peppers Under the Bridge",
+    "hint": "Tiszta, érzelmes gitár-arpeggio."
+  },
+  {
+    "id": "int_144",
+    "title": "Californication",
+    "artist": "Red Hot Chili Peppers",
+    "year": 1999,
+    "decade": 1990,
+    "tags": [
+      "international",
+      "rock",
+      "classic"
+    ],
+    "audioRef": "Red Hot Chili Peppers Californication",
+    "hint": "Melankolikus basszus és gitárdallam."
+  },
+  {
+    "id": "int_145",
+    "title": "Enter Sandman",
+    "artist": "Metallica",
+    "year": 1991,
+    "decade": 1990,
+    "tags": [
+      "international",
+      "metal",
+      "rock"
+    ],
+    "audioRef": "Metallica Enter Sandman",
+    "hint": "Sötét, fokozatosan erősödő gitár-bevezető."
+  },
+  {
+    "id": "int_146",
+    "title": "Nothing Else Matters",
+    "artist": "Metallica",
+    "year": 1991,
+    "decade": 1990,
+    "tags": [
+      "international",
+      "metal",
+      "rock",
+      "karaoke"
+    ],
+    "audioRef": "Metallica Nothing Else Matters",
+    "hint": "Üres húrokon induló híres gitárballada."
+  },
+  {
+    "id": "int_147",
+    "title": "November Rain",
+    "artist": "Guns N' Roses",
+    "year": 1991,
+    "decade": 1990,
+    "tags": [
+      "international",
+      "rock",
+      "classic"
+    ],
+    "audioRef": "Guns N Roses November Rain",
+    "hint": "Monumentális zongora és szimfonikus gitárszóló."
+  },
+  {
+    "id": "int_148",
+    "title": "Zombie",
+    "artist": "The Cranberries",
+    "year": 1994,
+    "decade": 1990,
+    "tags": [
+      "international",
+      "rock",
+      "karaoke"
+    ],
+    "audioRef": "The Cranberries Zombie",
+    "hint": "Súlyos gitárok és erős ír női vokál."
+  },
+  {
+    "id": "int_149",
+    "title": "Bitter Sweet Symphony",
+    "artist": "The Verve",
+    "year": 1997,
+    "decade": 1990,
+    "tags": [
+      "international",
+      "rock",
+      "indie"
+    ],
+    "audioRef": "The Verve Bitter Sweet Symphony",
+    "hint": "Végtelenül hömpölygő vonósmotívum."
+  },
+  {
+    "id": "int_150",
+    "title": "Song 2",
+    "artist": "Blur",
+    "year": 1997,
+    "decade": 1990,
+    "tags": [
+      "international",
+      "rock",
+      "indie"
+    ],
+    "audioRef": "Blur Song 2",
+    "hint": "Woo-hoo! Két perces garázsrock-bomba."
+  },
+  {
+    "id": "int_151",
+    "title": "No Scrubs",
+    "artist": "TLC",
+    "year": 1999,
+    "decade": 1990,
+    "tags": [
+      "international",
+      "rnb",
+      "pop"
+    ],
+    "audioRef": "TLC No Scrubs",
+    "hint": "Csilingelő gitár és laza kilencvenes évekbeli R&B."
+  },
+  {
+    "id": "int_152",
+    "title": "Waterfalls",
+    "artist": "TLC",
+    "year": 1994,
+    "decade": 1990,
+    "tags": [
+      "international",
+      "rnb",
+      "pop"
+    ],
+    "audioRef": "TLC Waterfalls",
+    "hint": "Selymes harmóniák és társadalmi üzenet."
+  },
+  {
+    "id": "int_153",
+    "title": "I Want It That Way",
+    "artist": "Backstreet Boys",
+    "year": 1999,
+    "decade": 1990,
+    "tags": [
+      "international",
+      "pop",
+      "karaoke"
+    ],
+    "audioRef": "Backstreet Boys I Want It That Way",
+    "hint": "Az egyik legismertebb fiúcsapat-ballada."
+  },
+  {
+    "id": "int_154",
+    "title": "Everybody (Backstreet's Back)",
+    "artist": "Backstreet Boys",
+    "year": 1997,
+    "decade": 1990,
+    "tags": [
+      "international",
+      "pop",
+      "dance"
+    ],
+    "audioRef": "Backstreet Boys Everybody",
+    "hint": "Pattogó, hátborzongatóan bulis pop."
+  },
+  {
+    "id": "int_155",
+    "title": "Rhythm Is a Dancer",
+    "artist": "Snap!",
+    "year": 1992,
+    "decade": 1990,
+    "tags": [
+      "international",
+      "eurodance",
+      "electronic"
+    ],
+    "audioRef": "Snap Rhythm Is a Dancer",
+    "hint": "A kilencvenes évek klubjainak alapköve."
+  },
+  {
+    "id": "int_156",
+    "title": "What Is Love",
+    "artist": "Haddaway",
+    "year": 1993,
+    "decade": 1990,
+    "tags": [
+      "international",
+      "eurodance",
+      "karaoke"
+    ],
+    "audioRef": "Haddaway What Is Love",
+    "hint": "Fejrázós eurodance-szinti."
+  },
+  {
+    "id": "int_157",
+    "title": "Blue (Da Ba Dee)",
+    "artist": "Eiffel 65",
+    "year": 1998,
+    "decade": 1990,
+    "tags": [
+      "international",
+      "eurodance",
+      "electronic"
+    ],
+    "audioRef": "Eiffel 65 Blue",
+    "hint": "Autotune-os, kék hangulatú olasz dance."
+  },
+  {
+    "id": "int_158",
+    "title": "Barbie Girl",
+    "artist": "Aqua",
+    "year": 1997,
+    "decade": 1990,
+    "tags": [
+      "international",
+      "pop",
+      "eurodance",
+      "karaoke"
+    ],
+    "audioRef": "Aqua Barbie Girl",
+    "hint": "Vidám, játékos műanyag popduett."
+  },
+  {
+    "id": "int_159",
+    "title": "Macarena",
+    "artist": "Los del Río",
+    "year": 1993,
+    "decade": 1990,
+    "tags": [
+      "international",
+      "latin",
+      "party"
+    ],
+    "audioRef": "Los del Rio Macarena",
+    "hint": "Minden esküvő és házibuli kötelező koreográfiája."
+  },
+  {
+    "id": "int_160",
+    "title": "Livin' la Vida Loca",
+    "artist": "Ricky Martin",
+    "year": 1999,
+    "decade": 1990,
+    "tags": [
+      "international",
+      "latin",
+      "pop"
+    ],
+    "audioRef": "Ricky Martin Livin la Vida Loca",
+    "hint": "Fúvósok, spanyol tűz és őrült tempó."
+  },
+  {
+    "id": "int_161",
+    "title": "Mambo No. 5",
+    "artist": "Lou Bega",
+    "year": 1999,
+    "decade": 1990,
+    "tags": [
+      "international",
+      "latin",
+      "pop"
+    ],
+    "audioRef": "Lou Bega Mambo No 5",
+    "hint": "Swinges fúvósok és női nevek sora."
+  },
+  {
+    "id": "int_162",
+    "title": "Believe",
+    "artist": "Cher",
+    "year": 1998,
+    "decade": 1990,
+    "tags": [
+      "international",
+      "pop",
+      "electronic",
+      "karaoke"
+    ],
+    "audioRef": "Cher Believe",
+    "hint": "Az első nagy vocoder/autotune sláger."
+  },
+  {
+    "id": "int_163",
+    "title": "Torn",
+    "artist": "Natalie Imbruglia",
+    "year": 1997,
+    "decade": 1990,
+    "tags": [
+      "international",
+      "pop",
+      "rock"
+    ],
+    "audioRef": "Natalie Imbruglia Torn",
+    "hint": "Napsütötte, keserédes gitárpop."
+  },
+  {
+    "id": "int_164",
+    "title": "Don't Speak",
+    "artist": "No Doubt",
+    "year": 1995,
+    "decade": 1990,
+    "tags": [
+      "international",
+      "rock",
+      "pop"
+    ],
+    "audioRef": "No Doubt Don't Speak",
+    "hint": "Drámai, spanyol gitáros szakítós ballada."
+  },
+  {
+    "id": "int_165",
+    "title": "All Star",
+    "artist": "Smash Mouth",
+    "year": 1999,
+    "decade": 1990,
+    "tags": [
+      "international",
+      "rock",
+      "movie"
+    ],
+    "audioRef": "Smash Mouth All Star",
+    "hint": "A zöld ogrés mese örök slágere."
+  },
+  {
+    "id": "int_166",
+    "title": "Basket Case",
+    "artist": "Green Day",
+    "year": 1994,
+    "decade": 1990,
+    "tags": [
+      "international",
+      "punk",
+      "rock"
+    ],
+    "audioRef": "Green Day Basket Case",
+    "hint": "Gyors, dallamos kaliforniai pop-punk."
+  },
+  {
+    "id": "int_167",
+    "title": "Black Hole Sun",
+    "artist": "Soundgarden",
+    "year": 1994,
+    "decade": 1990,
+    "tags": [
+      "international",
+      "rock",
+      "grunge"
+    ],
+    "audioRef": "Soundgarden Black Hole Sun",
+    "hint": "Pszichedelikus, lassú grunge-ballada."
+  },
+  {
+    "id": "int_168",
+    "title": "Killing Me Softly with His Song",
+    "artist": "Fugees",
+    "year": 1996,
+    "decade": 1990,
+    "tags": [
+      "international",
+      "hiphop",
+      "soul"
+    ],
+    "audioRef": "Fugees Killing Me Softly",
+    "hint": "Laza hiphop-alap és csodás női ének."
+  },
+  {
+    "id": "int_169",
+    "title": "Juicy",
+    "artist": "The Notorious B.I.G.",
+    "year": 1994,
+    "decade": 1990,
+    "tags": [
+      "international",
+      "hiphop",
+      "rap"
+    ],
+    "audioRef": "Notorious BIG Juicy",
+    "hint": "Meleg, nosztalgikus keleti parti hiphop."
+  },
+  {
+    "id": "int_170",
+    "title": "California Love",
+    "artist": "2Pac",
+    "year": 1995,
+    "decade": 1990,
+    "tags": [
+      "international",
+      "hiphop",
+      "rap"
+    ],
+    "audioRef": "2Pac California Love",
+    "hint": "Talk-box szintetizátor és napsütötte West Coast rap."
+  },
+  {
+    "id": "int_171",
+    "title": "Smooth",
+    "artist": "Santana feat. Rob Thomas",
+    "year": 1999,
+    "decade": 1990,
+    "tags": [
+      "international",
+      "rock",
+      "latin"
+    ],
+    "audioRef": "Santana Smooth",
+    "hint": "Forró latin gitárszóló és fúvósok."
+  },
+  {
+    "id": "int_172",
+    "title": "Genie in a Bottle",
+    "artist": "Christina Aguilera",
+    "year": 1999,
+    "decade": 1990,
+    "tags": [
+      "international",
+      "pop",
+      "rnb"
+    ],
+    "audioRef": "Christina Aguilera Genie in a Bottle",
+    "hint": "R&B-beütésű, selymes kilencvenes évekbeli pop."
+  },
+  {
+    "id": "int_173",
+    "title": "Angels",
+    "artist": "Robbie Williams",
+    "year": 1997,
+    "decade": 1990,
+    "tags": [
+      "international",
+      "pop",
+      "karaoke"
+    ],
+    "audioRef": "Robbie Williams Angels",
+    "hint": "Összeborulós brit zongorás-gitáros ballada."
+  },
+  {
+    "id": "int_174",
+    "title": "One",
+    "artist": "U2",
+    "year": 1991,
+    "decade": 1990,
+    "tags": [
+      "international",
+      "rock",
+      "classic"
+    ],
+    "audioRef": "U2 One",
+    "hint": "Lassú, mély érzelmekkel teli rockhimnusz."
+  },
+  {
+    "id": "int_175",
+    "title": "Black or White",
+    "artist": "Michael Jackson",
+    "year": 1991,
+    "decade": 1990,
+    "tags": [
+      "international",
+      "pop",
+      "rock"
+    ],
+    "audioRef": "Michael Jackson Black or White",
+    "hint": "Vidám, pörgős elektromos gitárriff."
+  },
+  {
+    "id": "int_176",
+    "title": "Vogue",
+    "artist": "Madonna",
+    "year": 1990,
+    "decade": 1990,
+    "tags": [
+      "international",
+      "pop",
+      "house"
+    ],
+    "audioRef": "Madonna Vogue",
+    "hint": "Kifutó-hangulatú house-pop suttogással."
+  },
+  {
+    "id": "int_177",
+    "title": "Frozen",
+    "artist": "Madonna",
+    "year": 1998,
+    "decade": 1990,
+    "tags": [
+      "international",
+      "electronic",
+      "pop"
+    ],
+    "audioRef": "Madonna Frozen",
+    "hint": "Misztikus vonósok és lassú elektronika."
+  },
+  {
+    "id": "int_178",
+    "title": "No Diggity",
+    "artist": "Blackstreet",
+    "year": 1996,
+    "decade": 1990,
+    "tags": [
+      "international",
+      "rnb",
+      "hiphop"
+    ],
+    "audioRef": "Blackstreet No Diggity",
+    "hint": "Laza, sikkes billentyűs R&B."
+  },
+  {
+    "id": "int_179",
+    "title": "Around the World",
+    "artist": "Daft Punk",
+    "year": 1997,
+    "decade": 1990,
+    "tags": [
+      "international",
+      "electronic",
+      "house"
+    ],
+    "audioRef": "Daft Punk Around the World",
+    "hint": "Egyetlen ismétlődő vocoderes mondat és funky basszus."
+  },
+  {
+    "id": "int_180",
+    "title": "Firestarter",
+    "artist": "The Prodigy",
+    "year": 1996,
+    "decade": 1990,
+    "tags": [
+      "international",
+      "electronic",
+      "rave"
+    ],
+    "audioRef": "The Prodigy Firestarter",
+    "hint": "Agresszív breakbeat és torzított gitárminta."
+  },
+  {
+    "id": "int_181",
+    "title": "Teardrop",
+    "artist": "Massive Attack",
+    "year": 1998,
+    "decade": 1990,
+    "tags": [
+      "international",
+      "electronic",
+      "triphop"
+    ],
+    "audioRef": "Massive Attack Teardrop",
+    "hint": "Szívdobbanás-ritmus és csembaló."
+  },
+  {
+    "id": "int_182",
+    "title": "Truly Madly Deeply",
+    "artist": "Savage Garden",
+    "year": 1997,
+    "decade": 1990,
+    "tags": [
+      "international",
+      "pop",
+      "karaoke"
+    ],
+    "audioRef": "Savage Garden Truly Madly Deeply",
+    "hint": "Romantikus kilencvenes évekbeli popballada."
+  },
+  {
+    "id": "int_183",
+    "title": "Brimful of Asha",
+    "artist": "Cornershop",
+    "year": 1997,
+    "decade": 1990,
+    "tags": [
+      "international",
+      "indie",
+      "pop"
+    ],
+    "audioRef": "Cornershop Brimful of Asha",
+    "hint": "Pörgős, napsütötte remix-sláger."
+  },
+  {
+    "id": "int_184",
+    "title": "MMMBop",
+    "artist": "Hanson",
+    "year": 1997,
+    "decade": 1990,
+    "tags": [
+      "international",
+      "pop",
+      "retro"
+    ],
+    "audioRef": "Hanson MMMBop",
+    "hint": "Három testvér fülbemászó gitárpopja."
+  },
+  {
+    "id": "int_185",
+    "title": "Ironic",
+    "artist": "Alanis Morissette",
+    "year": 1995,
+    "decade": 1990,
+    "tags": [
+      "international",
+      "rock",
+      "pop"
+    ],
+    "audioRef": "Alanis Morissette Ironic",
+    "hint": "Későbbi élethelyzetekről szóló gitár-pop."
+  },
+  {
+    "id": "int_186",
+    "title": "Breakfast at Tiffany's",
+    "artist": "Deep Blue Something",
+    "year": 1995,
+    "decade": 1990,
+    "tags": [
+      "international",
+      "rock",
+      "pop"
+    ],
+    "audioRef": "Deep Blue Something Breakfast at Tiffanys",
+    "hint": "Egy régi filmről szóló kilencvenes évekbeli dal."
+  },
+  {
+    "id": "int_187",
+    "title": "Say My Name",
+    "artist": "Destiny's Child",
+    "year": 1999,
+    "decade": 1990,
+    "tags": [
+      "international",
+      "rnb",
+      "pop"
+    ],
+    "audioRef": "Destinys Child Say My Name",
+    "hint": "Szaggatott vokálok és pörgős R&B."
+  },
+  {
+    "id": "int_188",
+    "title": "Bailamos",
+    "artist": "Enrique Iglesias",
+    "year": 1999,
+    "decade": 1990,
+    "tags": [
+      "international",
+      "latin",
+      "pop"
+    ],
+    "audioRef": "Enrique Iglesias Bailamos",
+    "hint": "Spanyol gitár és érzelmes táncpop."
+  },
+  {
+    "id": "int_189",
+    "title": "Iris",
+    "artist": "Goo Goo Dolls",
+    "year": 1998,
+    "decade": 1990,
+    "tags": [
+      "international",
+      "rock",
+      "movie"
+    ],
+    "audioRef": "Goo Goo Dolls Iris",
+    "hint": "Vonósokkal megtámogatott gitárballada."
+  },
+  {
+    "id": "int_190",
+    "title": "All I Want for Christmas Is You",
+    "artist": "Mariah Carey",
+    "year": 1994,
+    "decade": 1990,
+    "tags": [
+      "international",
+      "pop",
+      "holiday",
+      "karaoke"
+    ],
+    "audioRef": "Mariah Carey All I Want for Christmas Is You",
+    "hint": "Modern ünnepi klasszikus csengőszóval."
+  },
+  {
+    "id": "int_191",
+    "title": "Lose Yourself",
+    "artist": "Eminem",
+    "year": 2002,
+    "decade": 2000,
+    "tags": [
+      "international",
+      "hiphop",
+      "movie"
+    ],
+    "audioRef": "Eminem Lose Yourself",
+    "hint": "Feszültségkeltő zongora és monoton gitárfutam."
+  },
+  {
+    "id": "int_192",
+    "title": "The Real Slim Shady",
+    "artist": "Eminem",
+    "year": 2000,
+    "decade": 2000,
+    "tags": [
+      "international",
+      "hiphop",
+      "rap"
+    ],
+    "audioRef": "Eminem The Real Slim Shady",
+    "hint": "Csembalós, játékos és szarkasztikus rap."
+  },
+  {
+    "id": "int_193",
+    "title": "Crazy in Love",
+    "artist": "Beyoncé feat. Jay-Z",
+    "year": 2003,
+    "decade": 2000,
+    "tags": [
+      "international",
+      "pop",
+      "rnb"
+    ],
+    "audioRef": "Beyonce Crazy in Love",
+    "hint": "Energikus hetvenes évekbeli fúvósminta."
+  },
+  {
+    "id": "int_194",
+    "title": "Single Ladies",
+    "artist": "Beyoncé",
+    "year": 2008,
+    "decade": 2000,
+    "tags": [
+      "international",
+      "pop",
+      "rnb"
+    ],
+    "audioRef": "Beyonce Single Ladies",
+    "hint": "Taps és jellegzetes ujjmutogató ritmus."
+  },
+  {
+    "id": "int_195",
+    "title": "Seven Nation Army",
+    "artist": "The White Stripes",
+    "year": 2003,
+    "decade": 2000,
+    "tags": [
+      "international",
+      "rock",
+      "classic"
+    ],
+    "audioRef": "The White Stripes Seven Nation Army",
+    "hint": "Stadionokban is skandált hét hangjegyű riff."
+  },
+  {
+    "id": "int_196",
+    "title": "Rehab",
+    "artist": "Amy Winehouse",
+    "year": 2006,
+    "decade": 2000,
+    "tags": [
+      "international",
+      "soul",
+      "pop"
+    ],
+    "audioRef": "Amy Winehouse Rehab",
+    "hint": "Retro soul-hangulat, taps és fúvósok."
+  },
+  {
+    "id": "int_197",
+    "title": "Back to Black",
+    "artist": "Amy Winehouse",
+    "year": 2006,
+    "decade": 2000,
+    "tags": [
+      "international",
+      "soul",
+      "pop"
+    ],
+    "audioRef": "Amy Winehouse Back to Black",
+    "hint": "Hatvanas évek ihletésű sötét, drámai soul."
+  },
+  {
+    "id": "int_198",
+    "title": "Poker Face",
+    "artist": "Lady Gaga",
+    "year": 2008,
+    "decade": 2000,
+    "tags": [
+      "international",
+      "pop",
+      "electronic"
+    ],
+    "audioRef": "Lady Gaga Poker Face",
+    "hint": "Elektropop lüktetés a kétezres évek végéről."
+  },
+  {
+    "id": "int_199",
+    "title": "Bad Romance",
+    "artist": "Lady Gaga",
+    "year": 2009,
+    "decade": 2000,
+    "tags": [
+      "international",
+      "pop",
+      "electronic"
+    ],
+    "audioRef": "Lady Gaga Bad Romance",
+    "hint": "Rah-rah-ah-ah-ah! Stadionos elektropop."
+  },
+  {
+    "id": "int_200",
+    "title": "Viva La Vida",
+    "artist": "Coldplay",
+    "year": 2008,
+    "decade": 2000,
+    "tags": [
+      "international",
+      "pop",
+      "rock"
+    ],
+    "audioRef": "Coldplay Viva La Vida",
+    "hint": "Ütemes vonósnégyes-pulzálás."
+  },
+  {
+    "id": "int_201",
+    "title": "Clocks",
+    "artist": "Coldplay",
+    "year": 2002,
+    "decade": 2000,
+    "tags": [
+      "international",
+      "rock",
+      "pop"
+    ],
+    "audioRef": "Coldplay Clocks",
+    "hint": "Hipnotikus, gyorsan ismétlődő zongora-arpeggio."
+  },
+  {
+    "id": "int_202",
+    "title": "Fix You",
+    "artist": "Coldplay",
+    "year": 2005,
+    "decade": 2000,
+    "tags": [
+      "international",
+      "rock",
+      "pop"
+    ],
+    "audioRef": "Coldplay Fix You",
+    "hint": "Csendes orgonából építkező, katartikus ballada."
+  },
+  {
+    "id": "int_203",
+    "title": "In da Club",
+    "artist": "50 Cent",
+    "year": 2003,
+    "decade": 2000,
+    "tags": [
+      "international",
+      "hiphop",
+      "rap"
+    ],
+    "audioRef": "50 Cent In da Club",
+    "hint": "Legendás szintetizátor-vonós és születésnapi intro."
+  },
+  {
+    "id": "int_204",
+    "title": "Toxic",
+    "artist": "Britney Spears",
+    "year": 2003,
+    "decade": 2000,
+    "tags": [
+      "international",
+      "pop",
+      "electronic"
+    ],
+    "audioRef": "Britney Spears Toxic",
+    "hint": "Bollywood-vonósok és feszült elektropop."
+  },
+  {
+    "id": "int_205",
+    "title": "Mr. Brightside",
+    "artist": "The Killers",
+    "year": 2003,
+    "decade": 2000,
+    "tags": [
+      "international",
+      "rock",
+      "indie",
+      "karaoke"
+    ],
+    "audioRef": "The Killers Mr Brightside",
+    "hint": "Csillogó gitár, örökzöld bulihimnusz."
+  },
+  {
+    "id": "int_206",
+    "title": "Hey Ya!",
+    "artist": "OutKast",
+    "year": 2003,
+    "decade": 2000,
+    "tags": [
+      "international",
+      "hiphop",
+      "funk"
+    ],
+    "audioRef": "OutKast Hey Ya",
+    "hint": "Pörgős akusztikus gitár és jókedv."
+  },
+  {
+    "id": "int_207",
+    "title": "Umbrella",
+    "artist": "Rihanna feat. Jay-Z",
+    "year": 2007,
+    "decade": 2000,
+    "tags": [
+      "international",
+      "pop",
+      "rnb"
+    ],
+    "audioRef": "Rihanna Umbrella",
+    "hint": "Jellegzetes dobgép-ütem és esős refrén."
+  },
+  {
+    "id": "int_208",
+    "title": "Hips Don't Lie",
+    "artist": "Shakira feat. Wyclef Jean",
+    "year": 2006,
+    "decade": 2000,
+    "tags": [
+      "international",
+      "latin",
+      "pop"
+    ],
+    "audioRef": "Shakira Hips Don't Lie",
+    "hint": "Lendületes fúvósok és kolumbiai ritmus."
+  },
+  {
+    "id": "int_209",
+    "title": "Whenever, Wherever",
+    "artist": "Shakira",
+    "year": 2001,
+    "decade": 2000,
+    "tags": [
+      "international",
+      "latin",
+      "pop"
+    ],
+    "audioRef": "Shakira Whenever Wherever",
+    "hint": "Pánsíp és pattogó latin-pop."
+  },
+  {
+    "id": "int_210",
+    "title": "One More Time",
+    "artist": "Daft Punk",
+    "year": 2000,
+    "decade": 2000,
+    "tags": [
+      "international",
+      "electronic",
+      "house"
+    ],
+    "audioRef": "Daft Punk One More Time",
+    "hint": "Fényes fúvós hangminta és euforikus house."
+  },
+  {
+    "id": "int_211",
+    "title": "Harder, Better, Faster, Stronger",
+    "artist": "Daft Punk",
+    "year": 2001,
+    "decade": 2000,
+    "tags": [
+      "international",
+      "electronic",
+      "house"
+    ],
+    "audioRef": "Daft Punk Harder Better Faster Stronger",
+    "hint": "Robotikus hang és funkos alap."
+  },
+  {
+    "id": "int_212",
+    "title": "In the End",
+    "artist": "Linkin Park",
+    "year": 2000,
+    "decade": 2000,
+    "tags": [
+      "international",
+      "rock",
+      "numetal"
+    ],
+    "audioRef": "Linkin Park In the End",
+    "hint": "Magányos zongora és rap-rock dinamika."
+  },
+  {
+    "id": "int_213",
+    "title": "Numb",
+    "artist": "Linkin Park",
+    "year": 2003,
+    "decade": 2000,
+    "tags": [
+      "international",
+      "rock",
+      "numetal"
+    ],
+    "audioRef": "Linkin Park Numb",
+    "hint": "Éteri szintetizátor és dühös refrén."
+  },
+  {
+    "id": "int_214",
+    "title": "Boulevard of Broken Dreams",
+    "artist": "Green Day",
+    "year": 2004,
+    "decade": 2000,
+    "tags": [
+      "international",
+      "rock",
+      "indie"
+    ],
+    "audioRef": "Green Day Boulevard of Broken Dreams",
+    "hint": "Remegő elektromos gitár és magányos hangulat."
+  },
+  {
+    "id": "int_215",
+    "title": "Feel Good Inc.",
+    "artist": "Gorillaz",
+    "year": 2005,
+    "decade": 2000,
+    "tags": [
+      "international",
+      "indie",
+      "hiphop"
+    ],
+    "audioRef": "Gorillaz Feel Good Inc",
+    "hint": "Kacagás után sötét, dögös basszus."
+  },
+  {
+    "id": "int_216",
+    "title": "Crazy",
+    "artist": "Gnarls Barkley",
+    "year": 2006,
+    "decade": 2000,
+    "tags": [
+      "international",
+      "soul",
+      "pop"
+    ],
+    "audioRef": "Gnarls Barkley Crazy",
+    "hint": "Spagetti-western hangulatú soul."
+  },
+  {
+    "id": "int_217",
+    "title": "Chasing Cars",
+    "artist": "Snow Patrol",
+    "year": 2006,
+    "decade": 2000,
+    "tags": [
+      "international",
+      "rock",
+      "indie"
+    ],
+    "audioRef": "Snow Patrol Chasing Cars",
+    "hint": "Kórházsorozatos, meghitt gitárballada."
+  },
+  {
+    "id": "int_218",
+    "title": "Use Somebody",
+    "artist": "Kings of Leon",
+    "year": 2008,
+    "decade": 2000,
+    "tags": [
+      "international",
+      "rock",
+      "indie"
+    ],
+    "audioRef": "Kings of Leon Use Somebody",
+    "hint": "Rekedtes ének és stadion-indie dob."
+  },
+  {
+    "id": "int_219",
+    "title": "Sex on Fire",
+    "artist": "Kings of Leon",
+    "year": 2008,
+    "decade": 2000,
+    "tags": [
+      "international",
+      "rock",
+      "indie"
+    ],
+    "audioRef": "Kings of Leon Sex on Fire",
+    "hint": "Csilingelő, feszült gitár-bevezető."
+  },
+  {
+    "id": "int_220",
+    "title": "I Kissed a Girl",
+    "artist": "Katy Perry",
+    "year": 2008,
+    "decade": 2000,
+    "tags": [
+      "international",
+      "pop",
+      "rock"
+    ],
+    "audioRef": "Katy Perry I Kissed a Girl",
+    "hint": "Dögös szintibasszus és merész pop."
+  },
+  {
+    "id": "int_221",
+    "title": "Hot n Cold",
+    "artist": "Katy Perry",
+    "year": 2008,
+    "decade": 2000,
+    "tags": [
+      "international",
+      "pop",
+      "karaoke"
+    ],
+    "audioRef": "Katy Perry Hot n Cold",
+    "hint": "Pattogó, ellentétekkel játszó popsláger."
+  },
+  {
+    "id": "int_222",
+    "title": "I Gotta Feeling",
+    "artist": "The Black Eyed Peas",
+    "year": 2009,
+    "decade": 2000,
+    "tags": [
+      "international",
+      "pop",
+      "electronic",
+      "karaoke"
+    ],
+    "audioRef": "Black Eyed Peas I Gotta Feeling",
+    "hint": "Örök éjszakai buli-beindító."
+  },
+  {
+    "id": "int_223",
+    "title": "Empire State of Mind",
+    "artist": "Jay-Z feat. Alicia Keys",
+    "year": 2009,
+    "decade": 2000,
+    "tags": [
+      "international",
+      "hiphop",
+      "pop"
+    ],
+    "audioRef": "Jay-Z Alicia Keys Empire State of Mind",
+    "hint": "Nagyvárosi himnusz szárnyaló zongorával."
+  },
+  {
+    "id": "int_224",
+    "title": "Stronger",
+    "artist": "Kanye West",
+    "year": 2007,
+    "decade": 2000,
+    "tags": [
+      "international",
+      "hiphop",
+      "electronic"
+    ],
+    "audioRef": "Kanye West Stronger",
+    "hint": "Robotikus elektronikus minta hiphop ütemen."
+  },
+  {
+    "id": "int_225",
+    "title": "Gold Digger",
+    "artist": "Kanye West feat. Jamie Foxx",
+    "year": 2005,
+    "decade": 2000,
+    "tags": [
+      "international",
+      "hiphop",
+      "rap"
+    ],
+    "audioRef": "Kanye West Gold Digger",
+    "hint": "Régi soul-minta és humoros rap."
+  },
+  {
+    "id": "int_226",
+    "title": "Yeah!",
+    "artist": "Usher feat. Lil Jon & Ludacris",
+    "year": 2004,
+    "decade": 2000,
+    "tags": [
+      "international",
+      "rnb",
+      "hiphop"
+    ],
+    "audioRef": "Usher Yeah",
+    "hint": "A legismertebb háromszög- és szintimotívum."
+  },
+  {
+    "id": "int_227",
+    "title": "SexyBack",
+    "artist": "Justin Timberlake",
+    "year": 2006,
+    "decade": 2000,
+    "tags": [
+      "international",
+      "pop",
+      "electronic"
+    ],
+    "audioRef": "Justin Timberlake SexyBack",
+    "hint": "Feszes, torzított Timbaland-ütem."
+  },
+  {
+    "id": "int_228",
+    "title": "Complicated",
+    "artist": "Avril Lavigne",
+    "year": 2002,
+    "decade": 2000,
+    "tags": [
+      "international",
+      "pop",
+      "rock"
+    ],
+    "audioRef": "Avril Lavigne Complicated",
+    "hint": "Deszkás, fiatalos gitárpop."
+  },
+  {
+    "id": "int_229",
+    "title": "Sk8er Boi",
+    "artist": "Avril Lavigne",
+    "year": 2002,
+    "decade": 2000,
+    "tags": [
+      "international",
+      "pop",
+      "rock"
+    ],
+    "audioRef": "Avril Lavigne Sk8er Boi",
+    "hint": "Pörgős, történetmesélős pop-punk."
+  },
+  {
+    "id": "int_230",
+    "title": "Since U Been Gone",
+    "artist": "Kelly Clarkson",
+    "year": 2004,
+    "decade": 2000,
+    "tags": [
+      "international",
+      "pop",
+      "rock",
+      "karaoke"
+    ],
+    "audioRef": "Kelly Clarkson Since U Been Gone",
+    "hint": "Két gitárütés után felszabadító refrén."
+  },
+  {
+    "id": "int_231",
+    "title": "Bleeding Love",
+    "artist": "Leona Lewis",
+    "year": 2007,
+    "decade": 2000,
+    "tags": [
+      "international",
+      "pop",
+      "rnb"
+    ],
+    "audioRef": "Leona Lewis Bleeding Love",
+    "hint": "Erőteljes orgona-ütem és drámai ének."
+  },
+  {
+    "id": "int_232",
+    "title": "Halo",
+    "artist": "Beyoncé",
+    "year": 2008,
+    "decade": 2000,
+    "tags": [
+      "international",
+      "pop",
+      "rnb"
+    ],
+    "audioRef": "Beyonce Halo",
+    "hint": "Fényes zongoraakkordok és nagyívű refrén."
+  },
+  {
+    "id": "int_233",
+    "title": "Apologize",
+    "artist": "Timbaland feat. OneRepublic",
+    "year": 2007,
+    "decade": 2000,
+    "tags": [
+      "international",
+      "pop",
+      "rnb"
+    ],
+    "audioRef": "Timbaland OneRepublic Apologize",
+    "hint": "Szívszorító zongora modern ütemen."
+  },
+  {
+    "id": "int_234",
+    "title": "Bring Me to Life",
+    "artist": "Evanescence",
+    "year": 2003,
+    "decade": 2000,
+    "tags": [
+      "international",
+      "rock",
+      "movie"
+    ],
+    "audioRef": "Evanescence Bring Me to Life",
+    "hint": "Gótikus zongora és súlyos gitár-beütés."
+  },
+  {
+    "id": "int_235",
+    "title": "It's My Life",
+    "artist": "Bon Jovi",
+    "year": 2000,
+    "decade": 2000,
+    "tags": [
+      "international",
+      "rock",
+      "karaoke"
+    ],
+    "audioRef": "Bon Jovi It's My Life",
+    "hint": "Új évezredbe átmentett stadion-rock."
+  },
+  {
+    "id": "int_236",
+    "title": "Yellow",
+    "artist": "Coldplay",
+    "year": 2000,
+    "decade": 2000,
+    "tags": [
+      "international",
+      "rock",
+      "indie"
+    ],
+    "audioRef": "Coldplay Yellow",
+    "hint": "Tiszta, akusztikus-elektromos gitárszerelem."
+  },
+  {
+    "id": "int_237",
+    "title": "I Bet You Look Good on the Dancefloor",
+    "artist": "Arctic Monkeys",
+    "year": 2005,
+    "decade": 2000,
+    "tags": [
+      "international",
+      "rock",
+      "indie"
+    ],
+    "audioRef": "Arctic Monkeys I Bet You Look Good on the Dancefloor",
+    "hint": "Pörgős brit indie-garázsrock."
+  },
+  {
+    "id": "int_238",
+    "title": "Take Me Out",
+    "artist": "Franz Ferdinand",
+    "year": 2004,
+    "decade": 2000,
+    "tags": [
+      "international",
+      "rock",
+      "indie"
+    ],
+    "audioRef": "Franz Ferdinand Take Me Out",
+    "hint": "Hirtelen tempóváltás és táncos gitár."
+  },
+  {
+    "id": "int_239",
+    "title": "Paper Planes",
+    "artist": "M.I.A.",
+    "year": 2007,
+    "decade": 2000,
+    "tags": [
+      "international",
+      "hiphop",
+      "indie"
+    ],
+    "audioRef": "MIA Paper Planes",
+    "hint": "Csilingelő pénztárgép és lázadó hangulat."
+  },
+  {
+    "id": "int_240",
+    "title": "Beautiful Day",
+    "artist": "U2",
+    "year": 2000,
+    "decade": 2000,
+    "tags": [
+      "international",
+      "rock",
+      "pop"
+    ],
+    "audioRef": "U2 Beautiful Day",
+    "hint": "Optimista, csillogó dobgép és gitár."
+  },
+  {
+    "id": "int_241",
+    "title": "Rolling in the Deep",
+    "artist": "Adele",
+    "year": 2010,
+    "decade": 2010,
+    "tags": [
+      "international",
+      "pop",
+      "soul"
+    ],
+    "audioRef": "Adele Rolling in the Deep",
+    "hint": "Száraz akusztikus gitár és lábdob."
+  },
+  {
+    "id": "int_242",
+    "title": "Someone Like You",
+    "artist": "Adele",
+    "year": 2011,
+    "decade": 2010,
+    "tags": [
+      "international",
+      "pop",
+      "karaoke"
+    ],
+    "audioRef": "Adele Someone Like You",
+    "hint": "Csak egy zongora és egy összetört szív."
+  },
+  {
+    "id": "int_243",
+    "title": "Hello",
+    "artist": "Adele",
+    "year": 2015,
+    "decade": 2010,
+    "tags": [
+      "international",
+      "pop",
+      "soul"
+    ],
+    "audioRef": "Adele Hello",
+    "hint": "Drámai, lassú zongorás visszatérés."
+  },
+  {
+    "id": "int_244",
+    "title": "Get Lucky",
+    "artist": "Daft Punk feat. Pharrell Williams",
+    "year": 2013,
+    "decade": 2010,
+    "tags": [
+      "international",
+      "disco",
+      "electronic"
+    ],
+    "audioRef": "Daft Punk Get Lucky",
+    "hint": "Funkos ritmusgitár és vocoderes hangzás."
+  },
+  {
+    "id": "int_245",
+    "title": "Uptown Funk",
+    "artist": "Mark Ronson feat. Bruno Mars",
+    "year": 2014,
+    "decade": 2010,
+    "tags": [
+      "international",
+      "funk",
+      "pop"
+    ],
+    "audioRef": "Mark Ronson Uptown Funk",
+    "hint": "Szuper feszes basszus és retró fúvósok."
+  },
+  {
+    "id": "int_246",
+    "title": "Shape of You",
+    "artist": "Ed Sheeran",
+    "year": 2017,
+    "decade": 2010,
+    "tags": [
+      "international",
+      "pop",
+      "karaoke"
+    ],
+    "audioRef": "Ed Sheeran Shape of You",
+    "hint": "Trópusi marimba-loop négy hangból."
+  },
+  {
+    "id": "int_247",
+    "title": "Thinking Out Loud",
+    "artist": "Ed Sheeran",
+    "year": 2014,
+    "decade": 2010,
+    "tags": [
+      "international",
+      "pop",
+      "soul"
+    ],
+    "audioRef": "Ed Sheeran Thinking Out Loud",
+    "hint": "Esküvői, lassú akusztikus gitárballada."
+  },
+  {
+    "id": "int_248",
+    "title": "Bad Guy",
+    "artist": "Billie Eilish",
+    "year": 2019,
+    "decade": 2010,
+    "tags": [
+      "international",
+      "pop",
+      "electronic"
+    ],
+    "audioRef": "Billie Eilish Bad Guy",
+    "hint": "Suttogó ének és ugráló basszus."
+  },
+  {
+    "id": "int_249",
+    "title": "Blinding Lights",
+    "artist": "The Weeknd",
+    "year": 2019,
+    "decade": 2010,
+    "tags": [
+      "international",
+      "synthpop",
+      "pop"
+    ],
+    "audioRef": "The Weeknd Blinding Lights",
+    "hint": "Nyolcvanas éveket idéző neon-szintetizátor."
+  },
+  {
+    "id": "int_250",
+    "title": "Starboy",
+    "artist": "The Weeknd feat. Daft Punk",
+    "year": 2016,
+    "decade": 2010,
+    "tags": [
+      "international",
+      "pop",
+      "electronic"
+    ],
+    "audioRef": "The Weeknd Starboy",
+    "hint": "Sötét, minimál zongora és basszus."
+  },
+  {
+    "id": "int_251",
+    "title": "Can't Feel My Face",
+    "artist": "The Weeknd",
+    "year": 2015,
+    "decade": 2010,
+    "tags": [
+      "international",
+      "pop",
+      "funk"
+    ],
+    "audioRef": "The Weeknd Can't Feel My Face",
+    "hint": "Michael Jackson-hangulatú modern pop."
+  },
+  {
+    "id": "int_252",
+    "title": "Shake It Off",
+    "artist": "Taylor Swift",
+    "year": 2014,
+    "decade": 2010,
+    "tags": [
+      "international",
+      "pop",
+      "karaoke"
+    ],
+    "audioRef": "Taylor Swift Shake It Off",
+    "hint": "Vidám fúvósok és pergő dob."
+  },
+  {
+    "id": "int_253",
+    "title": "Blank Space",
+    "artist": "Taylor Swift",
+    "year": 2014,
+    "decade": 2010,
+    "tags": [
+      "international",
+      "pop",
+      "synthpop"
+    ],
+    "audioRef": "Taylor Swift Blank Space",
+    "hint": "Kattogó toll és szarkasztikus pop."
+  },
+  {
+    "id": "int_254",
+    "title": "Shallow",
+    "artist": "Lady Gaga & Bradley Cooper",
+    "year": 2018,
+    "decade": 2010,
+    "tags": [
+      "international",
+      "pop",
+      "movie",
+      "karaoke"
+    ],
+    "audioRef": "Lady Gaga Bradley Cooper Shallow",
+    "hint": "Akusztikus gitárból robbanó filmduett."
+  },
+  {
+    "id": "int_255",
+    "title": "Wake Me Up",
+    "artist": "Avicii",
+    "year": 2013,
+    "decade": 2010,
+    "tags": [
+      "international",
+      "electronic",
+      "folk"
+    ],
+    "audioRef": "Avicii Wake Me Up",
+    "hint": "Country-gitár és fesztivál-elektronika."
+  },
+  {
+    "id": "int_256",
+    "title": "Levels",
+    "artist": "Avicii",
+    "year": 2011,
+    "decade": 2010,
+    "tags": [
+      "international",
+      "electronic",
+      "house"
+    ],
+    "audioRef": "Avicii Levels",
+    "hint": "Euforikus, ikonikus EDM szintetizátor."
+  },
+  {
+    "id": "int_257",
+    "title": "Titanium",
+    "artist": "David Guetta feat. Sia",
+    "year": 2011,
+    "decade": 2010,
+    "tags": [
+      "international",
+      "electronic",
+      "pop"
+    ],
+    "audioRef": "David Guetta Sia Titanium",
+    "hint": "Csendes kezdet után robbanó klubhimnusz."
+  },
+  {
+    "id": "int_258",
+    "title": "Chandelier",
+    "artist": "Sia",
+    "year": 2014,
+    "decade": 2010,
+    "tags": [
+      "international",
+      "pop",
+      "karaoke"
+    ],
+    "audioRef": "Sia Chandelier",
+    "hint": "Elképesztően magas, drámai refrén."
+  },
+  {
+    "id": "int_259",
+    "title": "Somebody That I Used to Know",
+    "artist": "Gotye feat. Kimbra",
+    "year": 2011,
+    "decade": 2010,
+    "tags": [
+      "international",
+      "indie",
+      "pop"
+    ],
+    "audioRef": "Gotye Somebody That I Used to Know",
+    "hint": "Xilofon és emlékezetes szakítós duett."
+  },
+  {
+    "id": "int_260",
+    "title": "Happy",
+    "artist": "Pharrell Williams",
+    "year": 2013,
+    "decade": 2010,
+    "tags": [
+      "international",
+      "pop",
+      "movie"
+    ],
+    "audioRef": "Pharrell Williams Happy",
+    "hint": "Taps és megállíthatatlan jókedv."
+  },
+  {
+    "id": "int_261",
+    "title": "Despacito",
+    "artist": "Luis Fonsi feat. Daddy Yankee",
+    "year": 2017,
+    "decade": 2010,
+    "tags": [
+      "international",
+      "latin",
+      "pop"
+    ],
+    "audioRef": "Luis Fonsi Despacito",
+    "hint": "A nyár legnézettebb latin-pop slágere."
+  },
+  {
+    "id": "int_262",
+    "title": "Counting Stars",
+    "artist": "OneRepublic",
+    "year": 2013,
+    "decade": 2010,
+    "tags": [
+      "international",
+      "pop",
+      "rock"
+    ],
+    "audioRef": "OneRepublic Counting Stars",
+    "hint": "Gyors, ritmusos akusztikus gitár."
+  },
+  {
+    "id": "int_263",
+    "title": "Radioactive",
+    "artist": "Imagine Dragons",
+    "year": 2012,
+    "decade": 2010,
+    "tags": [
+      "international",
+      "rock",
+      "electronic"
+    ],
+    "audioRef": "Imagine Dragons Radioactive",
+    "hint": "Mély légvétel és dübörgő dobok."
+  },
+  {
+    "id": "int_264",
+    "title": "Believer",
+    "artist": "Imagine Dragons",
+    "year": 2017,
+    "decade": 2010,
+    "tags": [
+      "international",
+      "rock",
+      "pop"
+    ],
+    "audioRef": "Imagine Dragons Believer",
+    "hint": "Ütős, törzsi dob-alapú stadionrock."
+  },
+  {
+    "id": "int_265",
+    "title": "Do I Wanna Know?",
+    "artist": "Arctic Monkeys",
+    "year": 2013,
+    "decade": 2010,
+    "tags": [
+      "international",
+      "rock",
+      "indie"
+    ],
+    "audioRef": "Arctic Monkeys Do I Wanna Know",
+    "hint": "Lassú, csábító gitárriff."
+  },
+  {
+    "id": "int_266",
+    "title": "Take Me to Church",
+    "artist": "Hozier",
+    "year": 2013,
+    "decade": 2010,
+    "tags": [
+      "international",
+      "indie",
+      "soul"
+    ],
+    "audioRef": "Hozier Take Me to Church",
+    "hint": "Bluesos, himnikus zongorás-kórusos dal."
+  },
+  {
+    "id": "int_267",
+    "title": "Royals",
+    "artist": "Lorde",
+    "year": 2013,
+    "decade": 2010,
+    "tags": [
+      "international",
+      "pop",
+      "indie"
+    ],
+    "audioRef": "Lorde Royals",
+    "hint": "Minimalista dob és csettintés."
+  },
+  {
+    "id": "int_268",
+    "title": "Thrift Shop",
+    "artist": "Macklemore & Ryan Lewis",
+    "year": 2012,
+    "decade": 2010,
+    "tags": [
+      "international",
+      "hiphop",
+      "comedy"
+    ],
+    "audioRef": "Macklemore Thrift Shop",
+    "hint": "Játékos, fúvós alapú hiphop."
+  },
+  {
+    "id": "int_269",
+    "title": "Old Town Road",
+    "artist": "Lil Nas X",
+    "year": 2019,
+    "decade": 2010,
+    "tags": [
+      "international",
+      "country",
+      "hiphop"
+    ],
+    "audioRef": "Lil Nas X Old Town Road",
+    "hint": "Country-bendzsó és trap ütemek."
+  },
+  {
+    "id": "int_270",
+    "title": "We Found Love",
+    "artist": "Rihanna feat. Calvin Harris",
+    "year": 2011,
+    "decade": 2010,
+    "tags": [
+      "international",
+      "electronic",
+      "pop"
+    ],
+    "audioRef": "Rihanna Calvin Harris We Found Love",
+    "hint": "Fesztivál-szinti és euforikus drop."
+  },
+  {
+    "id": "int_271",
+    "title": "Call Me Maybe",
+    "artist": "Carly Rae Jepsen",
+    "year": 2011,
+    "decade": 2010,
+    "tags": [
+      "international",
+      "pop",
+      "karaoke"
+    ],
+    "audioRef": "Carly Rae Jepsen Call Me Maybe",
+    "hint": "Vonósok és az évtized legfülbemászóbb refrénje."
+  },
+  {
+    "id": "int_272",
+    "title": "Roar",
+    "artist": "Katy Perry",
+    "year": 2013,
+    "decade": 2010,
+    "tags": [
+      "international",
+      "pop",
+      "karaoke"
+    ],
+    "audioRef": "Katy Perry Roar",
+    "hint": "Bátorító, menetelős pophimnusz."
+  },
+  {
+    "id": "int_273",
+    "title": "Dance Monkey",
+    "artist": "Tones and I",
+    "year": 2019,
+    "decade": 2010,
+    "tags": [
+      "international",
+      "pop",
+      "electronic"
+    ],
+    "audioRef": "Tones and I Dance Monkey",
+    "hint": "Egyedi hangszín és ugráló zongora."
+  },
+  {
+    "id": "int_274",
+    "title": "Gangnam Style",
+    "artist": "PSY",
+    "year": 2012,
+    "decade": 2010,
+    "tags": [
+      "international",
+      "kpop",
+      "dance"
+    ],
+    "audioRef": "PSY Gangnam Style",
+    "hint": "A lovaglós koreai világsiker."
+  },
+  {
+    "id": "int_275",
+    "title": "All of Me",
+    "artist": "John Legend",
+    "year": 2013,
+    "decade": 2010,
+    "tags": [
+      "international",
+      "pop",
+      "soul"
+    ],
+    "audioRef": "John Legend All of Me",
+    "hint": "Érzelmes, tiszta zongorás vallomás."
+  },
+  {
+    "id": "int_276",
+    "title": "Lean On",
+    "artist": "Major Lazer & DJ Snake",
+    "year": 2015,
+    "decade": 2010,
+    "tags": [
+      "international",
+      "electronic",
+      "pop"
+    ],
+    "audioRef": "Major Lazer Lean On",
+    "hint": "Egzotikus hangminta és klubos lüktetés."
+  },
+  {
+    "id": "int_277",
+    "title": "New Rules",
+    "artist": "Dua Lipa",
+    "year": 2017,
+    "decade": 2010,
+    "tags": [
+      "international",
+      "pop",
+      "dance"
+    ],
+    "audioRef": "Dua Lipa New Rules",
+    "hint": "Szabályrendszer szakítás után, friss pop."
+  },
+  {
+    "id": "int_278",
+    "title": "HUMBLE.",
+    "artist": "Kendrick Lamar",
+    "year": 2017,
+    "decade": 2010,
+    "tags": [
+      "international",
+      "hiphop",
+      "rap"
+    ],
+    "audioRef": "Kendrick Lamar HUMBLE",
+    "hint": "Egyszerű, kemény zongora-beütés."
+  },
+  {
+    "id": "int_279",
+    "title": "God's Plan",
+    "artist": "Drake",
+    "year": 2018,
+    "decade": 2010,
+    "tags": [
+      "international",
+      "hiphop",
+      "rap"
+    ],
+    "audioRef": "Drake Gods Plan",
+    "hint": "Lágy, fényes szintetizátor és rap."
+  },
+  {
+    "id": "int_280",
+    "title": "Hotline Bling",
+    "artist": "Drake",
+    "year": 2015,
+    "decade": 2010,
+    "tags": [
+      "international",
+      "hiphop",
+      "pop"
+    ],
+    "audioRef": "Drake Hotline Bling",
+    "hint": "Kényelmes, retró orgona-alapú sláger."
+  },
+  {
+    "id": "int_281",
+    "title": "Levitating",
+    "artist": "Dua Lipa",
+    "year": 2020,
+    "decade": 2020,
+    "tags": [
+      "international",
+      "disco",
+      "pop"
+    ],
+    "audioRef": "Dua Lipa Levitating",
+    "hint": "Modern diszkó-basszus csillogó hangulattal."
+  },
+  {
+    "id": "int_282",
+    "title": "Don't Start Now",
+    "artist": "Dua Lipa",
+    "year": 2019,
+    "decade": 2010,
+    "tags": [
+      "international",
+      "disco",
+      "pop"
+    ],
+    "audioRef": "Dua Lipa Don't Start Now",
+    "hint": "Kiváló basszusgitár és kolomp."
+  },
+  {
+    "id": "int_283",
+    "title": "As It Was",
+    "artist": "Harry Styles",
+    "year": 2022,
+    "decade": 2020,
+    "tags": [
+      "international",
+      "pop",
+      "synthpop"
+    ],
+    "audioRef": "Harry Styles As It Was",
+    "hint": "Pörgős, nosztalgikus billentyű-arpeggio."
+  },
+  {
+    "id": "int_284",
+    "title": "Flowers",
+    "artist": "Miley Cyrus",
+    "year": 2023,
+    "decade": 2020,
+    "tags": [
+      "international",
+      "pop",
+      "disco"
+    ],
+    "audioRef": "Miley Cyrus Flowers",
+    "hint": "Laza, önbizalmat adó vonós-basszusos pop."
+  },
+  {
+    "id": "int_285",
+    "title": "Watermelon Sugar",
+    "artist": "Harry Styles",
+    "year": 2020,
+    "decade": 2020,
+    "tags": [
+      "international",
+      "pop",
+      "funk"
+    ],
+    "audioRef": "Harry Styles Watermelon Sugar",
+    "hint": "Napsütötte, édes nyári fúvósok."
+  },
+  {
+    "id": "int_286",
+    "title": "Heat Waves",
+    "artist": "Glass Animals",
+    "year": 2020,
+    "decade": 2020,
+    "tags": [
+      "international",
+      "indie",
+      "pop"
+    ],
+    "audioRef": "Glass Animals Heat Waves",
+    "hint": "Álmodozó, júniusi éjszakai gitár-szinti."
+  },
+  {
+    "id": "int_287",
+    "title": "Stay",
+    "artist": "The Kid LAROI & Justin Bieber",
+    "year": 2021,
+    "decade": 2020,
+    "tags": [
+      "international",
+      "pop",
+      "synthpop"
+    ],
+    "audioRef": "The Kid LAROI Justin Bieber Stay",
+    "hint": "Villámgyors, vidám szintetizátor-loop."
+  },
+  {
+    "id": "int_288",
+    "title": "Anti-Hero",
+    "artist": "Taylor Swift",
+    "year": 2022,
+    "decade": 2020,
+    "tags": [
+      "international",
+      "pop",
+      "synthpop"
+    ],
+    "audioRef": "Taylor Swift Anti-Hero",
+    "hint": "Őszinte, önironikus elektropop."
+  },
+  {
+    "id": "int_289",
+    "title": "Cruel Summer",
+    "artist": "Taylor Swift",
+    "year": 2019,
+    "decade": 2010,
+    "tags": [
+      "international",
+      "pop",
+      "synthpop"
+    ],
+    "audioRef": "Taylor Swift Cruel Summer",
+    "hint": "Feszült, nyári üvöltözős pophimnusz."
+  },
+  {
+    "id": "int_290",
+    "title": "drivers license",
+    "artist": "Olivia Rodrigo",
+    "year": 2021,
+    "decade": 2020,
+    "tags": [
+      "international",
+      "pop",
+      "classic"
+    ],
+    "audioRef": "Olivia Rodrigo drivers license",
+    "hint": "Zongorás, megható tinédzser-ballada."
+  },
+  {
+    "id": "int_291",
+    "title": "good 4 u",
+    "artist": "Olivia Rodrigo",
+    "year": 2021,
+    "decade": 2020,
+    "tags": [
+      "international",
+      "pop",
+      "rock"
+    ],
+    "audioRef": "Olivia Rodrigo good 4 u",
+    "hint": "Pörgős, 2000-es évek hangulatú pop-punk."
+  },
+  {
+    "id": "int_292",
+    "title": "Save Your Tears",
+    "artist": "The Weeknd",
+    "year": 2020,
+    "decade": 2020,
+    "tags": [
+      "international",
+      "synthpop",
+      "pop"
+    ],
+    "audioRef": "The Weeknd Save Your Tears",
+    "hint": "Melankolikus, csillogó nyolcvanas évekbeli szinti."
+  },
+  {
+    "id": "int_293",
+    "title": "Dynamite",
+    "artist": "BTS",
+    "year": 2020,
+    "decade": 2020,
+    "tags": [
+      "international",
+      "kpop",
+      "disco"
+    ],
+    "audioRef": "BTS Dynamite",
+    "hint": "Funkos diszkó-pop hatalmas energiával."
+  },
+  {
+    "id": "int_294",
+    "title": "Unholy",
+    "artist": "Sam Smith & Kim Petras",
+    "year": 2022,
+    "decade": 2020,
+    "tags": [
+      "international",
+      "pop",
+      "electronic"
+    ],
+    "audioRef": "Sam Smith Kim Petras Unholy",
+    "hint": "Különleges, keleties kórus-hangzás."
+  },
+  {
+    "id": "int_295",
+    "title": "Calm Down",
+    "artist": "Rema & Selena Gomez",
+    "year": 2022,
+    "decade": 2020,
+    "tags": [
+      "international",
+      "afrobeats",
+      "pop"
+    ],
+    "audioRef": "Rema Selena Gomez Calm Down",
+    "hint": "Lágy, ringató afrobeat-ritmus."
+  },
+  {
+    "id": "int_296",
+    "title": "Leave the Door Open",
+    "artist": "Silk Sonic",
+    "year": 2021,
+    "decade": 2020,
+    "tags": [
+      "international",
+      "soul",
+      "rnb"
+    ],
+    "audioRef": "Silk Sonic Leave the Door Open",
+    "hint": "Hetvenes éveket idéző bársonyos soul."
+  },
+  {
+    "id": "int_297",
+    "title": "Espresso",
+    "artist": "Sabrina Carpenter",
+    "year": 2024,
+    "decade": 2020,
+    "tags": [
+      "international",
+      "pop",
+      "disco"
+    ],
+    "audioRef": "Sabrina Carpenter Espresso",
+    "hint": "Könnyed, nyári funk-pop sláger."
+  },
+  {
+    "id": "int_298",
+    "title": "Birds of a Feather",
+    "artist": "Billie Eilish",
+    "year": 2024,
+    "decade": 2020,
+    "tags": [
+      "international",
+      "pop",
+      "indie"
+    ],
+    "audioRef": "Billie Eilish Birds of a Feather",
+    "hint": "Derűs, szárnyaló basszus és ének."
+  },
+  {
+    "id": "int_299",
+    "title": "Die With A Smile",
+    "artist": "Lady Gaga & Bruno Mars",
+    "year": 2024,
+    "decade": 2020,
+    "tags": [
+      "international",
+      "pop",
+      "soul"
+    ],
+    "audioRef": "Lady Gaga Bruno Mars Die With A Smile",
+    "hint": "Retró gitáros-zongorás nagyduett."
+  },
+  {
+    "id": "int_300",
+    "title": "APT.",
+    "artist": "ROSÉ & Bruno Mars",
+    "year": 2024,
+    "decade": 2020,
+    "tags": [
+      "international",
+      "pop",
+      "rock"
+    ],
+    "audioRef": "ROSE Bruno Mars APT",
+    "hint": "Pörgős, kántálós modern bulihimnusz."
+  },
+  {
+    "id": "int_301",
+    "title": "The Twist",
+    "artist": "Chubby Checker",
+    "year": 1960,
+    "decade": 1960,
+    "tags": [
+      "international",
+      "rock",
+      "retro",
+      "party"
+    ],
+    "audioRef": "Chubby Checker The Twist",
+    "hint": "Világszerte táncőrületet indító hatvanas évekbeli rock and roll sláger."
+  },
+  {
+    "id": "int_302",
+    "title": "At Last",
+    "artist": "Etta James",
+    "year": 1960,
+    "decade": 1960,
+    "tags": [
+      "international",
+      "soul",
+      "ballad",
+      "retro"
+    ],
+    "audioRef": "Etta James At Last",
+    "hint": "Minden esküvő és film egyik legromantikusabb soul-örökzöldje."
+  },
+  {
+    "id": "int_303",
+    "title": "Georgia on My Mind",
+    "artist": "Ray Charles",
+    "year": 1960,
+    "decade": 1960,
+    "tags": [
+      "international",
+      "soul",
+      "retro"
+    ],
+    "audioRef": "Ray Charles Georgia on My Mind",
+    "hint": "Melegszívű, zongorás soul-klasszikus a hatvanas évek elejéről."
+  },
+  {
+    "id": "int_304",
+    "title": "Only the Lonely",
+    "artist": "Roy Orbison",
+    "year": 1960,
+    "decade": 1960,
+    "tags": [
+      "international",
+      "pop",
+      "retro"
+    ],
+    "audioRef": "Roy Orbison Only the Lonely",
+    "hint": "Operai erejű, drámai ballada a hatvanas évek elejéről."
+  },
+  {
+    "id": "int_305",
+    "title": "Runaway",
+    "artist": "Del Shannon",
+    "year": 1961,
+    "decade": 1960,
+    "tags": [
+      "international",
+      "rock",
+      "retro"
+    ],
+    "audioRef": "Del Shannon Runaway",
+    "hint": "Jellegzetes orgonaszólójú korai rock-örökzöld."
+  },
+  {
+    "id": "int_306",
+    "title": "Hit the Road Jack",
+    "artist": "Ray Charles",
+    "year": 1961,
+    "decade": 1960,
+    "tags": [
+      "international",
+      "soul",
+      "retro",
+      "karaoke"
+    ],
+    "audioRef": "Ray Charles Hit the Road Jack",
+    "hint": "Utánozhatatlan kérdezz-felelek refrénű soul-sláger."
+  },
+  {
+    "id": "int_307",
+    "title": "Blowin' in the Wind",
+    "artist": "Bob Dylan",
+    "year": 1962,
+    "decade": 1960,
+    "tags": [
+      "international",
+      "folk",
+      "retro"
+    ],
+    "audioRef": "Bob Dylan Blowin' in the Wind",
+    "hint": "A hatvanas évek egyik legfontosabb akusztikus folk-himnusza."
+  },
+  {
+    "id": "int_308",
+    "title": "Ring of Fire",
+    "artist": "Johnny Cash",
+    "year": 1963,
+    "decade": 1960,
+    "tags": [
+      "international",
+      "country",
+      "retro"
+    ],
+    "audioRef": "Johnny Cash Ring of Fire",
+    "hint": "Ikonikus mariachi trombitákkal fűszerezett country-klasszikus."
+  },
+  {
+    "id": "int_309",
+    "title": "Surfin' U.S.A.",
+    "artist": "The Beach Boys",
+    "year": 1963,
+    "decade": 1960,
+    "tags": [
+      "international",
+      "rock",
+      "summer",
+      "retro"
+    ],
+    "audioRef": "The Beach Boys Surfin' U.S.A.",
+    "hint": "Napfényes kaliforniai gitáros szörf-rock klasszikus."
+  },
+  {
+    "id": "int_310",
+    "title": "Be My Baby",
+    "artist": "The Ronettes",
+    "year": 1963,
+    "decade": 1960,
+    "tags": [
+      "international",
+      "pop",
+      "retro"
+    ],
+    "audioRef": "The Ronettes Be My Baby",
+    "hint": "Dübörgő dobbevezetésű, legendás lánycsapat-sláger."
+  },
+  {
+    "id": "int_311",
+    "title": "Oh, Pretty Woman",
+    "artist": "Roy Orbison",
+    "year": 1964,
+    "decade": 1960,
+    "tags": [
+      "international",
+      "rock",
+      "retro",
+      "movie"
+    ],
+    "audioRef": "Roy Orbison Oh, Pretty Woman",
+    "hint": "Mindenki által azonnal felismert gitárriffű sláger."
+  },
+  {
+    "id": "int_312",
+    "title": "The House of the Rising Sun",
+    "artist": "The Animals",
+    "year": 1964,
+    "decade": 1960,
+    "tags": [
+      "international",
+      "rock",
+      "retro"
+    ],
+    "audioRef": "The Animals The House of the Rising Sun",
+    "hint": "Sötét, hipnotikus gitárbontású rockklasszikus."
+  },
+  {
+    "id": "int_313",
+    "title": "You Really Got Me",
+    "artist": "The Kinks",
+    "year": 1964,
+    "decade": 1960,
+    "tags": [
+      "international",
+      "rock",
+      "retro"
+    ],
+    "audioRef": "The Kinks You Really Got Me",
+    "hint": "A hard rock egyik legkorábbi torzított gitárriffje."
+  },
+  {
+    "id": "int_314",
+    "title": "Baby Love",
+    "artist": "The Supremes",
+    "year": 1964,
+    "decade": 1960,
+    "tags": [
+      "international",
+      "soul",
+      "pop",
+      "retro"
+    ],
+    "audioRef": "The Supremes Baby Love",
+    "hint": "Selymes Motown lánycsapat-sláger a hatvanas évekből."
+  },
+  {
+    "id": "int_315",
+    "title": "Like a Rolling Stone",
+    "artist": "Bob Dylan",
+    "year": 1965,
+    "decade": 1960,
+    "tags": [
+      "international",
+      "rock",
+      "retro"
+    ],
+    "audioRef": "Bob Dylan Like a Rolling Stone",
+    "hint": "Forradalmi, hatperces rocktörténeti alapmű."
+  },
+  {
+    "id": "int_316",
+    "title": "I Got You (I Feel Good)",
+    "artist": "James Brown",
+    "year": 1965,
+    "decade": 1960,
+    "tags": [
+      "international",
+      "funk",
+      "soul",
+      "retro"
+    ],
+    "audioRef": "James Brown I Got You (I Feel Good)",
+    "hint": "Kirobbanó sikollyal induló funk-klasszikus."
+  },
+  {
+    "id": "int_317",
+    "title": "California Dreamin'",
+    "artist": "The Mamas & the Papas",
+    "year": 1965,
+    "decade": 1960,
+    "tags": [
+      "international",
+      "folk",
+      "pop",
+      "retro"
+    ],
+    "audioRef": "The Mamas & the Papas California Dreamin'",
+    "hint": "Csodás vokálharmóniás, nosztalgikus hatvanas évekbeli klasszikus."
+  },
+  {
+    "id": "int_318",
+    "title": "Unchained Melody",
+    "artist": "The Righteous Brothers",
+    "year": 1965,
+    "decade": 1960,
+    "tags": [
+      "international",
+      "ballad",
+      "movie",
+      "retro"
+    ],
+    "audioRef": "The Righteous Brothers Unchained Melody",
+    "hint": "A Ghost című film miatt is halhatatlan szerelmes ballada."
+  },
+  {
+    "id": "int_319",
+    "title": "When a Man Loves a Woman",
+    "artist": "Percy Sledge",
+    "year": 1966,
+    "decade": 1960,
+    "tags": [
+      "international",
+      "soul",
+      "ballad",
+      "retro"
+    ],
+    "audioRef": "Percy Sledge When a Man Loves a Woman",
+    "hint": "Mélyen átélt, lassúzós soul-klasszikus."
+  },
+  {
+    "id": "int_320",
+    "title": "I'm a Believer",
+    "artist": "The Monkees",
+    "year": 1966,
+    "decade": 1960,
+    "tags": [
+      "international",
+      "pop",
+      "retro",
+      "party"
+    ],
+    "audioRef": "The Monkees I'm a Believer",
+    "hint": "Örökvidám, később a Shrekből is ismert sláger."
+  },
+  {
+    "id": "int_321",
+    "title": "Happy Together",
+    "artist": "The Turtles",
+    "year": 1967,
+    "decade": 1960,
+    "tags": [
+      "international",
+      "pop",
+      "retro"
+    ],
+    "audioRef": "The Turtles Happy Together",
+    "hint": "Vidám, mégis enyhén ironikus szerelmes popsláger."
+  },
+  {
+    "id": "int_322",
+    "title": "(Sittin' On) The Dock of the Bay",
+    "artist": "Otis Redding",
+    "year": 1968,
+    "decade": 1960,
+    "tags": [
+      "international",
+      "soul",
+      "retro"
+    ],
+    "audioRef": "Otis Redding (Sittin' On) The Dock of the Bay",
+    "hint": "Fütyülős lezárású, békés tengerparti soul-klasszikus."
+  },
+  {
+    "id": "int_323",
+    "title": "Bad Moon Rising",
+    "artist": "Creedence Clearwater Revival",
+    "year": 1969,
+    "decade": 1960,
+    "tags": [
+      "international",
+      "rock",
+      "retro"
+    ],
+    "audioRef": "Creedence Clearwater Revival Bad Moon Rising",
+    "hint": "Pörgős, mégis vészjósló szövegű déli rocksláger."
+  },
+  {
+    "id": "int_324",
+    "title": "I Want You Back",
+    "artist": "The Jackson 5",
+    "year": 1969,
+    "decade": 1960,
+    "tags": [
+      "international",
+      "soul",
+      "pop",
+      "retro"
+    ],
+    "audioRef": "The Jackson 5 I Want You Back",
+    "hint": "A fiatal Michael Jackson kirobbanó Motown-klasszikusa."
+  },
+  {
+    "id": "int_325",
+    "title": "Have You Ever Seen the Rain",
+    "artist": "Creedence Clearwater Revival",
+    "year": 1970,
+    "decade": 1970,
+    "tags": [
+      "international",
+      "rock",
+      "retro"
+    ],
+    "audioRef": "Creedence Clearwater Revival Have You Ever Seen the Rain",
+    "hint": "Könnyen dúdolható, napos-esős folk-rock klasszikus."
+  },
+  {
+    "id": "int_326",
+    "title": "Bridge over Troubled Water",
+    "artist": "Simon & Garfunkel",
+    "year": 1970,
+    "decade": 1970,
+    "tags": [
+      "international",
+      "ballad",
+      "retro"
+    ],
+    "audioRef": "Simon & Garfunkel Bridge over Troubled Water",
+    "hint": "Felemelő, hatalmas zongorás-zenekari ballada."
+  },
+  {
+    "id": "int_327",
+    "title": "American Pie",
+    "artist": "Don McLean",
+    "year": 1971,
+    "decade": 1970,
+    "tags": [
+      "international",
+      "folk",
+      "rock",
+      "retro"
+    ],
+    "audioRef": "Don McLean American Pie",
+    "hint": "Nyolcperces rocktörténeti eposz híres refrénnel."
+  },
+  {
+    "id": "int_328",
+    "title": "What's Going On",
+    "artist": "Marvin Gaye",
+    "year": 1971,
+    "decade": 1970,
+    "tags": [
+      "international",
+      "soul",
+      "retro"
+    ],
+    "audioRef": "Marvin Gaye What's Going On",
+    "hint": "Társadalmi üzenetű, selymes soul-mestermű."
+  },
+  {
+    "id": "int_329",
+    "title": "Maggie May",
+    "artist": "Rod Stewart",
+    "year": 1971,
+    "decade": 1970,
+    "tags": [
+      "international",
+      "rock",
+      "retro"
+    ],
+    "audioRef": "Rod Stewart Maggie May",
+    "hint": "Mandolinos, rekedtes hangú hetvenes évekbeli kedvenc."
+  },
+  {
+    "id": "int_330",
+    "title": "Starman",
+    "artist": "David Bowie",
+    "year": 1972,
+    "decade": 1970,
+    "tags": [
+      "international",
+      "rock",
+      "glam",
+      "retro"
+    ],
+    "audioRef": "David Bowie Starman",
+    "hint": "Csillagközi glam-rock klasszikus legendás oktávugrással."
+  },
+  {
+    "id": "int_331",
+    "title": "Tiny Dancer",
+    "artist": "Elton John",
+    "year": 1972,
+    "decade": 1970,
+    "tags": [
+      "international",
+      "pop",
+      "rock",
+      "retro"
+    ],
+    "audioRef": "Elton John Tiny Dancer",
+    "hint": "Szívhez szóló, lassan építkező zongorás sláger."
+  },
+  {
+    "id": "int_332",
+    "title": "Walk on the Wild Side",
+    "artist": "Lou Reed",
+    "year": 1972,
+    "decade": 1970,
+    "tags": [
+      "international",
+      "rock",
+      "retro"
+    ],
+    "audioRef": "Lou Reed Walk on the Wild Side",
+    "hint": "Ikonikus nagybőgő-motívumos New York-i történet."
+  },
+  {
+    "id": "int_333",
+    "title": "Dream On",
+    "artist": "Aerosmith",
+    "year": 1973,
+    "decade": 1970,
+    "tags": [
+      "international",
+      "rock",
+      "ballad",
+      "retro"
+    ],
+    "audioRef": "Aerosmith Dream On",
+    "hint": "Hatalmas énekhanggal csúcsosodó korai rockballada."
+  },
+  {
+    "id": "int_334",
+    "title": "Free Bird",
+    "artist": "Lynyrd Skynyrd",
+    "year": 1973,
+    "decade": 1970,
+    "tags": [
+      "international",
+      "rock",
+      "retro"
+    ],
+    "audioRef": "Lynyrd Skynyrd Free Bird",
+    "hint": "Legendás, elnyújtott gitárszólóval záruló déli rockhimnusz."
+  },
+  {
+    "id": "int_335",
+    "title": "Signed, Sealed, Delivered (I'm Yours)",
+    "artist": "Stevie Wonder",
+    "year": 1973,
+    "decade": 1970,
+    "tags": [
+      "international",
+      "soul",
+      "funk",
+      "retro"
+    ],
+    "audioRef": "Stevie Wonder Signed, Sealed, Delivered (I'm Yours)",
+    "hint": "Energikus, örömteli Motown klasszikus."
+  },
+  {
+    "id": "int_336",
+    "title": "Kung Fu Fighting",
+    "artist": "Carl Douglas",
+    "year": 1974,
+    "decade": 1970,
+    "tags": [
+      "international",
+      "disco",
+      "party",
+      "retro"
+    ],
+    "audioRef": "Carl Douglas Kung Fu Fighting",
+    "hint": "Minden buli vicces, keleties diszkóslágere."
+  },
+  {
+    "id": "int_337",
+    "title": "Sweet Home Alabama",
+    "artist": "Lynyrd Skynyrd",
+    "year": 1974,
+    "decade": 1970,
+    "tags": [
+      "international",
+      "rock",
+      "retro",
+      "karaoke"
+    ],
+    "audioRef": "Lynyrd Skynyrd Sweet Home Alabama",
+    "hint": "Három ikonikus akkorddal induló déli rocksláger."
+  },
+  {
+    "id": "int_338",
+    "title": "Born to Run",
+    "artist": "Bruce Springsteen",
+    "year": 1975,
+    "decade": 1970,
+    "tags": [
+      "international",
+      "rock",
+      "retro"
+    ],
+    "audioRef": "Bruce Springsteen Born to Run",
+    "hint": "Szaxofonnal és energiával teli amerikai rockhimnusz."
+  },
+  {
+    "id": "int_339",
+    "title": "That's the Way (I Like It)",
+    "artist": "KC and the Sunshine Band",
+    "year": 1975,
+    "decade": 1970,
+    "tags": [
+      "international",
+      "disco",
+      "party",
+      "retro"
+    ],
+    "audioRef": "KC and the Sunshine Band That's the Way (I Like It)",
+    "hint": "Vidám, tapsikolós diszkósláger a hetvenes évek közepéről."
+  },
+  {
+    "id": "int_340",
+    "title": "Rock and Roll All Nite",
+    "artist": "KISS",
+    "year": 1975,
+    "decade": 1970,
+    "tags": [
+      "international",
+      "rock",
+      "party",
+      "retro"
+    ],
+    "audioRef": "KISS Rock and Roll All Nite",
+    "hint": "Arénákat felrobbantó, kifestett rockhimnusz."
+  },
+  {
+    "id": "int_341",
+    "title": "Lady Marmalade",
+    "artist": "Labelle",
+    "year": 1975,
+    "decade": 1970,
+    "tags": [
+      "international",
+      "funk",
+      "disco",
+      "retro"
+    ],
+    "audioRef": "Labelle Lady Marmalade",
+    "hint": "Párizsi hangulatú, dögös funk-diszkó klasszikus."
+  },
+  {
+    "id": "int_342",
+    "title": "More Than a Feeling",
+    "artist": "Boston",
+    "year": 1976,
+    "decade": 1970,
+    "tags": [
+      "international",
+      "rock",
+      "retro"
+    ],
+    "audioRef": "Boston More Than a Feeling",
+    "hint": "Kristálytiszta gitárhangzású arénarock-klasszikus."
+  },
+  {
+    "id": "int_343",
+    "title": "Don't Go Breaking My Heart",
+    "artist": "Elton John & Kiki Dee",
+    "year": 1976,
+    "decade": 1970,
+    "tags": [
+      "international",
+      "pop",
+      "duet",
+      "retro"
+    ],
+    "audioRef": "Elton John & Kiki Dee Don't Go Breaking My Heart",
+    "hint": "Játékos, fülbemászó popduett, karaoke-örökzöld."
+  },
+  {
+    "id": "int_344",
+    "title": "Carry On Wayward Son",
+    "artist": "Kansas",
+    "year": 1976,
+    "decade": 1970,
+    "tags": [
+      "international",
+      "rock",
+      "retro"
+    ],
+    "audioRef": "Kansas Carry On Wayward Son",
+    "hint": "A cappella kezdéssel induló progresszív rocksláger."
+  },
+  {
+    "id": "int_345",
+    "title": "Play That Funky Music",
+    "artist": "Wild Cherry",
+    "year": 1976,
+    "decade": 1970,
+    "tags": [
+      "international",
+      "funk",
+      "disco",
+      "retro"
+    ],
+    "audioRef": "Wild Cherry Play That Funky Music",
+    "hint": "Ellenállhatatlan funk-rock táncdal a hetvenes évekből."
+  },
+  {
+    "id": "int_346",
+    "title": "How Deep Is Your Love",
+    "artist": "Bee Gees",
+    "year": 1977,
+    "decade": 1970,
+    "tags": [
+      "international",
+      "disco",
+      "ballad",
+      "retro"
+    ],
+    "audioRef": "Bee Gees How Deep Is Your Love",
+    "hint": "Selymes vokálú, romantikus Szombat esti láz sláger."
+  },
+  {
+    "id": "int_347",
+    "title": "I Feel Love",
+    "artist": "Donna Summer",
+    "year": 1977,
+    "decade": 1970,
+    "tags": [
+      "international",
+      "disco",
+      "electronic",
+      "retro"
+    ],
+    "audioRef": "Donna Summer I Feel Love",
+    "hint": "Az elektronikus tánczene születését elhozó diszkó-mérföldkő."
+  },
+  {
+    "id": "int_348",
+    "title": "Blitzkrieg Bop",
+    "artist": "Ramones",
+    "year": 1977,
+    "decade": 1970,
+    "tags": [
+      "international",
+      "punk",
+      "rock",
+      "retro"
+    ],
+    "audioRef": "Ramones Blitzkrieg Bop",
+    "hint": "Hey Ho, Let's Go! – A punk-rock esszenciája."
+  },
+  {
+    "id": "int_349",
+    "title": "Rivers of Babylon",
+    "artist": "Boney M.",
+    "year": 1978,
+    "decade": 1970,
+    "tags": [
+      "international",
+      "disco",
+      "pop",
+      "retro"
+    ],
+    "audioRef": "Boney M. Rivers of Babylon",
+    "hint": "Minden generáció által ismert európai diszkósláger."
+  },
+  {
+    "id": "int_350",
+    "title": "Hold the Line",
+    "artist": "Toto",
+    "year": 1978,
+    "decade": 1970,
+    "tags": [
+      "international",
+      "rock",
+      "retro"
+    ],
+    "audioRef": "Toto Hold the Line",
+    "hint": "Erőteljes zongorás-gitáros Toto-sláger."
+  },
+  {
+    "id": "int_351",
+    "title": "Comfortably Numb",
+    "artist": "Pink Floyd",
+    "year": 1979,
+    "decade": 1970,
+    "tags": [
+      "international",
+      "rock",
+      "retro"
+    ],
+    "audioRef": "Pink Floyd Comfortably Numb",
+    "hint": "A rocktörténet egyik legkatartikusabb gitárszólójával."
+  },
+  {
+    "id": "int_352",
+    "title": "We Are Family",
+    "artist": "Sister Sledge",
+    "year": 1979,
+    "decade": 1970,
+    "tags": [
+      "international",
+      "disco",
+      "party",
+      "retro"
+    ],
+    "audioRef": "Sister Sledge We Are Family",
+    "hint": "A közösségi összetartozás és bulik örök diszkóhimnusza."
+  },
+  {
+    "id": "int_353",
+    "title": "The Logical Song",
+    "artist": "Supertramp",
+    "year": 1979,
+    "decade": 1970,
+    "tags": [
+      "international",
+      "rock",
+      "pop",
+      "retro"
+    ],
+    "audioRef": "Supertramp The Logical Song",
+    "hint": "Wurlitzer-zongorás, okos szövegű pop-rock sláger."
+  },
+  {
+    "id": "int_354",
+    "title": "Video Killed the Radio Star",
+    "artist": "The Buggles",
+    "year": 1979,
+    "decade": 1970,
+    "tags": [
+      "international",
+      "new-wave",
+      "pop",
+      "retro"
+    ],
+    "audioRef": "The Buggles Video Killed the Radio Star",
+    "hint": "Az MTV első lejátszott videoklipjének legendás dala."
+  },
+  {
+    "id": "int_355",
+    "title": "You Shook Me All Night Long",
+    "artist": "AC/DC",
+    "year": 1980,
+    "decade": 1980,
+    "tags": [
+      "international",
+      "rock",
+      "party",
+      "retro"
+    ],
+    "audioRef": "AC/DC You Shook Me All Night Long",
+    "hint": "Közönségénekeltetős hard rock klasszikus."
+  },
+  {
+    "id": "int_356",
+    "title": "Call Me",
+    "artist": "Blondie",
+    "year": 1980,
+    "decade": 1980,
+    "tags": [
+      "international",
+      "new-wave",
+      "rock",
+      "retro"
+    ],
+    "audioRef": "Blondie Call Me",
+    "hint": "Energikus, diszkó-rock filmzenei sláger."
+  },
+  {
+    "id": "int_357",
+    "title": "You Make My Dreams",
+    "artist": "Hall & Oates",
+    "year": 1980,
+    "decade": 1980,
+    "tags": [
+      "international",
+      "pop",
+      "retro"
+    ],
+    "audioRef": "Hall & Oates You Make My Dreams",
+    "hint": "Pattogó, végtelenül vidám nyolcvanas évekbeli popsláger."
+  },
+  {
+    "id": "int_358",
+    "title": "Celebration",
+    "artist": "Kool & The Gang",
+    "year": 1980,
+    "decade": 1980,
+    "tags": [
+      "international",
+      "funk",
+      "disco",
+      "party"
+    ],
+    "audioRef": "Kool & The Gang Celebration",
+    "hint": "Ha ünneplés van, ez a szám szinte garantáltan felcsendül."
+  },
+  {
+    "id": "int_359",
+    "title": "Funkytown",
+    "artist": "Lipps Inc.",
+    "year": 1980,
+    "decade": 1980,
+    "tags": [
+      "international",
+      "disco",
+      "party",
+      "retro"
+    ],
+    "audioRef": "Lipps Inc. Funkytown",
+    "hint": "Jellegzetes szintetizátor-riffű táncdal a diszkókorszak végéről."
+  },
+  {
+    "id": "int_360",
+    "title": "Maneater",
+    "artist": "Daryl Hall & John Oates",
+    "year": 1981,
+    "decade": 1980,
+    "tags": [
+      "international",
+      "pop",
+      "retro"
+    ],
+    "audioRef": "Daryl Hall & John Oates Maneater",
+    "hint": "Feszült basszusvonalú, szaxofonos nyolcvanas évekbeli sláger."
+  },
+  {
+    "id": "int_361",
+    "title": "I Want to Know What Love Is",
+    "artist": "Foreigner",
+    "year": 1981,
+    "decade": 1980,
+    "tags": [
+      "international",
+      "rock",
+      "ballad",
+      "retro"
+    ],
+    "audioRef": "Foreigner I Want to Know What Love Is",
+    "hint": "Gospel-kórussal felerősített monumentális rockballada."
+  },
+  {
+    "id": "int_362",
+    "title": "Bette Davis Eyes",
+    "artist": "Kim Carnes",
+    "year": 1981,
+    "decade": 1980,
+    "tags": [
+      "international",
+      "pop",
+      "synthpop",
+      "retro"
+    ],
+    "audioRef": "Kim Carnes Bette Davis Eyes",
+    "hint": "Fátyolos hangú, ikonikus szintis sláger."
+  },
+  {
+    "id": "int_363",
+    "title": "Come On Eileen",
+    "artist": "Dexys Midnight Runners",
+    "year": 1982,
+    "decade": 1980,
+    "tags": [
+      "international",
+      "pop",
+      "party",
+      "retro"
+    ],
+    "audioRef": "Dexys Midnight Runners Come On Eileen",
+    "hint": "Hegedűs, gyorsuló refrénű angol buliklasszikus."
+  },
+  {
+    "id": "int_364",
+    "title": "Rio",
+    "artist": "Duran Duran",
+    "year": 1982,
+    "decade": 1980,
+    "tags": [
+      "international",
+      "new-wave",
+      "pop",
+      "retro"
+    ],
+    "audioRef": "Duran Duran Rio",
+    "hint": "Csillogó nyolcvanas évekbeli szinti-pop szaxofonszólóval."
+  },
+  {
+    "id": "int_365",
+    "title": "Uptown Girl",
+    "artist": "Billy Joel",
+    "year": 1983,
+    "decade": 1980,
+    "tags": [
+      "international",
+      "pop",
+      "retro",
+      "karaoke"
+    ],
+    "audioRef": "Billy Joel Uptown Girl",
+    "hint": "A hatvanas évek vokálpopját megidéző vidám sláger."
+  },
+  {
+    "id": "int_366",
+    "title": "True",
+    "artist": "Spandau Ballet",
+    "year": 1983,
+    "decade": 1980,
+    "tags": [
+      "international",
+      "pop",
+      "ballad",
+      "retro"
+    ],
+    "audioRef": "Spandau Ballet True",
+    "hint": "Finom szaxofonnal kísért elegáns nyolcvanas évekbeli ballada."
+  },
+  {
+    "id": "int_367",
+    "title": "Dancing in the Dark",
+    "artist": "Bruce Springsteen",
+    "year": 1984,
+    "decade": 1980,
+    "tags": [
+      "international",
+      "rock",
+      "pop",
+      "retro"
+    ],
+    "audioRef": "Bruce Springsteen Dancing in the Dark",
+    "hint": "Szintis nyitású, stadion-méretű Springsteen-sláger."
+  },
+  {
+    "id": "int_368",
+    "title": "Ain't Nobody",
+    "artist": "Chaka Khan",
+    "year": 1984,
+    "decade": 1980,
+    "tags": [
+      "international",
+      "funk",
+      "soul",
+      "retro"
+    ],
+    "audioRef": "Chaka Khan Ain't Nobody",
+    "hint": "Hűvös szintetizátoros, zseniális énekű R&B klasszikus."
+  },
+  {
+    "id": "int_369",
+    "title": "Ghostbusters",
+    "artist": "Ray Parker Jr.",
+    "year": 1984,
+    "decade": 1980,
+    "tags": [
+      "international",
+      "pop",
+      "movie",
+      "party"
+    ],
+    "audioRef": "Ray Parker Jr. Ghostbusters",
+    "hint": "Who ya gonna call? – A nyolcvanas évek egyik legnagyobb filmzenéje."
+  },
+  {
+    "id": "int_370",
+    "title": "Smooth Operator",
+    "artist": "Sade",
+    "year": 1984,
+    "decade": 1980,
+    "tags": [
+      "international",
+      "soul",
+      "jazz",
+      "retro"
+    ],
+    "audioRef": "Sade Smooth Operator",
+    "hint": "Elegáns, bársonyos szaxofonos lounge-klasszikus."
+  },
+  {
+    "id": "int_371",
+    "title": "I'm So Excited",
+    "artist": "The Pointer Sisters",
+    "year": 1984,
+    "decade": 1980,
+    "tags": [
+      "international",
+      "pop",
+      "dance",
+      "party"
+    ],
+    "audioRef": "The Pointer Sisters I'm So Excited",
+    "hint": "Túláradó energiájú táncos bulihimnusz."
+  },
+  {
+    "id": "int_372",
+    "title": "Heaven",
+    "artist": "Bryan Adams",
+    "year": 1985,
+    "decade": 1980,
+    "tags": [
+      "international",
+      "rock",
+      "ballad",
+      "retro"
+    ],
+    "audioRef": "Bryan Adams Heaven",
+    "hint": "Lassan ívelő, hatalmas nyolcvanas évekbeli szerelmes ballada."
+  },
+  {
+    "id": "int_373",
+    "title": "Money for Nothing",
+    "artist": "Dire Straits",
+    "year": 1985,
+    "decade": 1980,
+    "tags": [
+      "international",
+      "rock",
+      "retro"
+    ],
+    "audioRef": "Dire Straits Money for Nothing",
+    "hint": "Minden gitáros álma ez a jellegzetes riffű dal."
+  },
+  {
+    "id": "int_374",
+    "title": "Don't You (Forget About Me)",
+    "artist": "Simple Minds",
+    "year": 1985,
+    "decade": 1980,
+    "tags": [
+      "international",
+      "new-wave",
+      "movie",
+      "retro"
+    ],
+    "audioRef": "Simple Minds Don't You (Forget About Me)",
+    "hint": "A Nulladik óra film örökzöld búcsúhimnusza."
+  },
+  {
+    "id": "int_375",
+    "title": "Take My Breath Away",
+    "artist": "Berlin",
+    "year": 1986,
+    "decade": 1980,
+    "tags": [
+      "international",
+      "pop",
+      "ballad",
+      "movie"
+    ],
+    "audioRef": "Berlin Take My Breath Away",
+    "hint": "A Top Gun ikonikus, romantikus szintetizátoros dala."
+  },
+  {
+    "id": "int_376",
+    "title": "You Give Love a Bad Name",
+    "artist": "Bon Jovi",
+    "year": 1986,
+    "decade": 1980,
+    "tags": [
+      "international",
+      "rock",
+      "retro"
+    ],
+    "audioRef": "Bon Jovi You Give Love a Bad Name",
+    "hint": "A cappella kezdés után robbanó arénarock-sláger."
+  },
+  {
+    "id": "int_377",
+    "title": "West End Girls",
+    "artist": "Pet Shop Boys",
+    "year": 1986,
+    "decade": 1980,
+    "tags": [
+      "international",
+      "synthpop",
+      "retro"
+    ],
+    "audioRef": "Pet Shop Boys West End Girls",
+    "hint": "Hűvös londoni éjszakai hangulatú szintipop klasszikus."
+  },
+  {
+    "id": "int_378",
+    "title": "Pour Some Sugar on Me",
+    "artist": "Def Leppard",
+    "year": 1987,
+    "decade": 1980,
+    "tags": [
+      "international",
+      "rock",
+      "retro"
+    ],
+    "audioRef": "Def Leppard Pour Some Sugar on Me",
+    "hint": "Stadionokba tervezett glam-metal bulihimnusz."
+  },
+  {
+    "id": "int_379",
+    "title": "Faith",
+    "artist": "George Michael",
+    "year": 1987,
+    "decade": 1980,
+    "tags": [
+      "international",
+      "pop",
+      "rock",
+      "retro"
+    ],
+    "audioRef": "George Michael Faith",
+    "hint": "Orgonával induló, rockabilly ritmusú világsiker."
+  },
+  {
+    "id": "int_380",
+    "title": "Paradise City",
+    "artist": "Guns N' Roses",
+    "year": 1988,
+    "decade": 1980,
+    "tags": [
+      "international",
+      "rock",
+      "retro"
+    ],
+    "audioRef": "Guns N' Roses Paradise City",
+    "hint": "Fütyülős kezdésből hatalmas robbanásba torkolló rocksláger."
+  },
+  {
+    "id": "int_381",
+    "title": "Lambada",
+    "artist": "Kaoma",
+    "year": 1989,
+    "decade": 1980,
+    "tags": [
+      "international",
+      "latin",
+      "dance",
+      "summer"
+    ],
+    "audioRef": "Kaoma Lambada",
+    "hint": "A nyolcvanas évek végének legnagyobb nyári táncőrülete."
+  },
+  {
+    "id": "int_382",
+    "title": "Another Day in Paradise",
+    "artist": "Phil Collins",
+    "year": 1989,
+    "decade": 1980,
+    "tags": [
+      "international",
+      "pop",
+      "ballad",
+      "retro"
+    ],
+    "audioRef": "Phil Collins Another Day in Paradise",
+    "hint": "Mélyen elgondolkodtató, szintetizátoros ballada."
+  },
+  {
+    "id": "int_383",
+    "title": "The Look",
+    "artist": "Roxette",
+    "year": 1989,
+    "decade": 1980,
+    "tags": [
+      "international",
+      "pop",
+      "rock",
+      "retro"
+    ],
+    "audioRef": "Roxette The Look",
+    "hint": "Svéd pop-rock energia a nyolcvanas évek végéről."
+  },
+  {
+    "id": "int_384",
+    "title": "U Can't Touch This",
+    "artist": "MC Hammer",
+    "year": 1990,
+    "decade": 1990,
+    "tags": [
+      "international",
+      "hiphop",
+      "party",
+      "retro"
+    ],
+    "audioRef": "MC Hammer U Can't Touch This",
+    "hint": "Ikonikus Rick James-mintára épülő kilencvenes évekbeli rapsláger."
+  },
+  {
+    "id": "int_385",
+    "title": "It Must Have Been Love",
+    "artist": "Roxette",
+    "year": 1990,
+    "decade": 1990,
+    "tags": [
+      "international",
+      "pop",
+      "ballad",
+      "movie"
+    ],
+    "audioRef": "Roxette It Must Have Been Love",
+    "hint": "A Micsoda nő! felejthetetlen svéd balladája."
+  },
+  {
+    "id": "int_386",
+    "title": "Wind of Change",
+    "artist": "Scorpions",
+    "year": 1990,
+    "decade": 1990,
+    "tags": [
+      "international",
+      "rock",
+      "ballad",
+      "retro"
+    ],
+    "audioRef": "Scorpions Wind of Change",
+    "hint": "Fütyülős bevezetővel a szabadság és változás szimbóluma."
+  },
+  {
+    "id": "int_387",
+    "title": "Ice Ice Baby",
+    "artist": "Vanilla Ice",
+    "year": 1990,
+    "decade": 1990,
+    "tags": [
+      "international",
+      "hiphop",
+      "party",
+      "retro"
+    ],
+    "audioRef": "Vanilla Ice Ice Ice Baby",
+    "hint": "A basszusvonal, amit mindenki Queennek hisz az első két másodpercben."
+  },
+  {
+    "id": "int_388",
+    "title": "(Everything I Do) I Do It for You",
+    "artist": "Bryan Adams",
+    "year": 1991,
+    "decade": 1990,
+    "tags": [
+      "international",
+      "rock",
+      "ballad",
+      "movie"
+    ],
+    "audioRef": "Bryan Adams (Everything I Do) I Do It for You",
+    "hint": "Rekordhosszúságú slágerlista-vezető filmballada."
+  },
+  {
+    "id": "int_389",
+    "title": "Alive",
+    "artist": "Pearl Jam",
+    "year": 1991,
+    "decade": 1990,
+    "tags": [
+      "international",
+      "grunge",
+      "rock",
+      "retro"
+    ],
+    "audioRef": "Pearl Jam Alive",
+    "hint": "A seattle-i grunge-mozgalom egyik legmeghatározóbb dala."
+  },
+  {
+    "id": "int_390",
+    "title": "Give It Away",
+    "artist": "Red Hot Chili Peppers",
+    "year": 1991,
+    "decade": 1990,
+    "tags": [
+      "international",
+      "rock",
+      "funk",
+      "retro"
+    ],
+    "audioRef": "Red Hot Chili Peppers Give It Away",
+    "hint": "Feszes funk-rock himnusz a kilencvenes évek elejéről."
+  },
+  {
+    "id": "int_391",
+    "title": "Nuthin' but a 'G' Thang",
+    "artist": "Dr. Dre feat. Snoop Doggy Dogg",
+    "year": 1992,
+    "decade": 1990,
+    "tags": [
+      "international",
+      "hiphop",
+      "retro"
+    ],
+    "audioRef": "Dr. Dre feat. Snoop Doggy Dogg Nuthin' but a 'G' Thang",
+    "hint": "A nyugati parti G-funk hiphop alapvetése."
+  },
+  {
+    "id": "int_392",
+    "title": "Killing in the Name",
+    "artist": "Rage Against the Machine",
+    "year": 1992,
+    "decade": 1990,
+    "tags": [
+      "international",
+      "rock",
+      "metal",
+      "retro"
+    ],
+    "audioRef": "Rage Against the Machine Killing in the Name",
+    "hint": "Lázadó, súlyos riffű alternatív metal-klasszikus."
+  },
+  {
+    "id": "int_393",
+    "title": "What's Up?",
+    "artist": "4 Non Blondes",
+    "year": 1993,
+    "decade": 1990,
+    "tags": [
+      "international",
+      "rock",
+      "karaoke",
+      "retro"
+    ],
+    "audioRef": "4 Non Blondes What's Up?",
+    "hint": "Minden karaoke-est egyik legjobban kiabált refrénje."
+  },
+  {
+    "id": "int_394",
+    "title": "All That She Wants",
+    "artist": "Ace of Base",
+    "year": 1993,
+    "decade": 1990,
+    "tags": [
+      "international",
+      "pop",
+      "reggae",
+      "retro"
+    ],
+    "audioRef": "Ace of Base All That She Wants",
+    "hint": "Svéd euro-reggae popsláger a kilencvenes évek elejéről."
+  },
+  {
+    "id": "int_395",
+    "title": "The Rhythm of the Night",
+    "artist": "Corona",
+    "year": 1994,
+    "decade": 1990,
+    "tags": [
+      "international",
+      "eurodance",
+      "party",
+      "retro"
+    ],
+    "audioRef": "Corona The Rhythm of the Night",
+    "hint": "Az eurodance aranykorának egyik legnagyobb klubslágere."
+  },
+  {
+    "id": "int_396",
+    "title": "Cotton Eye Joe",
+    "artist": "Rednex",
+    "year": 1994,
+    "decade": 1990,
+    "tags": [
+      "international",
+      "eurodance",
+      "party",
+      "retro"
+    ],
+    "audioRef": "Rednex Cotton Eye Joe",
+    "hint": "Hegedűs country-techno őrület a kilencvenes évekből."
+  },
+  {
+    "id": "int_397",
+    "title": "Scatman (Ski-Ba-Bop-Ba-Dop-Bop)",
+    "artist": "Scatman John",
+    "year": 1994,
+    "decade": 1990,
+    "tags": [
+      "international",
+      "eurodance",
+      "party",
+      "retro"
+    ],
+    "audioRef": "Scatman John Scatman (Ski-Ba-Bop-Ba-Dop-Bop)",
+    "hint": "Villámgyors scat-éneklésű táncos sláger."
+  },
+  {
+    "id": "int_398",
+    "title": "Children",
+    "artist": "Robert Miles",
+    "year": 1995,
+    "decade": 1990,
+    "tags": [
+      "international",
+      "electronic",
+      "dance",
+      "retro"
+    ],
+    "audioRef": "Robert Miles Children",
+    "hint": "Álomzongorás dream-trance klubklasszikus."
+  },
+  {
+    "id": "int_399",
+    "title": "Kiss from a Rose",
+    "artist": "Seal",
+    "year": 1995,
+    "decade": 1990,
+    "tags": [
+      "international",
+      "pop",
+      "ballad",
+      "movie"
+    ],
+    "audioRef": "Seal Kiss from a Rose",
+    "hint": "Misztikus vokálú, Grammy-díjas filmzenei ballada."
+  },
+  {
+    "id": "int_400",
+    "title": "Freed from Desire",
+    "artist": "Gala",
+    "year": 1996,
+    "decade": 1990,
+    "tags": [
+      "international",
+      "eurodance",
+      "party",
+      "retro"
+    ],
+    "audioRef": "Gala Freed from Desire",
+    "hint": "Minden stadion és fesztivál kedvenc énekelt klubslágere."
+  },
+  {
+    "id": "int_401",
+    "title": "Just a Girl",
+    "artist": "No Doubt",
+    "year": 1996,
+    "decade": 1990,
+    "tags": [
+      "international",
+      "rock",
+      "pop",
+      "retro"
+    ],
+    "audioRef": "No Doubt Just a Girl",
+    "hint": "Szarkasztikus, pörgős ska-rock lányhimnusz."
+  },
+  {
+    "id": "int_402",
+    "title": "Un-Break My Heart",
+    "artist": "Toni Braxton",
+    "year": 1996,
+    "decade": 1990,
+    "tags": [
+      "international",
+      "rnb",
+      "ballad",
+      "retro"
+    ],
+    "audioRef": "Toni Braxton Un-Break My Heart",
+    "hint": "Mély, szívszaggató R&B ballada."
+  },
+  {
+    "id": "int_403",
+    "title": "Tubthumping",
+    "artist": "Chumbawamba",
+    "year": 1997,
+    "decade": 1990,
+    "tags": [
+      "international",
+      "rock",
+      "party",
+      "retro"
+    ],
+    "audioRef": "Chumbawamba Tubthumping",
+    "hint": "I get knocked down, but I get up again!"
+  },
+  {
+    "id": "int_404",
+    "title": "Everlong",
+    "artist": "Foo Fighters",
+    "year": 1997,
+    "decade": 1990,
+    "tags": [
+      "international",
+      "rock",
+      "alternative",
+      "retro"
+    ],
+    "audioRef": "Foo Fighters Everlong",
+    "hint": "Sodró lendületű, érzelmes alternatív rockklasszikus."
+  },
+  {
+    "id": "int_405",
+    "title": "Men in Black",
+    "artist": "Will Smith",
+    "year": 1997,
+    "decade": 1990,
+    "tags": [
+      "international",
+      "hiphop",
+      "movie",
+      "party"
+    ],
+    "audioRef": "Will Smith Men in Black",
+    "hint": "Sötét öltönyös, napszemüveges sci-fi bulisláger."
+  },
+  {
+    "id": "int_406",
+    "title": "I Don't Want to Miss a Thing",
+    "artist": "Aerosmith",
+    "year": 1998,
+    "decade": 1990,
+    "tags": [
+      "international",
+      "rock",
+      "ballad",
+      "movie"
+    ],
+    "audioRef": "Aerosmith I Don't Want to Miss a Thing",
+    "hint": "Az Armageddon drámai, világszerte imádott rockballadája."
+  },
+  {
+    "id": "int_407",
+    "title": "Better Off Alone",
+    "artist": "Alice Deejay",
+    "year": 1999,
+    "decade": 1990,
+    "tags": [
+      "international",
+      "eurodance",
+      "electronic",
+      "party"
+    ],
+    "audioRef": "Alice Deejay Better Off Alone",
+    "hint": "Az ezredforduló egyik legikonikusabb szintetizátor-dallama."
+  },
+  {
+    "id": "int_408",
+    "title": "All the Small Things",
+    "artist": "Blink-182",
+    "year": 1999,
+    "decade": 1990,
+    "tags": [
+      "international",
+      "punk",
+      "rock",
+      "retro"
+    ],
+    "audioRef": "Blink-182 All the Small Things",
+    "hint": "Na-na-na-na refrénes pop-punk generációs himnusz."
+  },
+  {
+    "id": "int_409",
+    "title": "Forgot About Dre",
+    "artist": "Dr. Dre feat. Eminem",
+    "year": 1999,
+    "decade": 1990,
+    "tags": [
+      "international",
+      "hiphop",
+      "retro"
+    ],
+    "audioRef": "Dr. Dre feat. Eminem Forgot About Dre",
+    "hint": "Ikonikus, pörgős kilencvenes évek végi rap-kollab."
+  },
+  {
+    "id": "int_410",
+    "title": "Scar Tissue",
+    "artist": "Red Hot Chili Peppers",
+    "year": 1999,
+    "decade": 1990,
+    "tags": [
+      "international",
+      "rock",
+      "alternative",
+      "retro"
+    ],
+    "audioRef": "Red Hot Chili Peppers Scar Tissue",
+    "hint": "Melankolikus, slide-gitáros kaliforniai rockdal."
+  },
+  {
+    "id": "int_411",
+    "title": "Man! I Feel Like a Woman!",
+    "artist": "Shania Twain",
+    "year": 1999,
+    "decade": 1990,
+    "tags": [
+      "international",
+      "country",
+      "pop",
+      "karaoke"
+    ],
+    "audioRef": "Shania Twain Man! I Feel Like a Woman!",
+    "hint": "Let's go girls! – Örök buli- és karaoke-himnusz."
+  },
+  {
+    "id": "int_412",
+    "title": "Stan",
+    "artist": "Eminem feat. Dido",
+    "year": 2000,
+    "decade": 2000,
+    "tags": [
+      "international",
+      "hiphop",
+      "ballad"
+    ],
+    "audioRef": "Eminem feat. Dido Stan",
+    "hint": "Szívszorító, esőzajjal induló történetmesélő rapklasszikus."
+  },
+  {
+    "id": "int_413",
+    "title": "Lady (Hear Me Tonight)",
+    "artist": "Modjo",
+    "year": 2000,
+    "decade": 2000,
+    "tags": [
+      "international",
+      "house",
+      "electronic",
+      "party"
+    ],
+    "audioRef": "Modjo Lady (Hear Me Tonight)",
+    "hint": "Francia house klasszikus legendás gitármintával."
+  },
+  {
+    "id": "int_414",
+    "title": "Ms. Jackson",
+    "artist": "OutKast",
+    "year": 2000,
+    "decade": 2000,
+    "tags": [
+      "international",
+      "hiphop",
+      "pop"
+    ],
+    "audioRef": "OutKast Ms. Jackson",
+    "hint": "Fülbemászó, zseniális ritmusú kétezres évek eleji hiphop."
+  },
+  {
+    "id": "int_415",
+    "title": "Teenage Dirtbag",
+    "artist": "Wheatus",
+    "year": 2000,
+    "decade": 2000,
+    "tags": [
+      "international",
+      "rock",
+      "pop",
+      "karaoke"
+    ],
+    "audioRef": "Wheatus Teenage Dirtbag",
+    "hint": "Iron Maiden-emlegetős, retró tinédzser-himnusz."
+  },
+  {
+    "id": "int_416",
+    "title": "Fallin'",
+    "artist": "Alicia Keys",
+    "year": 2001,
+    "decade": 2000,
+    "tags": [
+      "international",
+      "rnb",
+      "soul",
+      "ballad"
+    ],
+    "audioRef": "Alicia Keys Fallin'",
+    "hint": "Zongorás, erőteljes neo-soul bemutatkozó sláger."
+  },
+  {
+    "id": "int_417",
+    "title": "Clint Eastwood",
+    "artist": "Gorillaz",
+    "year": 2001,
+    "decade": 2000,
+    "tags": [
+      "international",
+      "alternative",
+      "hiphop"
+    ],
+    "audioRef": "Gorillaz Clint Eastwood",
+    "hint": "Rajzolt zenekar, melodikás dallam, hatalmas sláger."
+  },
+  {
+    "id": "int_418",
+    "title": "Can't Get You Out of My Head",
+    "artist": "Kylie Minogue",
+    "year": 2001,
+    "decade": 2000,
+    "tags": [
+      "international",
+      "pop",
+      "dance"
+    ],
+    "audioRef": "Kylie Minogue Can't Get You Out of My Head",
+    "hint": "La-la-la – Minimalista, hipnotikus elektropop világsiker."
+  },
+  {
+    "id": "int_419",
+    "title": "Chop Suey!",
+    "artist": "System of a Down",
+    "year": 2001,
+    "decade": 2000,
+    "tags": [
+      "international",
+      "metal",
+      "rock"
+    ],
+    "audioRef": "System of a Down Chop Suey!",
+    "hint": "Őrült tempóváltású, ikonikus kétezres évek eleji metálhimnusz."
+  },
+  {
+    "id": "int_420",
+    "title": "Beautiful",
+    "artist": "Christina Aguilera",
+    "year": 2002,
+    "decade": 2000,
+    "tags": [
+      "international",
+      "pop",
+      "ballad"
+    ],
+    "audioRef": "Christina Aguilera Beautiful",
+    "hint": "Önbizalmat adó, érzelmes kétezres évekbeli ballada."
+  },
+  {
+    "id": "int_421",
+    "title": "The Ketchup Song (Aserejé)",
+    "artist": "Las Ketchup",
+    "year": 2002,
+    "decade": 2000,
+    "tags": [
+      "international",
+      "latin",
+      "pop",
+      "party"
+    ],
+    "audioRef": "Las Ketchup The Ketchup Song (Aserejé)",
+    "hint": "A nyár táncslágere, amit mindenki megpróbált megtanulni."
+  },
+  {
+    "id": "int_422",
+    "title": "By the Way",
+    "artist": "Red Hot Chili Peppers",
+    "year": 2002,
+    "decade": 2000,
+    "tags": [
+      "international",
+      "rock",
+      "alternative"
+    ],
+    "audioRef": "Red Hot Chili Peppers By the Way",
+    "hint": "Funkos, energiától duzzadó RHCP koncertfavorit."
+  },
+  {
+    "id": "int_423",
+    "title": "A Thousand Miles",
+    "artist": "Vanessa Carlton",
+    "year": 2002,
+    "decade": 2000,
+    "tags": [
+      "international",
+      "pop",
+      "ballad"
+    ],
+    "audioRef": "Vanessa Carlton A Thousand Miles",
+    "hint": "Az egyik legismertebb zongorabevezető a popzenében."
+  },
+  {
+    "id": "int_424",
+    "title": "P.I.M.P.",
+    "artist": "50 Cent",
+    "year": 2003,
+    "decade": 2000,
+    "tags": [
+      "international",
+      "hiphop"
+    ],
+    "audioRef": "50 Cent P.I.M.P.",
+    "hint": "Steel-drum hangzású kétezres évekbeli rapsláger."
+  },
+  {
+    "id": "int_425",
+    "title": "Call on Me",
+    "artist": "Eric Prydz",
+    "year": 2003,
+    "decade": 2000,
+    "tags": [
+      "international",
+      "house",
+      "electronic",
+      "party"
+    ],
+    "audioRef": "Eric Prydz Call on Me",
+    "hint": "Energetikus, ikonikus aerobik-klipes house sláger."
+  },
+  {
+    "id": "int_426",
+    "title": "Get Busy",
+    "artist": "Sean Paul",
+    "year": 2003,
+    "decade": 2000,
+    "tags": [
+      "international",
+      "dancehall",
+      "party"
+    ],
+    "audioRef": "Sean Paul Get Busy",
+    "hint": "Tüzes jamaicai klubsláger a kétezres évek közepéről."
+  },
+  {
+    "id": "int_427",
+    "title": "Hollaback Girl",
+    "artist": "Gwen Stefani",
+    "year": 2004,
+    "decade": 2000,
+    "tags": [
+      "international",
+      "pop",
+      "hiphop"
+    ],
+    "audioRef": "Gwen Stefani Hollaback Girl",
+    "hint": "Mindenki megtanulta belőle betűzni, hogy B-A-N-A-N-A-S."
+  },
+  {
+    "id": "int_428",
+    "title": "This Love",
+    "artist": "Maroon 5",
+    "year": 2004,
+    "decade": 2000,
+    "tags": [
+      "international",
+      "pop",
+      "rock"
+    ],
+    "audioRef": "Maroon 5 This Love",
+    "hint": "Zongorás, feszült refrénű kétezres évekbeli pop-rock sláger."
+  },
+  {
+    "id": "int_429",
+    "title": "Drop It Like It's Hot",
+    "artist": "Snoop Dogg feat. Pharrell",
+    "year": 2004,
+    "decade": 2000,
+    "tags": [
+      "international",
+      "hiphop",
+      "party"
+    ],
+    "audioRef": "Snoop Dogg feat. Pharrell Drop It Like It's Hot",
+    "hint": "Minimalista csettintős ritmusú hiphop-ikon."
+  },
+  {
+    "id": "int_430",
+    "title": "Somebody Told Me",
+    "artist": "The Killers",
+    "year": 2004,
+    "decade": 2000,
+    "tags": [
+      "international",
+      "rock",
+      "indie"
+    ],
+    "audioRef": "The Killers Somebody Told Me",
+    "hint": "Pörgős szintetizátoros indie-rock táncdal."
+  },
+  {
+    "id": "int_431",
+    "title": "You're Beautiful",
+    "artist": "James Blunt",
+    "year": 2005,
+    "decade": 2000,
+    "tags": [
+      "international",
+      "pop",
+      "ballad"
+    ],
+    "audioRef": "James Blunt You're Beautiful",
+    "hint": "Kétezres évek közepének legtöbbet játszott balladája."
+  },
+  {
+    "id": "int_432",
+    "title": "Hung Up",
+    "artist": "Madonna",
+    "year": 2005,
+    "decade": 2000,
+    "tags": [
+      "international",
+      "pop",
+      "dance"
+    ],
+    "audioRef": "Madonna Hung Up",
+    "hint": "ABBA-mintára épülő modern diszkó-visszatérés."
+  },
+  {
+    "id": "int_433",
+    "title": "Love Generation",
+    "artist": "Bob Sinclar",
+    "year": 2006,
+    "decade": 2000,
+    "tags": [
+      "international",
+      "house",
+      "summer",
+      "party"
+    ],
+    "audioRef": "Bob Sinclar Love Generation",
+    "hint": "Fütyülős, napfényes francia house-sláger."
+  },
+  {
+    "id": "int_434",
+    "title": "Grace Kelly",
+    "artist": "Mika",
+    "year": 2006,
+    "decade": 2000,
+    "tags": [
+      "international",
+      "pop",
+      "rock"
+    ],
+    "audioRef": "Mika Grace Kelly",
+    "hint": "Színpadias, falzettben énekelt vidám brit popsláger."
+  },
+  {
+    "id": "int_435",
+    "title": "Promiscuous",
+    "artist": "Nelly Furtado feat. Timbaland",
+    "year": 2006,
+    "decade": 2000,
+    "tags": [
+      "international",
+      "pop",
+      "rnb",
+      "party"
+    ],
+    "audioRef": "Nelly Furtado feat. Timbaland Promiscuous",
+    "hint": "Kérdezz-felelek ritmusú klubsláger Timbaland hangzásával."
+  },
+  {
+    "id": "int_436",
+    "title": "Low",
+    "artist": "Flo Rida feat. T-Pain",
+    "year": 2007,
+    "decade": 2000,
+    "tags": [
+      "international",
+      "hiphop",
+      "party"
+    ],
+    "audioRef": "Flo Rida feat. T-Pain Low",
+    "hint": "A kétezres évek végének elmaradhatatlan klubslágere."
+  },
+  {
+    "id": "int_437",
+    "title": "I'm Yours",
+    "artist": "Jason Mraz",
+    "year": 2008,
+    "decade": 2000,
+    "tags": [
+      "international",
+      "pop",
+      "summer"
+    ],
+    "audioRef": "Jason Mraz I'm Yours",
+    "hint": "Akusztikus, napsütéses laza sláger."
+  },
+  {
+    "id": "int_438",
+    "title": "Kids",
+    "artist": "MGMT",
+    "year": 2008,
+    "decade": 2000,
+    "tags": [
+      "international",
+      "indie",
+      "electronic"
+    ],
+    "audioRef": "MGMT Kids",
+    "hint": "Fesztiválok örök szintis indie-himnusza."
+  },
+  {
+    "id": "int_439",
+    "title": "Sexy Bitch",
+    "artist": "David Guetta feat. Akon",
+    "year": 2009,
+    "decade": 2000,
+    "tags": [
+      "international",
+      "electronic",
+      "dance",
+      "party"
+    ],
+    "audioRef": "David Guetta feat. Akon Sexy Bitch",
+    "hint": "A modern EDM-robbanás egyik kulcsdala."
+  },
+  {
+    "id": "int_440",
+    "title": "Fireflies",
+    "artist": "Owl City",
+    "year": 2009,
+    "decade": 2000,
+    "tags": [
+      "international",
+      "pop",
+      "electronic"
+    ],
+    "audioRef": "Owl City Fireflies",
+    "hint": "Álomszerű, csipogó szintis indie-pop sláger."
+  },
+  {
+    "id": "int_441",
+    "title": "I Know You Want Me (Calle Ocho)",
+    "artist": "Pitbull",
+    "year": 2009,
+    "decade": 2000,
+    "tags": [
+      "international",
+      "dance",
+      "latin",
+      "party"
+    ],
+    "audioRef": "Pitbull I Know You Want Me (Calle Ocho)",
+    "hint": "Fülbemászó, latinos klubsláger 1-2-3-4 számlálással."
+  },
+  {
+    "id": "int_442",
+    "title": "Just the Way You Are",
+    "artist": "Bruno Mars",
+    "year": 2010,
+    "decade": 2010,
+    "tags": [
+      "international",
+      "pop",
+      "ballad"
+    ],
+    "audioRef": "Bruno Mars Just the Way You Are",
+    "hint": "Kétezertízes évek elejének egyik legkedvesebb szerelmes dala."
+  },
+  {
+    "id": "int_443",
+    "title": "Pumped Up Kicks",
+    "artist": "Foster the People",
+    "year": 2010,
+    "decade": 2010,
+    "tags": [
+      "international",
+      "indie",
+      "pop"
+    ],
+    "audioRef": "Foster the People Pumped Up Kicks",
+    "hint": "Fütyülős refrénű, alternatív rádiós megasláger."
+  },
+  {
+    "id": "int_444",
+    "title": "Firework",
+    "artist": "Katy Perry",
+    "year": 2010,
+    "decade": 2010,
+    "tags": [
+      "international",
+      "pop",
+      "party"
+    ],
+    "audioRef": "Katy Perry Firework",
+    "hint": "Felemelő, stadionokat megtöltő pophimnusz."
+  },
+  {
+    "id": "int_445",
+    "title": "Waka Waka (This Time for Africa)",
+    "artist": "Shakira",
+    "year": 2010,
+    "decade": 2010,
+    "tags": [
+      "international",
+      "pop",
+      "party",
+      "summer"
+    ],
+    "audioRef": "Shakira Waka Waka (This Time for Africa)",
+    "hint": "A dél-afrikai foci-vb felejthetetlen, vidám himnusza."
+  },
+  {
+    "id": "int_446",
+    "title": "The Lazy Song",
+    "artist": "Bruno Mars",
+    "year": 2011,
+    "decade": 2010,
+    "tags": [
+      "international",
+      "pop",
+      "summer"
+    ],
+    "audioRef": "Bruno Mars The Lazy Song",
+    "hint": "Fütyülős, kanapén heverős vidám sláger."
+  },
+  {
+    "id": "int_447",
+    "title": "Paradise",
+    "artist": "Coldplay",
+    "year": 2011,
+    "decade": 2010,
+    "tags": [
+      "international",
+      "pop",
+      "rock"
+    ],
+    "audioRef": "Coldplay Paradise",
+    "hint": "Hatalmas ívű, fesztiválbarát Coldplay-sláger."
+  },
+  {
+    "id": "int_448",
+    "title": "Party Rock Anthem",
+    "artist": "LMFAO",
+    "year": 2011,
+    "decade": 2010,
+    "tags": [
+      "international",
+      "electronic",
+      "party"
+    ],
+    "audioRef": "LMFAO Party Rock Anthem",
+    "hint": "Shuffling táncőrületet indító klubhimnusz."
+  },
+  {
+    "id": "int_449",
+    "title": "Moves Like Jagger",
+    "artist": "Maroon 5 feat. Christina Aguilera",
+    "year": 2011,
+    "decade": 2010,
+    "tags": [
+      "international",
+      "pop",
+      "party"
+    ],
+    "audioRef": "Maroon 5 feat. Christina Aguilera Moves Like Jagger",
+    "hint": "Fütyülős, táncos tisztelgés Mick Jagger előtt."
+  },
+  {
+    "id": "int_450",
+    "title": "Locked Out of Heaven",
+    "artist": "Bruno Mars",
+    "year": 2012,
+    "decade": 2010,
+    "tags": [
+      "international",
+      "pop",
+      "rock"
+    ],
+    "audioRef": "Bruno Mars Locked Out of Heaven",
+    "hint": "The Police-hangulatú, energikus funk-pop sláger."
+  },
+  {
+    "id": "int_451",
+    "title": "We Are Young",
+    "artist": "Fun. feat. Janelle Monáe",
+    "year": 2012,
+    "decade": 2010,
+    "tags": [
+      "international",
+      "indie",
+      "pop"
+    ],
+    "audioRef": "Fun. feat. Janelle Monáe We Are Young",
+    "hint": "Lassított kórusos refrénű generációs himnusz."
+  },
+  {
+    "id": "int_452",
+    "title": "Euphoria",
+    "artist": "Loreen",
+    "year": 2012,
+    "decade": 2010,
+    "tags": [
+      "international",
+      "electronic",
+      "pop",
+      "eurovision"
+    ],
+    "audioRef": "Loreen Euphoria",
+    "hint": "Minden idők egyik legnagyobb Eurovíziós győztes dala."
+  },
+  {
+    "id": "int_453",
+    "title": "Don't You Worry Child",
+    "artist": "Swedish House Mafia",
+    "year": 2012,
+    "decade": 2010,
+    "tags": [
+      "international",
+      "electronic",
+      "dance",
+      "party"
+    ],
+    "audioRef": "Swedish House Mafia Don't You Worry Child",
+    "hint": "Az EDM-korszak egyik legnagyobb eufórikus himnusza."
+  },
+  {
+    "id": "int_454",
+    "title": "Pompeii",
+    "artist": "Bastille",
+    "year": 2013,
+    "decade": 2010,
+    "tags": [
+      "international",
+      "indie",
+      "pop"
+    ],
+    "audioRef": "Bastille Pompeii",
+    "hint": "Eh-eh-oh-eh-oh kórusos indie-pop világsláger."
+  },
+  {
+    "id": "int_455",
+    "title": "Safe and Sound",
+    "artist": "Capital Cities",
+    "year": 2013,
+    "decade": 2010,
+    "tags": [
+      "international",
+      "indie",
+      "electronic"
+    ],
+    "audioRef": "Capital Cities Safe and Sound",
+    "hint": "Trombitaszólójáról azonnal felismerhető vidám dal."
+  },
+  {
+    "id": "int_456",
+    "title": "Let Her Go",
+    "artist": "Passenger",
+    "year": 2013,
+    "decade": 2010,
+    "tags": [
+      "international",
+      "folk",
+      "ballad"
+    ],
+    "audioRef": "Passenger Let Her Go",
+    "hint": "Gyönyörű, keserédes akusztikus gitárballada."
+  },
+  {
+    "id": "int_457",
+    "title": "Rather Be",
+    "artist": "Clean Bandit feat. Jess Glynne",
+    "year": 2014,
+    "decade": 2010,
+    "tags": [
+      "international",
+      "electronic",
+      "pop"
+    ],
+    "audioRef": "Clean Bandit feat. Jess Glynne Rather Be",
+    "hint": "Hegedűs house-pop sláger, amely Grammy-díjat is nyert."
+  },
+  {
+    "id": "int_458",
+    "title": "All About That Bass",
+    "artist": "Meghan Trainor",
+    "year": 2014,
+    "decade": 2010,
+    "tags": [
+      "international",
+      "pop",
+      "retro"
+    ],
+    "audioRef": "Meghan Trainor All About That Bass",
+    "hint": "Ötvenes évekbeli doo-wop hangulatú vidám popsláger."
+  },
+  {
+    "id": "int_459",
+    "title": "Stay with Me",
+    "artist": "Sam Smith",
+    "year": 2014,
+    "decade": 2010,
+    "tags": [
+      "international",
+      "soul",
+      "ballad"
+    ],
+    "audioRef": "Sam Smith Stay with Me",
+    "hint": "Gospel-kórussal támogatott érzelmes ballada."
+  },
+  {
+    "id": "int_460",
+    "title": "Love Me Like You Do",
+    "artist": "Ellie Goulding",
+    "year": 2015,
+    "decade": 2010,
+    "tags": [
+      "international",
+      "pop",
+      "movie"
+    ],
+    "audioRef": "Ellie Goulding Love Me Like You Do",
+    "hint": "Hatalmas, álmodozó filmzenei popballada."
+  },
+  {
+    "id": "int_461",
+    "title": "Love Yourself",
+    "artist": "Justin Bieber",
+    "year": 2015,
+    "decade": 2010,
+    "tags": [
+      "international",
+      "pop",
+      "ballad"
+    ],
+    "audioRef": "Justin Bieber Love Yourself",
+    "hint": "Ed Sheeran közreműködésével írt minimalista gitárdal."
+  },
+  {
+    "id": "int_462",
+    "title": "7 Years",
+    "artist": "Lukas Graham",
+    "year": 2015,
+    "decade": 2010,
+    "tags": [
+      "international",
+      "pop",
+      "ballad"
+    ],
+    "audioRef": "Lukas Graham 7 Years",
+    "hint": "Életutakat végigkövető, zongorás dán világsláger."
+  },
+  {
+    "id": "int_463",
+    "title": "Can't Stop the Feeling!",
+    "artist": "Justin Timberlake",
+    "year": 2016,
+    "decade": 2010,
+    "tags": [
+      "international",
+      "pop",
+      "party",
+      "movie"
+    ],
+    "audioRef": "Justin Timberlake Can't Stop the Feeling!",
+    "hint": "Megállíthatatlanul vidám, diszkó-funk táncsláger."
+  },
+  {
+    "id": "int_464",
+    "title": "Closer",
+    "artist": "The Chainsmokers feat. Halsey",
+    "year": 2016,
+    "decade": 2010,
+    "tags": [
+      "international",
+      "electronic",
+      "pop"
+    ],
+    "audioRef": "The Chainsmokers feat. Halsey Closer",
+    "hint": "A kétezertízes évek közepének óriási streaming-slágere."
+  },
+  {
+    "id": "int_465",
+    "title": "Havana",
+    "artist": "Camila Cabello feat. Young Thug",
+    "year": 2017,
+    "decade": 2010,
+    "tags": [
+      "international",
+      "pop",
+      "latin"
+    ],
+    "audioRef": "Camila Cabello feat. Young Thug Havana",
+    "hint": "Zongorás, forró kubai hangulatú világsláger."
+  },
+  {
+    "id": "int_466",
+    "title": "Feel It Still",
+    "artist": "Portugal. The Man",
+    "year": 2017,
+    "decade": 2010,
+    "tags": [
+      "international",
+      "indie",
+      "pop"
+    ],
+    "audioRef": "Portugal. The Man Feel It Still",
+    "hint": "Falzett refrénű, hatvanas évekbeli hangulatú indie-sláger."
+  },
+  {
+    "id": "int_467",
+    "title": "thank u, next",
+    "artist": "Ariana Grande",
+    "year": 2018,
+    "decade": 2010,
+    "tags": [
+      "international",
+      "pop",
+      "rnb"
+    ],
+    "audioRef": "Ariana Grande thank u, next",
+    "hint": "Őszinte, laza, rekorddöntő pophimnusz."
+  },
+  {
+    "id": "int_468",
+    "title": "One Kiss",
+    "artist": "Calvin Harris & Dua Lipa",
+    "year": 2018,
+    "decade": 2010,
+    "tags": [
+      "international",
+      "house",
+      "pop",
+      "summer"
+    ],
+    "audioRef": "Calvin Harris & Dua Lipa One Kiss",
+    "hint": "Mély basszusú, ikonikus nyári house-pop sláger."
+  },
+  {
+    "id": "int_469",
+    "title": "Someone You Loved",
+    "artist": "Lewis Capaldi",
+    "year": 2019,
+    "decade": 2010,
+    "tags": [
+      "international",
+      "pop",
+      "ballad"
+    ],
+    "audioRef": "Lewis Capaldi Someone You Loved",
+    "hint": "Szívszorító, zongorás skót világsláger."
+  },
+  {
+    "id": "int_470",
+    "title": "Señorita",
+    "artist": "Shawn Mendes & Camila Cabello",
+    "year": 2019,
+    "decade": 2010,
+    "tags": [
+      "international",
+      "pop",
+      "latin",
+      "summer"
+    ],
+    "audioRef": "Shawn Mendes & Camila Cabello Señorita",
+    "hint": "Fülledt, akusztikus gitáros nyári slágerduett."
+  },
+  {
+    "id": "int_471",
+    "title": "Say So",
+    "artist": "Doja Cat",
+    "year": 2020,
+    "decade": 2020,
+    "tags": [
+      "international",
+      "pop",
+      "disco"
+    ],
+    "audioRef": "Doja Cat Say So",
+    "hint": "Selymes, retró diszkó-pop világsláger."
+  },
+  {
+    "id": "int_472",
+    "title": "Head & Heart",
+    "artist": "Joel Corry & MNEK",
+    "year": 2020,
+    "decade": 2020,
+    "tags": [
+      "international",
+      "house",
+      "electronic",
+      "party"
+    ],
+    "audioRef": "Joel Corry & MNEK Head & Heart",
+    "hint": "Fülbemászó brit nyári house-himnusz."
+  },
+  {
+    "id": "int_473",
+    "title": "Cold Heart (PNAU Remix)",
+    "artist": "Elton John & Dua Lipa",
+    "year": 2021,
+    "decade": 2020,
+    "tags": [
+      "international",
+      "pop",
+      "dance",
+      "disco"
+    ],
+    "audioRef": "Elton John & Dua Lipa Cold Heart (PNAU Remix)",
+    "hint": "Zseniális diszkó-remix klasszikus Elton John-részletekkel."
+  },
+  {
+    "id": "int_474",
+    "title": "Peaches",
+    "artist": "Justin Bieber feat. Daniel Caesar & Giveon",
+    "year": 2021,
+    "decade": 2020,
+    "tags": [
+      "international",
+      "pop",
+      "rnb"
+    ],
+    "audioRef": "Justin Bieber feat. Daniel Caesar & Giveon Peaches",
+    "hint": "Laza, napsütéses modern R&B-pop sláger."
+  },
+  {
+    "id": "int_475",
+    "title": "ZITTI E BUONI",
+    "artist": "Måneskin",
+    "year": 2021,
+    "decade": 2020,
+    "tags": [
+      "international",
+      "rock",
+      "eurovision"
+    ],
+    "audioRef": "Måneskin ZITTI E BUONI",
+    "hint": "Az olasz Eurovízió-győztes nyers rockenergia."
+  },
+  {
+    "id": "int_476",
+    "title": "CUFF IT",
+    "artist": "Beyoncé",
+    "year": 2022,
+    "decade": 2020,
+    "tags": [
+      "international",
+      "pop",
+      "disco",
+      "rnb"
+    ],
+    "audioRef": "Beyoncé CUFF IT",
+    "hint": "Pezsgő, funk-diszkó örömdal a Renaissance albumról."
+  },
+  {
+    "id": "int_477",
+    "title": "I'm Good (Blue)",
+    "artist": "David Guetta & Bebe Rexha",
+    "year": 2022,
+    "decade": 2020,
+    "tags": [
+      "international",
+      "electronic",
+      "dance",
+      "party"
+    ],
+    "audioRef": "David Guetta & Bebe Rexha I'm Good (Blue)",
+    "hint": "Az Eiffel 65 klasszikusát újragondoló klubhimnusz."
+  },
+  {
+    "id": "int_478",
+    "title": "Kill Bill",
+    "artist": "SZA",
+    "year": 2022,
+    "decade": 2020,
+    "tags": [
+      "international",
+      "rnb",
+      "pop"
+    ],
+    "audioRef": "SZA Kill Bill",
+    "hint": "Selymes dallamú, sötét humorú streaming-óriás."
+  },
+  {
+    "id": "int_479",
+    "title": "Bad Habit",
+    "artist": "Steve Lacy",
+    "year": 2022,
+    "decade": 2020,
+    "tags": [
+      "international",
+      "indie",
+      "rnb"
+    ],
+    "audioRef": "Steve Lacy Bad Habit",
+    "hint": "Könnyed, fülbemászó hálószoba-pop és R&B sláger."
+  },
+  {
+    "id": "int_480",
+    "title": "What Was I Made For?",
+    "artist": "Billie Eilish",
+    "year": 2023,
+    "decade": 2020,
+    "tags": [
+      "international",
+      "pop",
+      "ballad",
+      "movie"
+    ],
+    "audioRef": "Billie Eilish What Was I Made For?",
+    "hint": "Oscar-díjas, intim és törékeny zongoraballada."
+  },
+  {
+    "id": "int_481",
+    "title": "Dance The Night",
+    "artist": "Dua Lipa",
+    "year": 2023,
+    "decade": 2020,
+    "tags": [
+      "international",
+      "pop",
+      "disco",
+      "movie"
+    ],
+    "audioRef": "Dua Lipa Dance The Night",
+    "hint": "A Barbie-film csillogó diszkóslágere."
+  },
+  {
+    "id": "int_482",
+    "title": "Lose Control",
+    "artist": "Teddy Swims",
+    "year": 2023,
+    "decade": 2020,
+    "tags": [
+      "international",
+      "soul",
+      "pop"
+    ],
+    "audioRef": "Teddy Swims Lose Control",
+    "hint": "Hatalmas, rekedtes soul-hangzású világsláger."
+  },
+  {
+    "id": "int_483",
+    "title": "Water",
+    "artist": "Tyla",
+    "year": 2023,
+    "decade": 2020,
+    "tags": [
+      "international",
+      "afrobeats",
+      "pop"
+    ],
+    "audioRef": "Tyla Water",
+    "hint": "Hullámzó amapiano ritmusú globális világsiker."
+  },
+  {
+    "id": "int_484",
+    "title": "Beautiful Things",
+    "artist": "Benson Boone",
+    "year": 2024,
+    "decade": 2020,
+    "tags": [
+      "international",
+      "pop",
+      "rock"
+    ],
+    "audioRef": "Benson Boone Beautiful Things",
+    "hint": "Drámai dinamikaváltású, ordítós refrénű világsláger."
+  },
+  {
+    "id": "int_485",
+    "title": "Good Luck, Babe!",
+    "artist": "Chappell Roan",
+    "year": 2024,
+    "decade": 2020,
+    "tags": [
+      "international",
+      "pop",
+      "synthpop"
+    ],
+    "audioRef": "Chappell Roan Good Luck, Babe!",
+    "hint": "Nyolcvanas éveket idéző, teátrális szintipop-himnusz."
+  },
+  {
+    "id": "int_486",
+    "title": "360",
+    "artist": "Charli XCX",
+    "year": 2024,
+    "decade": 2020,
+    "tags": [
+      "international",
+      "electronic",
+      "pop"
+    ],
+    "audioRef": "Charli XCX 360",
+    "hint": "A Brat-nyár egyik legismertebb elektronikus popdala."
+  },
+  {
+    "id": "int_487",
+    "title": "Too Sweet",
+    "artist": "Hozier",
+    "year": 2024,
+    "decade": 2020,
+    "tags": [
+      "international",
+      "indie",
+      "soul",
+      "pop"
+    ],
+    "audioRef": "Hozier Too Sweet",
+    "hint": "Dögös basszusú, ironikus kávés-éjszakás sláger."
+  },
+  {
+    "id": "int_488",
+    "title": "Not Like Us",
+    "artist": "Kendrick Lamar",
+    "year": 2024,
+    "decade": 2020,
+    "tags": [
+      "international",
+      "hiphop"
+    ],
+    "audioRef": "Kendrick Lamar Not Like Us",
+    "hint": "Rekordokat döntő, fülbemászó nyugati parti hiphop-himnusz."
+  },
+  {
+    "id": "int_489",
+    "title": "Please Please Please",
+    "artist": "Sabrina Carpenter",
+    "year": 2024,
+    "decade": 2020,
+    "tags": [
+      "international",
+      "pop",
+      "synthpop"
+    ],
+    "audioRef": "Sabrina Carpenter Please Please Please",
+    "hint": "Szellemes, retró hangszerelésű 2024-es popsláger."
+  },
+  {
+    "id": "int_490",
+    "title": "A Bar Song (Tipsy)",
+    "artist": "Shaboozey",
+    "year": 2024,
+    "decade": 2020,
+    "tags": [
+      "international",
+      "country",
+      "pop",
+      "party"
+    ],
+    "audioRef": "Shaboozey A Bar Song (Tipsy)",
+    "hint": "Hosszú heteken át listavezető country-pop bulisláger."
+  },
+  {
+    "id": "int_491",
+    "title": "The Door",
+    "artist": "Teddy Swims",
+    "year": 2024,
+    "decade": 2020,
+    "tags": [
+      "international",
+      "soul",
+      "pop",
+      "radio"
+    ],
+    "audioRef": "Teddy Swims The Door",
+    "hint": "Magyar és nemzetközi rádiók hatalmas kedvence."
+  },
+  {
+    "id": "int_492",
+    "title": "DtMF",
+    "artist": "Bad Bunny",
+    "year": 2025,
+    "decade": 2020,
+    "tags": [
+      "international",
+      "latin",
+      "pop"
+    ],
+    "audioRef": "Bad Bunny DtMF",
+    "hint": "Nosztalgikus, világszerte ünnepelt 2025-ös latin sláger."
+  },
+  {
+    "id": "int_493",
+    "title": "Luther",
+    "artist": "Kendrick Lamar & SZA",
+    "year": 2025,
+    "decade": 2020,
+    "tags": [
+      "international",
+      "hiphop",
+      "rnb"
+    ],
+    "audioRef": "Kendrick Lamar & SZA Luther",
+    "hint": "2025 egyik legnagyobb listavezető duettje."
+  },
+  {
+    "id": "int_494",
+    "title": "Abracadabra",
+    "artist": "Lady Gaga",
+    "year": 2025,
+    "decade": 2020,
+    "tags": [
+      "international",
+      "pop",
+      "dance"
+    ],
+    "audioRef": "Lady Gaga Abracadabra",
+    "hint": "Sötét, teátrális elektronikus pop-visszatérés 2025-ből."
+  },
+  {
+    "id": "int_495",
+    "title": "Sports Car",
+    "artist": "Tate McRae",
+    "year": 2025,
+    "decade": 2020,
+    "tags": [
+      "international",
+      "pop",
+      "dance"
+    ],
+    "audioRef": "Tate McRae Sports Car",
+    "hint": "Feszes, kétezres éveket idéző 2025-ös popsláger."
+  },
+  {
+    "id": "int_496",
+    "title": "I Just Might",
+    "artist": "Bruno Mars",
+    "year": 2026,
+    "decade": 2020,
+    "tags": [
+      "international",
+      "pop",
+      "soul"
+    ],
+    "audioRef": "Bruno Mars I Just Might",
+    "hint": "2026-os listavezető Bruno Mars sláger."
+  },
+  {
+    "id": "int_497",
+    "title": "Risk It All",
+    "artist": "Bruno Mars",
+    "year": 2026,
+    "decade": 2020,
+    "tags": [
+      "international",
+      "pop",
+      "soul"
+    ],
+    "audioRef": "Bruno Mars Risk It All",
+    "hint": "2026-os romantikus Bruno Mars toplistás dal."
+  },
+  {
+    "id": "int_498",
+    "title": "Choosin' Texas",
+    "artist": "Ella Langley",
+    "year": 2026,
+    "decade": 2020,
+    "tags": [
+      "international",
+      "country",
+      "pop"
+    ],
+    "audioRef": "Ella Langley Choosin' Texas",
+    "hint": "2026-os toplistás country-pop világsiker."
+  },
+  {
+    "id": "int_499",
+    "title": "Opalite",
+    "artist": "Taylor Swift",
+    "year": 2026,
+    "decade": 2020,
+    "tags": [
+      "international",
+      "pop"
+    ],
+    "audioRef": "Taylor Swift Opalite",
+    "hint": "Csillogó 2026-os Taylor Swift sláger."
+  },
+  {
+    "id": "int_500",
+    "title": "The Fate of Ophelia",
+    "artist": "Taylor Swift",
+    "year": 2026,
+    "decade": 2020,
+    "tags": [
+      "international",
+      "pop"
+    ],
+    "audioRef": "Taylor Swift The Fate of Ophelia",
+    "hint": "2026 egyik legnagyobb nemzetközi popslágere."
+  }
+]

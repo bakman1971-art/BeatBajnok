@@ -1,0 +1,7089 @@
+[
+  {
+    "id": "hu_001",
+    "title": "Az utcán",
+    "artist": "Illés",
+    "year": 1966,
+    "decade": 1960,
+    "tags": [
+      "hungarian",
+      "beat",
+      "retro"
+    ],
+    "audioRef": "Illés Az utcán",
+    "hint": "Hatvanas évekbeli gitárbeat, sétálós ritmus."
+  },
+  {
+    "id": "hu_002",
+    "title": "Oh, mondd",
+    "artist": "Illés",
+    "year": 1966,
+    "decade": 1960,
+    "tags": [
+      "hungarian",
+      "beat",
+      "retro"
+    ],
+    "audioRef": "Illés Oh mondd",
+    "hint": "Korai magyar beat-klasszikus fülbemászó refrénnel."
+  },
+  {
+    "id": "hu_003",
+    "title": "Little Richard",
+    "artist": "Illés",
+    "year": 1967,
+    "decade": 1960,
+    "tags": [
+      "hungarian",
+      "beat",
+      "rockandroll"
+    ],
+    "audioRef": "Illés Little Richard",
+    "hint": "Pörgős tisztelgés a korai rock and roll előtt."
+  },
+  {
+    "id": "hu_004",
+    "title": "Amikor én még kissrác voltam",
+    "artist": "Illés",
+    "year": 1968,
+    "decade": 1960,
+    "tags": [
+      "hungarian",
+      "beat",
+      "classic",
+      "karaoke"
+    ],
+    "audioRef": "Illés Amikor én még kissrác voltam",
+    "hint": "Nosztalgikus, dúdolható gyerekkori sláger."
+  },
+  {
+    "id": "hu_005",
+    "title": "Miért hagytuk, hogy így legyen",
+    "artist": "Illés",
+    "year": 1968,
+    "decade": 1960,
+    "tags": [
+      "hungarian",
+      "beat",
+      "classic"
+    ],
+    "audioRef": "Illés Miért hagytuk hogy így legyen",
+    "hint": "Generációs beat-himnusz a hatvanas évek végéről."
+  },
+  {
+    "id": "hu_006",
+    "title": "Gyöngyhajú lány",
+    "artist": "Omega",
+    "year": 1969,
+    "decade": 1960,
+    "tags": [
+      "hungarian",
+      "rock",
+      "classic"
+    ],
+    "audioRef": "Omega Gyöngyhajú lány",
+    "hint": "Lassú, hipnotikus orgonafutam és világhírű ballada."
+  },
+  {
+    "id": "hu_007",
+    "title": "Trombitás Frédi",
+    "artist": "Omega",
+    "year": 1968,
+    "decade": 1960,
+    "tags": [
+      "hungarian",
+      "beat",
+      "rock"
+    ],
+    "audioRef": "Omega Trombitás Frédi",
+    "hint": "Játékos rézfúvós hangulatú korai Omega-dal."
+  },
+  {
+    "id": "hu_008",
+    "title": "Petróleumlámpa",
+    "artist": "Omega",
+    "year": 1969,
+    "decade": 1960,
+    "tags": [
+      "hungarian",
+      "rock",
+      "classic"
+    ],
+    "audioRef": "Omega Petróleumlámpa",
+    "hint": "Fényes billentyűs bevezető a hatvanas évek végéről."
+  },
+  {
+    "id": "hu_009",
+    "title": "Ha én szél lehetnék",
+    "artist": "Omega",
+    "year": 1968,
+    "decade": 1960,
+    "tags": [
+      "hungarian",
+      "beat",
+      "rock"
+    ],
+    "audioRef": "Omega Ha én szél lehetnék",
+    "hint": "Szárnyaló, melankolikus beat-ballada."
+  },
+  {
+    "id": "hu_010",
+    "title": "Nem leszek a játékszered",
+    "artist": "Kovács Kati",
+    "year": 1966,
+    "decade": 1960,
+    "tags": [
+      "hungarian",
+      "pop",
+      "classic"
+    ],
+    "audioRef": "Kovács Kati Nem leszek a játékszered",
+    "hint": "Erőteljes női ének, táncdalfesztiválos dinamika."
+  },
+  {
+    "id": "hu_011",
+    "title": "Találkozás egy régi szerelemmel",
+    "artist": "Kovács Kati",
+    "year": 1969,
+    "decade": 1960,
+    "tags": [
+      "hungarian",
+      "pop",
+      "classic"
+    ],
+    "audioRef": "Kovács Kati Találkozás egy régi szerelemmel",
+    "hint": "Drámai, nagyívű előadás vonósokkal."
+  },
+  {
+    "id": "hu_012",
+    "title": "Nem vagyok én apáca",
+    "artist": "Zalatnay Sarolta",
+    "year": 1967,
+    "decade": 1960,
+    "tags": [
+      "hungarian",
+      "pop",
+      "retro",
+      "karaoke"
+    ],
+    "audioRef": "Zalatnay Sarolta Nem vagyok én apáca",
+    "hint": "Vidám, lázadó beat-pop rézfúvósokkal."
+  },
+  {
+    "id": "hu_013",
+    "title": "Hol jár az eszem",
+    "artist": "Zalatnay Sarolta",
+    "year": 1966,
+    "decade": 1960,
+    "tags": [
+      "hungarian",
+      "pop",
+      "retro"
+    ],
+    "audioRef": "Zalatnay Sarolta Hol jár az eszem",
+    "hint": "Könnyed, játékos táncdalfesztiválos sláger."
+  },
+  {
+    "id": "hu_014",
+    "title": "Félteném a szíved",
+    "artist": "Zalatnay Sarolta",
+    "year": 1968,
+    "decade": 1960,
+    "tags": [
+      "hungarian",
+      "pop",
+      "retro"
+    ],
+    "audioRef": "Zalatnay Sarolta Félteném",
+    "hint": "Érzéki, fúvósos-gitáros beat-dal."
+  },
+  {
+    "id": "hu_015",
+    "title": "Rohan az idő",
+    "artist": "Koncz Zsuzsa",
+    "year": 1967,
+    "decade": 1960,
+    "tags": [
+      "hungarian",
+      "pop",
+      "classic"
+    ],
+    "audioRef": "Koncz Zsuzsa Rohan az idő",
+    "hint": "Tiszta hangú, elgondolkodtató beat-pop klasszikus."
+  },
+  {
+    "id": "hu_016",
+    "title": "Sárga rózsa",
+    "artist": "Koncz Zsuzsa",
+    "year": 1968,
+    "decade": 1960,
+    "tags": [
+      "hungarian",
+      "pop",
+      "retro"
+    ],
+    "audioRef": "Koncz Zsuzsa Sárga rózsa",
+    "hint": "Bájos, melankolikus dallam a hatvanas évekből."
+  },
+  {
+    "id": "hu_017",
+    "title": "Mr. Alkohol",
+    "artist": "Koncz Zsuzsa",
+    "year": 1969,
+    "decade": 1960,
+    "tags": [
+      "hungarian",
+      "beat",
+      "retro"
+    ],
+    "audioRef": "Koncz Zsuzsa Mr Alkohol",
+    "hint": "Finom gitárkíséretű korai magyar pop."
+  },
+  {
+    "id": "hu_018",
+    "title": "Kislány a zongoránál",
+    "artist": "Koós János",
+    "year": 1968,
+    "decade": 1960,
+    "tags": [
+      "hungarian",
+      "pop",
+      "retro",
+      "karaoke"
+    ],
+    "audioRef": "Koós János Kislány a zongoránál",
+    "hint": "Elegáns, derűs zongorás táncdal."
+  },
+  {
+    "id": "hu_019",
+    "title": "Nem vagyok teljesen őrült",
+    "artist": "Koós János",
+    "year": 1967,
+    "decade": 1960,
+    "tags": [
+      "hungarian",
+      "pop",
+      "retro"
+    ],
+    "audioRef": "Koós János Nem vagyok teljesen őrült",
+    "hint": "Humoros, lendületes bárzongorás sláger."
+  },
+  {
+    "id": "hu_020",
+    "title": "Isten véled, édes Piroskám",
+    "artist": "Aradszky László",
+    "year": 1966,
+    "decade": 1960,
+    "tags": [
+      "hungarian",
+      "pop",
+      "retro",
+      "karaoke"
+    ],
+    "audioRef": "Aradszky László Isten véled édes Piroskám",
+    "hint": "Örökzöld, minden buliban felcsendülő sláger."
+  },
+  {
+    "id": "hu_021",
+    "title": "Mindenkinek van egy álma",
+    "artist": "Harangozó Teri",
+    "year": 1968,
+    "decade": 1960,
+    "tags": [
+      "hungarian",
+      "pop",
+      "classic"
+    ],
+    "audioRef": "Harangozó Teri Mindenkinek van egy álma",
+    "hint": "Szívhez szóló, optimista táncdalfesztivál-győztes."
+  },
+  {
+    "id": "hu_022",
+    "title": "Szeretném bejárni a földet",
+    "artist": "Harangozó Teri",
+    "year": 1969,
+    "decade": 1960,
+    "tags": [
+      "hungarian",
+      "pop",
+      "retro"
+    ],
+    "audioRef": "Harangozó Teri Szeretném bejárni a földet",
+    "hint": "Nagyzenekari, utazós hangulatú sláger."
+  },
+  {
+    "id": "hu_023",
+    "title": "Citromízű banán",
+    "artist": "Metró",
+    "year": 1969,
+    "decade": 1960,
+    "tags": [
+      "hungarian",
+      "beat",
+      "retro"
+    ],
+    "audioRef": "Metró Citromízű banán",
+    "hint": "Vidám, játékos hatvanas évekbeli gitárbeat."
+  },
+  {
+    "id": "hu_024",
+    "title": "Gyémánt és arany",
+    "artist": "Metró",
+    "year": 1968,
+    "decade": 1960,
+    "tags": [
+      "hungarian",
+      "beat",
+      "classic"
+    ],
+    "audioRef": "Metró Gyémánt és arany",
+    "hint": "Lassú, érzelmes vokálos beat-sláger."
+  },
+  {
+    "id": "hu_025",
+    "title": "Gengszter-dal",
+    "artist": "Szécsi Pál",
+    "year": 1969,
+    "decade": 1960,
+    "tags": [
+      "hungarian",
+      "pop",
+      "retro"
+    ],
+    "audioRef": "Szécsi Pál Gengszterdal",
+    "hint": "Swinges, elegáns hangulatú sláger bársonyos énekkel."
+  },
+  {
+    "id": "hu_026",
+    "title": "Egy szál harangvirág",
+    "artist": "Szécsi Pál",
+    "year": 1971,
+    "decade": 1970,
+    "tags": [
+      "hungarian",
+      "pop",
+      "retro"
+    ],
+    "audioRef": "Szécsi Pál Egy szál harangvirág",
+    "hint": "Bársonyos sanzonhangulat és romantikus vonósok."
+  },
+  {
+    "id": "hu_027",
+    "title": "Csak egy tánc volt",
+    "artist": "Szécsi Pál",
+    "year": 1970,
+    "decade": 1970,
+    "tags": [
+      "hungarian",
+      "pop",
+      "classic"
+    ],
+    "audioRef": "Szécsi Pál Csak egy tánc volt",
+    "hint": "Selymes, szívszorító lassú sláger."
+  },
+  {
+    "id": "hu_028",
+    "title": "Talán, talán, talán",
+    "artist": "Szécsi Pál",
+    "year": 1972,
+    "decade": 1970,
+    "tags": [
+      "hungarian",
+      "pop",
+      "retro"
+    ],
+    "audioRef": "Szécsi Pál Talán talán talán",
+    "hint": "Klasszikus dallam magyar szöveggel."
+  },
+  {
+    "id": "hu_029",
+    "title": "Két összeillő ember",
+    "artist": "Szécsi Pál",
+    "year": 1972,
+    "decade": 1970,
+    "tags": [
+      "hungarian",
+      "pop",
+      "classic"
+    ],
+    "audioRef": "Szécsi Pál Két összeillő ember",
+    "hint": "Nosztalgikus, édes-bús hetvenes évekbeli pop."
+  },
+  {
+    "id": "hu_030",
+    "title": "Karolina",
+    "artist": "Szécsi Pál",
+    "year": 1973,
+    "decade": 1970,
+    "tags": [
+      "hungarian",
+      "pop",
+      "retro"
+    ],
+    "audioRef": "Szécsi Pál Karolina",
+    "hint": "Könnyed, ringató ritmusú sanzon."
+  },
+  {
+    "id": "hu_031",
+    "title": "Ha én rózsa volnék",
+    "artist": "Koncz Zsuzsa",
+    "year": 1973,
+    "decade": 1970,
+    "tags": [
+      "hungarian",
+      "folk",
+      "classic"
+    ],
+    "audioRef": "Koncz Zsuzsa Ha én rózsa volnék",
+    "hint": "Akusztikus, elgondolkodtató himnusz egyszerű dallammal."
+  },
+  {
+    "id": "hu_032",
+    "title": "Valahol egy lány",
+    "artist": "Koncz Zsuzsa",
+    "year": 1971,
+    "decade": 1970,
+    "tags": [
+      "hungarian",
+      "pop",
+      "classic"
+    ],
+    "audioRef": "Koncz Zsuzsa Valahol egy lány",
+    "hint": "Törékeny, lírai hetvenes évekbeli dal."
+  },
+  {
+    "id": "hu_033",
+    "title": "Kárpáti rapszódia",
+    "artist": "Koncz Zsuzsa",
+    "year": 1976,
+    "decade": 1970,
+    "tags": [
+      "hungarian",
+      "pop",
+      "classic"
+    ],
+    "audioRef": "Koncz Zsuzsa Kárpáti rapszódia",
+    "hint": "Költői hangulatú, finom hangszerelés."
+  },
+  {
+    "id": "hu_034",
+    "title": "Mama, kérlek",
+    "artist": "Koncz Zsuzsa",
+    "year": 1978,
+    "decade": 1970,
+    "tags": [
+      "hungarian",
+      "pop",
+      "classic",
+      "karaoke"
+    ],
+    "audioRef": "Koncz Zsuzsa Mama kérlek",
+    "hint": "Bródy-féle megható, családi klasszikus."
+  },
+  {
+    "id": "hu_035",
+    "title": "Ringasd el magad",
+    "artist": "Locomotiv GT",
+    "year": 1972,
+    "decade": 1970,
+    "tags": [
+      "hungarian",
+      "rock",
+      "classic"
+    ],
+    "audioRef": "Locomotiv GT Ringasd el magad",
+    "hint": "Súlyos blues-rock lüktetés és ikonikus zongora."
+  },
+  {
+    "id": "hu_036",
+    "title": "Ezüst nyár",
+    "artist": "Locomotiv GT",
+    "year": 1972,
+    "decade": 1970,
+    "tags": [
+      "hungarian",
+      "rock",
+      "classic"
+    ],
+    "audioRef": "Locomotiv GT Ezüst nyár",
+    "hint": "Fülledt nyári rock-funk lüktetés."
+  },
+  {
+    "id": "hu_037",
+    "title": "Ő még csak most tizennégy",
+    "artist": "Locomotiv GT",
+    "year": 1973,
+    "decade": 1970,
+    "tags": [
+      "hungarian",
+      "rock",
+      "classic"
+    ],
+    "audioRef": "Locomotiv GT Ő még csak most tizennégy",
+    "hint": "Sztorizós rockklasszikus lendületes ritmusszekcióval."
+  },
+  {
+    "id": "hu_038",
+    "title": "Neked írom a dalt",
+    "artist": "Locomotiv GT",
+    "year": 1975,
+    "decade": 1970,
+    "tags": [
+      "hungarian",
+      "rock",
+      "classic"
+    ],
+    "audioRef": "Locomotiv GT Neked írom a dalt",
+    "hint": "Őszinte rockballada finom felvezetéssel."
+  },
+  {
+    "id": "hu_039",
+    "title": "A Kicsi, a Nagy, az Artúr és az Indián",
+    "artist": "Locomotiv GT",
+    "year": 1976,
+    "decade": 1970,
+    "tags": [
+      "hungarian",
+      "rock",
+      "classic"
+    ],
+    "audioRef": "Locomotiv GT A kicsi a nagy",
+    "hint": "Saját magukról szóló, legendás zenekari himnusz."
+  },
+  {
+    "id": "hu_040",
+    "title": "Mindenki másképp csinálja",
+    "artist": "Locomotiv GT",
+    "year": 1977,
+    "decade": 1970,
+    "tags": [
+      "hungarian",
+      "rock",
+      "classic",
+      "karaoke"
+    ],
+    "audioRef": "Locomotiv GT Mindenki másképp csinálja",
+    "hint": "Könnyed, fülbemászó LGT-sláger."
+  },
+  {
+    "id": "hu_041",
+    "title": "Nem adom fel",
+    "artist": "Locomotiv GT",
+    "year": 1978,
+    "decade": 1970,
+    "tags": [
+      "hungarian",
+      "rock",
+      "classic"
+    ],
+    "audioRef": "Locomotiv GT Nem adom fel",
+    "hint": "Lelkesítő, szaxofonos-gitáros rockinduló."
+  },
+  {
+    "id": "hu_042",
+    "title": "Álomarcú lány",
+    "artist": "Locomotiv GT",
+    "year": 1974,
+    "decade": 1970,
+    "tags": [
+      "hungarian",
+      "rock",
+      "classic"
+    ],
+    "audioRef": "Locomotiv GT Álomarcú lány",
+    "hint": "Lágy, romantikus rockballada."
+  },
+  {
+    "id": "hu_043",
+    "title": "Egyszer",
+    "artist": "Máté Péter",
+    "year": 1973,
+    "decade": 1970,
+    "tags": [
+      "hungarian",
+      "pop",
+      "karaoke"
+    ],
+    "audioRef": "Máté Péter Egyszer",
+    "hint": "Nagyszabású zongorás pop-dráma."
+  },
+  {
+    "id": "hu_044",
+    "title": "Elmegyek",
+    "artist": "Máté Péter",
+    "year": 1975,
+    "decade": 1970,
+    "tags": [
+      "hungarian",
+      "pop",
+      "classic",
+      "karaoke"
+    ],
+    "audioRef": "Máté Péter Elmegyek",
+    "hint": "Világszerte ismert, érzelmes búcsúdal."
+  },
+  {
+    "id": "hu_045",
+    "title": "Most élsz",
+    "artist": "Máté Péter",
+    "year": 1978,
+    "decade": 1970,
+    "tags": [
+      "hungarian",
+      "pop",
+      "classic",
+      "karaoke"
+    ],
+    "audioRef": "Máté Péter Most élsz",
+    "hint": "Pozitív, életigenlő zongorás pop-himnusz."
+  },
+  {
+    "id": "hu_046",
+    "title": "Zene nélkül mit érek én",
+    "artist": "Máté Péter",
+    "year": 1976,
+    "decade": 1970,
+    "tags": [
+      "hungarian",
+      "pop",
+      "classic",
+      "karaoke"
+    ],
+    "audioRef": "Máté Péter Zene nélkül mit érek én",
+    "hint": "Közönségkedvenc himnusz a zene szeretetéről."
+  },
+  {
+    "id": "hu_047",
+    "title": "Add már, Uram, az esőt!",
+    "artist": "Kovács Kati",
+    "year": 1972,
+    "decade": 1970,
+    "tags": [
+      "hungarian",
+      "rock",
+      "classic"
+    ],
+    "audioRef": "Kovács Kati Add már uram az esőt",
+    "hint": "LGT-kísérettel született, elsöprő soul-rock sláger."
+  },
+  {
+    "id": "hu_048",
+    "title": "Rock and roller",
+    "artist": "Kovács Kati",
+    "year": 1974,
+    "decade": 1970,
+    "tags": [
+      "hungarian",
+      "rock",
+      "retro"
+    ],
+    "audioRef": "Kovács Kati Rock and roller",
+    "hint": "Pörgős, énekelhető rockos táncdal."
+  },
+  {
+    "id": "hu_049",
+    "title": "Úgy szeretném meghálálni",
+    "artist": "Kovács Kati",
+    "year": 1979,
+    "decade": 1970,
+    "tags": [
+      "hungarian",
+      "pop",
+      "classic"
+    ],
+    "audioRef": "Kovács Kati Úgy szeretném meghálálni",
+    "hint": "Megható, anyáknak szóló örökzöld."
+  },
+  {
+    "id": "hu_050",
+    "title": "Ha legközelebb látlak",
+    "artist": "Kovács Kati",
+    "year": 1977,
+    "decade": 1970,
+    "tags": [
+      "hungarian",
+      "pop",
+      "disco"
+    ],
+    "audioRef": "Kovács Kati Ha legközelebb látlak",
+    "hint": "Energikus diszkós-pop ritmus a hetvenes évek végéről."
+  },
+  {
+    "id": "hu_051",
+    "title": "Édes kisfiam",
+    "artist": "Cserháti Zsuzsa",
+    "year": 1978,
+    "decade": 1970,
+    "tags": [
+      "hungarian",
+      "pop",
+      "classic"
+    ],
+    "audioRef": "Cserháti Zsuzsa Édes kisfiam",
+    "hint": "Felejthetetlen hangszínű, érzelmes ballada."
+  },
+  {
+    "id": "hu_052",
+    "title": "Kicsi, gyere velem rózsát szedni",
+    "artist": "Cserháti Zsuzsa",
+    "year": 1973,
+    "decade": 1970,
+    "tags": [
+      "hungarian",
+      "pop",
+      "retro"
+    ],
+    "audioRef": "Cserháti Zsuzsa Kicsi gyere velem rózsát szedni",
+    "hint": "Könnyed, ringató dallam a hetvenes évekből."
+  },
+  {
+    "id": "hu_053",
+    "title": "Iskolatáska",
+    "artist": "Bergendy",
+    "year": 1972,
+    "decade": 1970,
+    "tags": [
+      "hungarian",
+      "pop",
+      "retro",
+      "karaoke"
+    ],
+    "audioRef": "Bergendy Iskolatáska",
+    "hint": "Vidám fúvós sláger az iskolás évekről."
+  },
+  {
+    "id": "hu_054",
+    "title": "Jöjj vissza, vándor",
+    "artist": "Bergendy",
+    "year": 1974,
+    "decade": 1970,
+    "tags": [
+      "hungarian",
+      "pop",
+      "rock"
+    ],
+    "audioRef": "Bergendy Jöjj vissza vándor",
+    "hint": "Fúvós szekcióval megtámogatott sláger."
+  },
+  {
+    "id": "hu_055",
+    "title": "Darabokra törted a szívem",
+    "artist": "Bergendy",
+    "year": 1975,
+    "decade": 1970,
+    "tags": [
+      "hungarian",
+      "pop",
+      "rock",
+      "karaoke"
+    ],
+    "audioRef": "Bergendy Darabokra törted a szívem",
+    "hint": "Óriási éneklős refrén Demjénnel."
+  },
+  {
+    "id": "hu_056",
+    "title": "Kócos ördögök",
+    "artist": "Generál",
+    "year": 1973,
+    "decade": 1970,
+    "tags": [
+      "hungarian",
+      "rock",
+      "pop"
+    ],
+    "audioRef": "Generál Kócos ördögök",
+    "hint": "Vokálos, játékos hetvenes évekbeli gitárpop."
+  },
+  {
+    "id": "hu_057",
+    "title": "Léna",
+    "artist": "Omega",
+    "year": 1978,
+    "decade": 1970,
+    "tags": [
+      "hungarian",
+      "rock",
+      "classic"
+    ],
+    "audioRef": "Omega Léna",
+    "hint": "Space-rock szintetizátor és epikus tempó."
+  },
+  {
+    "id": "hu_058",
+    "title": "Gammapolis",
+    "artist": "Omega",
+    "year": 1979,
+    "decade": 1970,
+    "tags": [
+      "hungarian",
+      "rock",
+      "classic"
+    ],
+    "audioRef": "Omega Gammapolis",
+    "hint": "Kozmikus szintetizátoros rockklasszikus."
+  },
+  {
+    "id": "hu_059",
+    "title": "Azok a boldog szép napok",
+    "artist": "Beatrice",
+    "year": 1978,
+    "decade": 1970,
+    "tags": [
+      "hungarian",
+      "rock",
+      "punk",
+      "karaoke"
+    ],
+    "audioRef": "Beatrice Azok a boldog szép napok",
+    "hint": "Gúnyos, energikus budapesti rockinduló."
+  },
+  {
+    "id": "hu_060",
+    "title": "Szállj fel magasra",
+    "artist": "Piramis",
+    "year": 1978,
+    "decade": 1970,
+    "tags": [
+      "hungarian",
+      "rock",
+      "classic",
+      "karaoke"
+    ],
+    "audioRef": "Piramis Szállj fel magasra",
+    "hint": "Monumentális hard rock ballada."
+  },
+  {
+    "id": "hu_061",
+    "title": "Ha volna két életem",
+    "artist": "Piramis",
+    "year": 1977,
+    "decade": 1970,
+    "tags": [
+      "hungarian",
+      "rock",
+      "classic"
+    ],
+    "audioRef": "Piramis Ha volna két életem",
+    "hint": "Erőteljes gitárfutam és ikonikus ének."
+  },
+  {
+    "id": "hu_062",
+    "title": "Ajándék",
+    "artist": "Piramis",
+    "year": 1979,
+    "decade": 1970,
+    "tags": [
+      "hungarian",
+      "rock",
+      "classic"
+    ],
+    "audioRef": "Piramis Ajándék",
+    "hint": "Nagyívű, érzelmes hard rock líra."
+  },
+  {
+    "id": "hu_063",
+    "title": "Santa Maria",
+    "artist": "Neoton Família",
+    "year": 1979,
+    "decade": 1970,
+    "tags": [
+      "hungarian",
+      "disco",
+      "pop",
+      "karaoke"
+    ],
+    "audioRef": "Neoton Família Santa Maria",
+    "hint": "Csillogó diszkóritmus, a hetvenes évek végi áttörés."
+  },
+  {
+    "id": "hu_064",
+    "title": "Apám hitte",
+    "artist": "Zorán",
+    "year": 1977,
+    "decade": 1970,
+    "tags": [
+      "hungarian",
+      "pop",
+      "classic"
+    ],
+    "audioRef": "Zorán Apám hitte",
+    "hint": "Kifinomult, gitáros-zongorás sanzon-pop."
+  },
+  {
+    "id": "hu_065",
+    "title": "Jöjj, kedvesem",
+    "artist": "Fonográf",
+    "year": 1975,
+    "decade": 1970,
+    "tags": [
+      "hungarian",
+      "country",
+      "rock"
+    ],
+    "audioRef": "Fonográf Jöjj kedvesem",
+    "hint": "Kiváló vokálok és country-rock hangzás."
+  },
+  {
+    "id": "hu_066",
+    "title": "Azért vannak a jóbarátok",
+    "artist": "Máté Péter",
+    "year": 1981,
+    "decade": 1980,
+    "tags": [
+      "hungarian",
+      "pop",
+      "karaoke"
+    ],
+    "audioRef": "Máté Péter Azért vannak a jóbarátok",
+    "hint": "Közönségkedvenc, összeborulós zongorás himnusz."
+  },
+  {
+    "id": "hu_067",
+    "title": "A kör",
+    "artist": "Edda Művek",
+    "year": 1985,
+    "decade": 1980,
+    "tags": [
+      "hungarian",
+      "rock",
+      "karaoke"
+    ],
+    "audioRef": "Edda Művek A kör",
+    "hint": "Stadion-szintetizátor és dübörgő gitárriff."
+  },
+  {
+    "id": "hu_068",
+    "title": "Kölyköd voltam",
+    "artist": "Edda Művek",
+    "year": 1980,
+    "decade": 1980,
+    "tags": [
+      "hungarian",
+      "rock",
+      "classic"
+    ],
+    "audioRef": "Edda Művek Kölyköd voltam",
+    "hint": "Nosztalgikus, érces gitárballada."
+  },
+  {
+    "id": "hu_069",
+    "title": "Elhagyom a várost",
+    "artist": "Edda Művek",
+    "year": 1980,
+    "decade": 1980,
+    "tags": [
+      "hungarian",
+      "rock",
+      "classic"
+    ],
+    "audioRef": "Edda Művek Elhagyom a várost",
+    "hint": "Miskolci hangulatú, lendületes rockdal."
+  },
+  {
+    "id": "hu_070",
+    "title": "Éjjel érkezem",
+    "artist": "Edda Művek",
+    "year": 1986,
+    "decade": 1980,
+    "tags": [
+      "hungarian",
+      "rock",
+      "classic"
+    ],
+    "audioRef": "Edda Művek Éjjel érkezem",
+    "hint": "Nyolcvanas évekbeli billentyűs rock-klasszikus."
+  },
+  {
+    "id": "hu_071",
+    "title": "Lilla",
+    "artist": "Edda Művek",
+    "year": 1989,
+    "decade": 1980,
+    "tags": [
+      "hungarian",
+      "rock",
+      "classic"
+    ],
+    "audioRef": "Edda Művek Lilla",
+    "hint": "Finom, szerelmes rockballada."
+  },
+  {
+    "id": "hu_072",
+    "title": "Ünnep",
+    "artist": "Edda Művek",
+    "year": 1986,
+    "decade": 1980,
+    "tags": [
+      "hungarian",
+      "rock",
+      "classic"
+    ],
+    "audioRef": "Edda Művek Ünnep",
+    "hint": "Meghitt, lassan építkező rockhimnusz."
+  },
+  {
+    "id": "hu_073",
+    "title": "Csavard fel a szőnyeget",
+    "artist": "Hungária",
+    "year": 1980,
+    "decade": 1980,
+    "tags": [
+      "hungarian",
+      "rockandroll",
+      "retro"
+    ],
+    "audioRef": "Hungária Csavard fel a szőnyeget",
+    "hint": "Pörgős rock and roll házibuli-induló."
+  },
+  {
+    "id": "hu_074",
+    "title": "Limbó hintó",
+    "artist": "Hungária",
+    "year": 1981,
+    "decade": 1980,
+    "tags": [
+      "hungarian",
+      "rockandroll",
+      "retro"
+    ],
+    "audioRef": "Hungária Limbó hintó",
+    "hint": "Játékos, táncos ritmus és nyári hangulat."
+  },
+  {
+    "id": "hu_075",
+    "title": "Hotel Menthol",
+    "artist": "Hungária",
+    "year": 1981,
+    "decade": 1980,
+    "tags": [
+      "hungarian",
+      "rockandroll",
+      "retro"
+    ],
+    "audioRef": "Hungária Hotel Menthol",
+    "hint": "Neonfényes, csillogó retró rock and roll."
+  },
+  {
+    "id": "hu_076",
+    "title": "Isztambul",
+    "artist": "Hungária",
+    "year": 1980,
+    "decade": 1980,
+    "tags": [
+      "hungarian",
+      "rockandroll",
+      "retro"
+    ],
+    "audioRef": "Hungária Isztambul",
+    "hint": "Keleties motívum és táncos gitárok."
+  },
+  {
+    "id": "hu_077",
+    "title": "Micsoda buli",
+    "artist": "Hungária",
+    "year": 1982,
+    "decade": 1980,
+    "tags": [
+      "hungarian",
+      "rockandroll",
+      "retro",
+      "karaoke"
+    ],
+    "audioRef": "Hungária Micsoda buli",
+    "hint": "Féktelen táncos hangulat és taps."
+  },
+  {
+    "id": "hu_078",
+    "title": "Ciao Marina",
+    "artist": "Hungária",
+    "year": 1982,
+    "decade": 1980,
+    "tags": [
+      "hungarian",
+      "rockandroll",
+      "retro"
+    ],
+    "audioRef": "Hungária Ciao Marina",
+    "hint": "Olaszos, tengerparti rock and roll."
+  },
+  {
+    "id": "hu_079",
+    "title": "Holnap hajnalig",
+    "artist": "Neoton Família",
+    "year": 1983,
+    "decade": 1980,
+    "tags": [
+      "hungarian",
+      "disco",
+      "pop",
+      "karaoke"
+    ],
+    "audioRef": "Neoton Família Holnap hajnalig",
+    "hint": "Fényes diszkó-szintetizátor és ikonikus refrén."
+  },
+  {
+    "id": "hu_080",
+    "title": "220 felett",
+    "artist": "Neoton Família",
+    "year": 1983,
+    "decade": 1980,
+    "tags": [
+      "hungarian",
+      "disco",
+      "pop"
+    ],
+    "audioRef": "Neoton Família 220 felett",
+    "hint": "Autópályás szintipop-tempó a nyolcvanas évekből."
+  },
+  {
+    "id": "hu_081",
+    "title": "Don Quijote",
+    "artist": "Neoton Família",
+    "year": 1980,
+    "decade": 1980,
+    "tags": [
+      "hungarian",
+      "disco",
+      "pop"
+    ],
+    "audioRef": "Neoton Família Don Quijote",
+    "hint": "Szélmalomharc és vidám diszkó-basszus."
+  },
+  {
+    "id": "hu_082",
+    "title": "Nyár van",
+    "artist": "Neoton Família",
+    "year": 1985,
+    "decade": 1980,
+    "tags": [
+      "hungarian",
+      "disco",
+      "pop",
+      "karaoke"
+    ],
+    "audioRef": "Neoton Família Nyár van",
+    "hint": "Gondtalan vakációs diszkóhangulat."
+  },
+  {
+    "id": "hu_083",
+    "title": "Tini dal",
+    "artist": "Neoton Família",
+    "year": 1981,
+    "decade": 1980,
+    "tags": [
+      "hungarian",
+      "disco",
+      "pop"
+    ],
+    "audioRef": "Neoton Família Tini dal",
+    "hint": "Fiatalos, pattogó nyolcvanas évekbeli pop."
+  },
+  {
+    "id": "hu_084",
+    "title": "Yo-Yo",
+    "artist": "Neoton Família",
+    "year": 1987,
+    "decade": 1980,
+    "tags": [
+      "hungarian",
+      "disco",
+      "pop"
+    ],
+    "audioRef": "Neoton Família Yo-Yo",
+    "hint": "Könnyed, szintetizátoros rádiósláger."
+  },
+  {
+    "id": "hu_085",
+    "title": "Afrika",
+    "artist": "KFT",
+    "year": 1984,
+    "decade": 1980,
+    "tags": [
+      "hungarian",
+      "newwave",
+      "pop",
+      "karaoke"
+    ],
+    "audioRef": "KFT Afrika",
+    "hint": "Egzotikus ritmusszekció és játékos szövegvilág."
+  },
+  {
+    "id": "hu_086",
+    "title": "Balatoni nyár",
+    "artist": "KFT",
+    "year": 1986,
+    "decade": 1980,
+    "tags": [
+      "hungarian",
+      "newwave",
+      "pop",
+      "karaoke"
+    ],
+    "audioRef": "KFT Balatoni nyár",
+    "hint": "A magyar tenger legismertebb szintis nyári dala."
+  },
+  {
+    "id": "hu_087",
+    "title": "Bábu vagy",
+    "artist": "KFT",
+    "year": 1981,
+    "decade": 1980,
+    "tags": [
+      "hungarian",
+      "newwave",
+      "rock"
+    ],
+    "audioRef": "KFT Bábu vagy",
+    "hint": "Szaggatott, színházi new wave hangulat."
+  },
+  {
+    "id": "hu_088",
+    "title": "A film forog tovább",
+    "artist": "Első Emelet",
+    "year": 1985,
+    "decade": 1980,
+    "tags": [
+      "hungarian",
+      "synthpop",
+      "movie"
+    ],
+    "audioRef": "Első Emelet A film forog tovább",
+    "hint": "Tipikus nyolcvanas évekbeli new wave billentyű."
+  },
+  {
+    "id": "hu_089",
+    "title": "Állj, vagy lövök!",
+    "artist": "Első Emelet",
+    "year": 1984,
+    "decade": 1980,
+    "tags": [
+      "hungarian",
+      "synthpop",
+      "pop"
+    ],
+    "audioRef": "Első Emelet Állj vagy lövök",
+    "hint": "Pörgős, csilingelő szintipop."
+  },
+  {
+    "id": "hu_090",
+    "title": "Csakazértis szerelem",
+    "artist": "Első Emelet",
+    "year": 1987,
+    "decade": 1980,
+    "tags": [
+      "hungarian",
+      "synthpop",
+      "pop"
+    ],
+    "audioRef": "Első Emelet Csakazértis szerelem",
+    "hint": "Romantikus, stadion-popos szintetizátor."
+  },
+  {
+    "id": "hu_091",
+    "title": "Nyolc óra munka",
+    "artist": "Beatrice",
+    "year": 1987,
+    "decade": 1980,
+    "tags": [
+      "hungarian",
+      "rock",
+      "classic"
+    ],
+    "audioRef": "Beatrice Nyolc óra munka",
+    "hint": "Nyers, kíméletlen ritmusú gyári rockinduló."
+  },
+  {
+    "id": "hu_092",
+    "title": "Közeli helyeken",
+    "artist": "Bikini",
+    "year": 1989,
+    "decade": 1980,
+    "tags": [
+      "hungarian",
+      "rock",
+      "classic"
+    ],
+    "audioRef": "Bikini Közeli helyeken",
+    "hint": "Fúvós-gitáros, érzelmes átmenet a rendszerváltásról."
+  },
+  {
+    "id": "hu_093",
+    "title": "Adj helyet magad mellett",
+    "artist": "Bikini",
+    "year": 1987,
+    "decade": 1980,
+    "tags": [
+      "hungarian",
+      "rock",
+      "classic",
+      "karaoke"
+    ],
+    "audioRef": "Bikini Adj helyet magad mellett",
+    "hint": "Szaxofonos, feszült éjszakai rockballada."
+  },
+  {
+    "id": "hu_094",
+    "title": "Mielőtt elmegyek",
+    "artist": "Bikini",
+    "year": 1987,
+    "decade": 1980,
+    "tags": [
+      "hungarian",
+      "rock",
+      "classic"
+    ],
+    "audioRef": "Bikini Mielőtt elmegyek",
+    "hint": "Méltóságteljes, énekelhető rockhimnusz."
+  },
+  {
+    "id": "hu_095",
+    "title": "Megüssem vagy ne üssem",
+    "artist": "Bikini",
+    "year": 1988,
+    "decade": 1980,
+    "tags": [
+      "hungarian",
+      "rock",
+      "classic"
+    ],
+    "audioRef": "Bikini Megüssem vagy ne üssem",
+    "hint": "Lendületes, irónikus nyolcvanas évekbeli rock."
+  },
+  {
+    "id": "hu_096",
+    "title": "Ballag a katona",
+    "artist": "R-GO",
+    "year": 1983,
+    "decade": 1980,
+    "tags": [
+      "hungarian",
+      "pop",
+      "retro"
+    ],
+    "audioRef": "R-GO Ballag a katona",
+    "hint": "Csikidám-ritmus és trópusi hangulat."
+  },
+  {
+    "id": "hu_097",
+    "title": "Létezem",
+    "artist": "R-GO",
+    "year": 1983,
+    "decade": 1980,
+    "tags": [
+      "hungarian",
+      "pop",
+      "retro",
+      "karaoke"
+    ],
+    "audioRef": "R-GO Létezem",
+    "hint": "Szabad, nyári pop-himnusz a nyolcvanas évekből."
+  },
+  {
+    "id": "hu_098",
+    "title": "Bombázó",
+    "artist": "R-GO",
+    "year": 1984,
+    "decade": 1980,
+    "tags": [
+      "hungarian",
+      "pop",
+      "retro"
+    ],
+    "audioRef": "R-GO Bombázó",
+    "hint": "Fülbemászó, táncos csikidám sláger."
+  },
+  {
+    "id": "hu_099",
+    "title": "Szeretlek is + nem is",
+    "artist": "R-GO",
+    "year": 1985,
+    "decade": 1980,
+    "tags": [
+      "hungarian",
+      "pop",
+      "retro"
+    ],
+    "audioRef": "R-GO Szeretlek is meg nem is",
+    "hint": "Szikora-féle latinos pop lüktetés."
+  },
+  {
+    "id": "hu_100",
+    "title": "Arrivederci Amore",
+    "artist": "Dolly Roll",
+    "year": 1983,
+    "decade": 1980,
+    "tags": [
+      "hungarian",
+      "rockandroll",
+      "retro"
+    ],
+    "audioRef": "Dolly Roll Arrivederci Amore",
+    "hint": "Olaszos, táncos rock and roll."
+  },
+  {
+    "id": "hu_101",
+    "title": "Vakáció",
+    "artist": "Dolly Roll",
+    "year": 1984,
+    "decade": 1980,
+    "tags": [
+      "hungarian",
+      "pop",
+      "retro"
+    ],
+    "audioRef": "Dolly Roll Vakáció",
+    "hint": "Könnyed, gondtalan nyári dallam."
+  },
+  {
+    "id": "hu_102",
+    "title": "Ábrándos szép napok",
+    "artist": "Dolly Roll",
+    "year": 1985,
+    "decade": 1980,
+    "tags": [
+      "hungarian",
+      "pop",
+      "retro"
+    ],
+    "audioRef": "Dolly Roll Ábrándos szép napok",
+    "hint": "Édes, nosztalgikus retró pop."
+  },
+  {
+    "id": "hu_103",
+    "title": "Szerelem első vérig",
+    "artist": "Demjén Ferenc",
+    "year": 1985,
+    "decade": 1980,
+    "tags": [
+      "hungarian",
+      "pop",
+      "movie",
+      "karaoke"
+    ],
+    "audioRef": "Demjén Ferenc Szerelem első vérig",
+    "hint": "Magyar ifjúsági film örökzöld főcímdala."
+  },
+  {
+    "id": "hu_104",
+    "title": "Hogyan tudnék élni nélküled",
+    "artist": "Demjén Ferenc",
+    "year": 1987,
+    "decade": 1980,
+    "tags": [
+      "hungarian",
+      "pop",
+      "classic",
+      "karaoke"
+    ],
+    "audioRef": "Demjén Ferenc Hogyan tudnék élni nélküled",
+    "hint": "Hatalmas, zongorás-gitáros szerelmes ballada."
+  },
+  {
+    "id": "hu_105",
+    "title": "Várj, míg felkel majd a nap",
+    "artist": "V'Moto-Rock",
+    "year": 1982,
+    "decade": 1980,
+    "tags": [
+      "hungarian",
+      "rock",
+      "classic"
+    ],
+    "audioRef": "V'Moto-Rock Várj míg felkel majd a nap",
+    "hint": "Meleg billentyűs szőnyeg és éjszakai hangulat."
+  },
+  {
+    "id": "hu_106",
+    "title": "Fekszem az ágyon",
+    "artist": "V'Moto-Rock",
+    "year": 1981,
+    "decade": 1980,
+    "tags": [
+      "hungarian",
+      "rock",
+      "classic"
+    ],
+    "audioRef": "V'Moto-Rock Fekszem az ágyon",
+    "hint": "Finom, melankolikus rock-pop."
+  },
+  {
+    "id": "hu_107",
+    "title": "Induljon a banzáj",
+    "artist": "Bonanza Banzai",
+    "year": 1989,
+    "decade": 1980,
+    "tags": [
+      "hungarian",
+      "synthpop",
+      "electronic"
+    ],
+    "audioRef": "Bonanza Banzai Induljon a banzáj",
+    "hint": "Sötét, depeche-es magyar szintipop."
+  },
+  {
+    "id": "hu_108",
+    "title": "Júlia nem akar a földön járni",
+    "artist": "Napoleon Boulevard",
+    "year": 1988,
+    "decade": 1980,
+    "tags": [
+      "hungarian",
+      "synthpop",
+      "pop"
+    ],
+    "audioRef": "Napoleon Boulevard Júlia nem akar a földön járni",
+    "hint": "Légies, nyolcvanas évekbeli női szintipop."
+  },
+  {
+    "id": "hu_109",
+    "title": "Szállj velem",
+    "artist": "Napoleon Boulevard",
+    "year": 1987,
+    "decade": 1980,
+    "tags": [
+      "hungarian",
+      "pop",
+      "synthpop"
+    ],
+    "audioRef": "Napoleon Boulevard Szállj velem",
+    "hint": "Csillogó billentyűk és fülbemászó refrén."
+  },
+  {
+    "id": "hu_110",
+    "title": "Requiem",
+    "artist": "Karthago",
+    "year": 1981,
+    "decade": 1980,
+    "tags": [
+      "hungarian",
+      "rock",
+      "classic"
+    ],
+    "audioRef": "Karthago Requiem",
+    "hint": "Súlyos, drámai rockballada harangütéssel."
+  },
+  {
+    "id": "hu_111",
+    "title": "Homok a szélben",
+    "artist": "Korál",
+    "year": 1981,
+    "decade": 1980,
+    "tags": [
+      "hungarian",
+      "rock",
+      "classic",
+      "karaoke"
+    ],
+    "audioRef": "Korál Homok a szélben",
+    "hint": "Fájdalmasan szép zongorás-gitáros ballada."
+  },
+  {
+    "id": "hu_112",
+    "title": "Maradj velem",
+    "artist": "Korál",
+    "year": 1980,
+    "decade": 1980,
+    "tags": [
+      "hungarian",
+      "rock",
+      "classic"
+    ],
+    "audioRef": "Korál Maradj velem",
+    "hint": "Lágy, éjszakai rocklíra."
+  },
+  {
+    "id": "hu_113",
+    "title": "A zöld, a bíbor és a fekete",
+    "artist": "P. Box",
+    "year": 1982,
+    "decade": 1980,
+    "tags": [
+      "hungarian",
+      "rock",
+      "classic"
+    ],
+    "audioRef": "P. Box A zöld a bíbor és a fekete",
+    "hint": "Hard rock tisztelgés egy legendás gitáros előtt."
+  },
+  {
+    "id": "hu_114",
+    "title": "Évszakok",
+    "artist": "Balázs Fecó",
+    "year": 1988,
+    "decade": 1980,
+    "tags": [
+      "hungarian",
+      "pop",
+      "classic"
+    ],
+    "audioRef": "Balázs Fecó Évszakok",
+    "hint": "Reszelős hangú, érzelmes zongorás ballada."
+  },
+  {
+    "id": "hu_115",
+    "title": "Szerelemre születtem",
+    "artist": "Zoltán Erika",
+    "year": 1986,
+    "decade": 1980,
+    "tags": [
+      "hungarian",
+      "disco",
+      "pop"
+    ],
+    "audioRef": "Zoltán Erika Szerelemre születtem",
+    "hint": "Energetikus, nyolcvanas évekbeli táncparkett-sláger."
+  },
+  {
+    "id": "hu_116",
+    "title": "Casanova",
+    "artist": "Zoltán Erika",
+    "year": 1987,
+    "decade": 1980,
+    "tags": [
+      "hungarian",
+      "disco",
+      "pop"
+    ],
+    "audioRef": "Zoltán Erika Casanova",
+    "hint": "Pattogó diszkóritmus magyar módra."
+  },
+  {
+    "id": "hu_117",
+    "title": "Szóljon hangosan az ének",
+    "artist": "Soltész Rezső",
+    "year": 1981,
+    "decade": 1980,
+    "tags": [
+      "hungarian",
+      "pop",
+      "karaoke"
+    ],
+    "audioRef": "Soltész Rezső Szóljon hangosan az ének",
+    "hint": "Pozitív, közösen énekelhető táncdal."
+  },
+  {
+    "id": "hu_118",
+    "title": "Táncoló fekete lakkcipők",
+    "artist": "Komár László",
+    "year": 1982,
+    "decade": 1980,
+    "tags": [
+      "hungarian",
+      "rockandroll",
+      "retro"
+    ],
+    "audioRef": "Komár László Táncoló fekete lakkcipők",
+    "hint": "Magyar Elvis hangulat, pörgős ritmus."
+  },
+  {
+    "id": "hu_119",
+    "title": "Ólomkatona",
+    "artist": "Katona Klári",
+    "year": 1984,
+    "decade": 1980,
+    "tags": [
+      "hungarian",
+      "pop",
+      "classic"
+    ],
+    "audioRef": "Katona Klári Ólomkatona",
+    "hint": "Különleges hangszínű, érzelmes nyolcvanas évekbeli pop."
+  },
+  {
+    "id": "hu_120",
+    "title": "Nagy utazás",
+    "artist": "Presser Gábor",
+    "year": 1988,
+    "decade": 1980,
+    "tags": [
+      "hungarian",
+      "pop",
+      "classic"
+    ],
+    "audioRef": "Presser Gábor Nagy utazás",
+    "hint": "Ikonikus, érett zongorás-gitáros életút-dal."
+  },
+  {
+    "id": "hu_121",
+    "title": "67-es út",
+    "artist": "Republic",
+    "year": 1994,
+    "decade": 1990,
+    "tags": [
+      "hungarian",
+      "rock",
+      "classic",
+      "karaoke"
+    ],
+    "audioRef": "Republic A 67-es út",
+    "hint": "Országúti, melankolikus magyar rockballada."
+  },
+  {
+    "id": "hu_122",
+    "title": "Szállj el kismadár",
+    "artist": "Republic",
+    "year": 1995,
+    "decade": 1990,
+    "tags": [
+      "hungarian",
+      "rock",
+      "classic",
+      "karaoke"
+    ],
+    "audioRef": "Republic Szállj el kismadár",
+    "hint": "Ikonikus, énekelhető akusztikus-elektromos refrén."
+  },
+  {
+    "id": "hu_123",
+    "title": "Repül a bálna",
+    "artist": "Republic",
+    "year": 1990,
+    "decade": 1990,
+    "tags": [
+      "hungarian",
+      "rock",
+      "classic"
+    ],
+    "audioRef": "Republic Repül a bálna",
+    "hint": "Lendületes, vidám korai Republic-himnusz."
+  },
+  {
+    "id": "hu_124",
+    "title": "Erdő közepében",
+    "artist": "Republic",
+    "year": 1993,
+    "decade": 1990,
+    "tags": [
+      "hungarian",
+      "rock",
+      "classic"
+    ],
+    "audioRef": "Republic Erdő közepében",
+    "hint": "Fesztiválos, népies hangulatú gitárdal."
+  },
+  {
+    "id": "hu_125",
+    "title": "Engedj közelebb",
+    "artist": "Republic",
+    "year": 1992,
+    "decade": 1990,
+    "tags": [
+      "hungarian",
+      "rock",
+      "classic"
+    ],
+    "audioRef": "Republic Engedj közelebb",
+    "hint": "Őszinte, finom dallamvezetésű rocklíra."
+  },
+  {
+    "id": "hu_126",
+    "title": "Szeretni valakit valamiért",
+    "artist": "Republic",
+    "year": 1995,
+    "decade": 1990,
+    "tags": [
+      "hungarian",
+      "rock",
+      "classic",
+      "karaoke"
+    ],
+    "audioRef": "Republic Szeretni valakit valamiért",
+    "hint": "Örökzöld, lassú magyar szerelmes himnusz."
+  },
+  {
+    "id": "hu_127",
+    "title": "Ha itt lennél velem",
+    "artist": "Republic",
+    "year": 1992,
+    "decade": 1990,
+    "tags": [
+      "hungarian",
+      "rock",
+      "classic"
+    ],
+    "audioRef": "Republic Ha itt lennél velem",
+    "hint": "Nosztalgikus, dúdolható gitármotívum."
+  },
+  {
+    "id": "hu_128",
+    "title": "Mennyország tourist",
+    "artist": "Tankcsapda",
+    "year": 1999,
+    "decade": 1990,
+    "tags": [
+      "hungarian",
+      "rock",
+      "punk"
+    ],
+    "audioRef": "Tankcsapda Mennyország tourist",
+    "hint": "Pörgős debreceni punk-rock gitárriff."
+  },
+  {
+    "id": "hu_129",
+    "title": "Ez az a ház",
+    "artist": "Tankcsapda",
+    "year": 1995,
+    "decade": 1990,
+    "tags": [
+      "hungarian",
+      "rock",
+      "punk"
+    ],
+    "audioRef": "Tankcsapda Ez az a ház",
+    "hint": "Súlyos, lázadó gitárzene a kilencvenes évekből."
+  },
+  {
+    "id": "hu_130",
+    "title": "A legjobb méreg",
+    "artist": "Tankcsapda",
+    "year": 1992,
+    "decade": 1990,
+    "tags": [
+      "hungarian",
+      "rock",
+      "punk"
+    ],
+    "audioRef": "Tankcsapda A legjobb méreg",
+    "hint": "Nyers, őszinte korai debreceni rock."
+  },
+  {
+    "id": "hu_131",
+    "title": "Jönnek a férgek",
+    "artist": "Tankcsapda",
+    "year": 1995,
+    "decade": 1990,
+    "tags": [
+      "hungarian",
+      "rock",
+      "punk"
+    ],
+    "audioRef": "Tankcsapda Jönnek a férgek",
+    "hint": "Gyors tempójú koncertkedvenc."
+  },
+  {
+    "id": "hu_132",
+    "title": "Csillag vagy fecske",
+    "artist": "Kispál és a Borz",
+    "year": 1998,
+    "decade": 1990,
+    "tags": [
+      "hungarian",
+      "indie",
+      "rock"
+    ],
+    "audioRef": "Kispál és a Borz Csillag vagy fecske",
+    "hint": "Kilencvenes évekbeli alternatív gitár és költői líra."
+  },
+  {
+    "id": "hu_133",
+    "title": "Ha az életben",
+    "artist": "Kispál és a Borz",
+    "year": 1996,
+    "decade": 1990,
+    "tags": [
+      "hungarian",
+      "indie",
+      "rock"
+    ],
+    "audioRef": "Kispál és a Borz Ha az életben",
+    "hint": "Közönségkedvenc fesztivál-himnusz akusztikus kísérettel."
+  },
+  {
+    "id": "hu_134",
+    "title": "Emese",
+    "artist": "Kispál és a Borz",
+    "year": 1994,
+    "decade": 1990,
+    "tags": [
+      "hungarian",
+      "indie",
+      "rock"
+    ],
+    "audioRef": "Kispál és a Borz Emese",
+    "hint": "Pécsi alternatív rock ikonikus refrénnel."
+  },
+  {
+    "id": "hu_135",
+    "title": "Szőkített nő",
+    "artist": "Kispál és a Borz",
+    "year": 1997,
+    "decade": 1990,
+    "tags": [
+      "hungarian",
+      "indie",
+      "rock"
+    ],
+    "audioRef": "Kispál és a Borz Szőkített nő",
+    "hint": "Kissé nyers, szarkasztikus alternatív gitár."
+  },
+  {
+    "id": "hu_136",
+    "title": "Zsákmányállat",
+    "artist": "Kispál és a Borz",
+    "year": 1992,
+    "decade": 1990,
+    "tags": [
+      "hungarian",
+      "indie",
+      "rock"
+    ],
+    "audioRef": "Kispál és a Borz Zsákmányállat",
+    "hint": "Korai kilencvenes évekbeli magyar indie."
+  },
+  {
+    "id": "hu_137",
+    "title": "Ilyenek voltunk",
+    "artist": "Ákos",
+    "year": 1997,
+    "decade": 1990,
+    "tags": [
+      "hungarian",
+      "pop",
+      "rock",
+      "karaoke"
+    ],
+    "audioRef": "Ákos Ilyenek voltunk",
+    "hint": "Visszatekintő, érzelmes pop-rock klasszikus."
+  },
+  {
+    "id": "hu_138",
+    "title": "Vigyázz a madárra",
+    "artist": "Ákos",
+    "year": 1993,
+    "decade": 1990,
+    "tags": [
+      "hungarian",
+      "pop",
+      "rock"
+    ],
+    "audioRef": "Ákos Vigyázz a madárra",
+    "hint": "Drámai, mély orgánumú szólódal."
+  },
+  {
+    "id": "hu_139",
+    "title": "Keresem az utam",
+    "artist": "Ákos",
+    "year": 1996,
+    "decade": 1990,
+    "tags": [
+      "hungarian",
+      "pop",
+      "rock"
+    ],
+    "audioRef": "Ákos Keresem az utam",
+    "hint": "Nagy ívű, rádióbarát pop-rock."
+  },
+  {
+    "id": "hu_140",
+    "title": "Hello",
+    "artist": "Ákos",
+    "year": 1993,
+    "decade": 1990,
+    "tags": [
+      "hungarian",
+      "pop",
+      "rock"
+    ],
+    "audioRef": "Ákos Hello",
+    "hint": "Elsöprő energiájú korai szólósláger."
+  },
+  {
+    "id": "hu_141",
+    "title": "Ikon",
+    "artist": "Ákos",
+    "year": 1998,
+    "decade": 1990,
+    "tags": [
+      "hungarian",
+      "pop",
+      "rock"
+    ],
+    "audioRef": "Ákos Ikon",
+    "hint": "Erőteljes dob-szinti kombináció."
+  },
+  {
+    "id": "hu_142",
+    "title": "Álomhajó",
+    "artist": "Carpe Diem",
+    "year": 1996,
+    "decade": 1990,
+    "tags": [
+      "hungarian",
+      "pop",
+      "retro",
+      "karaoke"
+    ],
+    "audioRef": "Carpe Diem Álomhajó",
+    "hint": "A kilencvenes évek egyik legismertebb nyári diszkója."
+  },
+  {
+    "id": "hu_143",
+    "title": "Bad Boys",
+    "artist": "Ámokfutók",
+    "year": 1994,
+    "decade": 1990,
+    "tags": [
+      "hungarian",
+      "eurodance",
+      "pop"
+    ],
+    "audioRef": "Ámokfutók Bad Boys",
+    "hint": "Ikonikus magyar eurodance hangzás."
+  },
+  {
+    "id": "hu_144",
+    "title": "Szomorú szamuráj",
+    "artist": "Ámokfutók",
+    "year": 1997,
+    "decade": 1990,
+    "tags": [
+      "hungarian",
+      "eurodance",
+      "retro",
+      "karaoke"
+    ],
+    "audioRef": "Ámokfutók Szomorú szamuráj",
+    "hint": "Dübörgő kilencvenes évekbeli klubsláger."
+  },
+  {
+    "id": "hu_145",
+    "title": "Titkos üzenet",
+    "artist": "TNT",
+    "year": 1999,
+    "decade": 1990,
+    "tags": [
+      "hungarian",
+      "pop",
+      "retro"
+    ],
+    "audioRef": "TNT Titkos üzenet",
+    "hint": "Finom, rádiós magyar popsláger."
+  },
+  {
+    "id": "hu_146",
+    "title": "Nem jön álom a szememre",
+    "artist": "TNT",
+    "year": 1998,
+    "decade": 1990,
+    "tags": [
+      "hungarian",
+      "pop",
+      "retro",
+      "karaoke"
+    ],
+    "audioRef": "TNT Nem jön álom a szememre",
+    "hint": "Álmatlan éjszakák slágere a kilencvenes évek végéről."
+  },
+  {
+    "id": "hu_147",
+    "title": "Tarzan",
+    "artist": "UFO",
+    "year": 1996,
+    "decade": 1990,
+    "tags": [
+      "hungarian",
+      "eurodance",
+      "retro"
+    ],
+    "audioRef": "UFO Tarzan",
+    "hint": "Szélsebes magyar dance-pop bulizene."
+  },
+  {
+    "id": "hu_148",
+    "title": "Boom a fejbe",
+    "artist": "Ganxsta Zolee és a Kartel",
+    "year": 1997,
+    "decade": 1990,
+    "tags": [
+      "hungarian",
+      "hiphop",
+      "rap"
+    ],
+    "audioRef": "Ganxsta Zolee és a Kartel Boom a fejbe",
+    "hint": "Klasszikus magyar gengszter-rap kemény beattel."
+  },
+  {
+    "id": "hu_149",
+    "title": "Rossz vér",
+    "artist": "Ganxsta Zolee és a Kartel",
+    "year": 1998,
+    "decade": 1990,
+    "tags": [
+      "hungarian",
+      "hiphop",
+      "rap"
+    ],
+    "audioRef": "Ganxsta Zolee Rossz vér",
+    "hint": "Pörgős kilencvenes évekbeli rap-rock."
+  },
+  {
+    "id": "hu_150",
+    "title": "Megbántottál",
+    "artist": "Hip Hop Boyz",
+    "year": 1995,
+    "decade": 1990,
+    "tags": [
+      "hungarian",
+      "pop",
+      "hiphop"
+    ],
+    "audioRef": "Hip Hop Boyz Megbántottál",
+    "hint": "Fiúcsapatos tánc-pop a kilencvenes évekből."
+  },
+  {
+    "id": "hu_151",
+    "title": "Yozsefváros",
+    "artist": "Animal Cannibals",
+    "year": 1995,
+    "decade": 1990,
+    "tags": [
+      "hungarian",
+      "hiphop",
+      "retro"
+    ],
+    "audioRef": "Animal Cannibals Yozsefváros",
+    "hint": "Humoros, könnyed magyar rap-klasszikus."
+  },
+  {
+    "id": "hu_152",
+    "title": "Takarítónő",
+    "artist": "Animal Cannibals",
+    "year": 1995,
+    "decade": 1990,
+    "tags": [
+      "hungarian",
+      "hiphop",
+      "retro",
+      "karaoke"
+    ],
+    "audioRef": "Animal Cannibals Takarítónő",
+    "hint": "Pörgős szövegelés és vicces történet."
+  },
+  {
+    "id": "hu_153",
+    "title": "Valami Amerika",
+    "artist": "Bon-Bon",
+    "year": 2002,
+    "decade": 2000,
+    "tags": [
+      "hungarian",
+      "pop",
+      "classic"
+    ],
+    "audioRef": "Bon-Bon Valami Amerika",
+    "hint": "Kellemes, gitáros-fúvós magyar pop."
+  },
+  {
+    "id": "hu_154",
+    "title": "Holnaptól",
+    "artist": "Bon-Bon",
+    "year": 1997,
+    "decade": 1990,
+    "tags": [
+      "hungarian",
+      "pop",
+      "classic"
+    ],
+    "audioRef": "Bon-Bon Holnaptól",
+    "hint": "Derűs, rádióbarát hangzás."
+  },
+  {
+    "id": "hu_155",
+    "title": "Gyere és álmodj",
+    "artist": "Kozmix",
+    "year": 1996,
+    "decade": 1990,
+    "tags": [
+      "hungarian",
+      "eurodance",
+      "retro"
+    ],
+    "audioRef": "Kozmix Gyere és álmodj",
+    "hint": "Lendületes magyar rave-eurodance."
+  },
+  {
+    "id": "hu_156",
+    "title": "Hajnal",
+    "artist": "Groovehouse",
+    "year": 1999,
+    "decade": 1990,
+    "tags": [
+      "hungarian",
+      "pop",
+      "eurodance",
+      "karaoke"
+    ],
+    "audioRef": "Groovehouse Hajnal",
+    "hint": "Kihagyhatatlan kilencvenes évek végi dance-sláger."
+  },
+  {
+    "id": "hu_157",
+    "title": "Party Zóna",
+    "artist": "Rapülők",
+    "year": 1993,
+    "decade": 1990,
+    "tags": [
+      "hungarian",
+      "hiphop",
+      "pop",
+      "karaoke"
+    ],
+    "audioRef": "Rapülők Party Zóna",
+    "hint": "Szellemes magyar rap-pop Geszti Péterrel."
+  },
+  {
+    "id": "hu_158",
+    "title": "Áj láv jú",
+    "artist": "Rapülők",
+    "year": 1992,
+    "decade": 1990,
+    "tags": [
+      "hungarian",
+      "hiphop",
+      "pop",
+      "karaoke"
+    ],
+    "audioRef": "Rapülők Áj láv jú",
+    "hint": "Ikonikus szójátékos bulisláger."
+  },
+  {
+    "id": "hu_159",
+    "title": "Túr dö Flanc",
+    "artist": "Rapülők",
+    "year": 1993,
+    "decade": 1990,
+    "tags": [
+      "hungarian",
+      "hiphop",
+      "pop"
+    ],
+    "audioRef": "Rapülők Túr dö flanc",
+    "hint": "Funkos ritmus és humoros szöveg."
+  },
+  {
+    "id": "hu_160",
+    "title": "Ma jól vagyok",
+    "artist": "Jazz+Az",
+    "year": 1998,
+    "decade": 1990,
+    "tags": [
+      "hungarian",
+      "jazz",
+      "pop",
+      "movie"
+    ],
+    "audioRef": "Jazz+Az Ma jól vagyok",
+    "hint": "Stílusos, dzsesszes popdal egy magyar filmből."
+  },
+  {
+    "id": "hu_161",
+    "title": "Megint egy balhés nap",
+    "artist": "Jazz+Az",
+    "year": 1998,
+    "decade": 1990,
+    "tags": [
+      "hungarian",
+      "jazz",
+      "pop"
+    ],
+    "audioRef": "Jazz+Az Megint egy balhés nap",
+    "hint": "Három női hang és laza swinges lüktetés."
+  },
+  {
+    "id": "hu_162",
+    "title": "Jég dupla whiskyvel",
+    "artist": "Charlie",
+    "year": 1994,
+    "decade": 1990,
+    "tags": [
+      "hungarian",
+      "rock",
+      "soul",
+      "karaoke"
+    ],
+    "audioRef": "Charlie Jég dupla whiskyvel",
+    "hint": "Rekedtes hang, füstös klubhangulat és zongora."
+  },
+  {
+    "id": "hu_163",
+    "title": "Nézz az ég felé",
+    "artist": "Charlie",
+    "year": 1995,
+    "decade": 1990,
+    "tags": [
+      "hungarian",
+      "rock",
+      "soul"
+    ],
+    "audioRef": "Charlie Nézz az ég felé",
+    "hint": "Bársonyos, mély blues-pop ballada."
+  },
+  {
+    "id": "hu_164",
+    "title": "Az légy, aki vagy",
+    "artist": "Charlie",
+    "year": 1994,
+    "decade": 1990,
+    "tags": [
+      "hungarian",
+      "rock",
+      "soul"
+    ],
+    "audioRef": "Charlie Az légy aki vagy",
+    "hint": "Lelkesítő, lélekkel teli sláger."
+  },
+  {
+    "id": "hu_165",
+    "title": "Boldogság, gyere haza",
+    "artist": "Cserháti Zsuzsa",
+    "year": 1996,
+    "decade": 1990,
+    "tags": [
+      "hungarian",
+      "pop",
+      "classic",
+      "karaoke"
+    ],
+    "audioRef": "Cserháti Zsuzsa Boldogság gyere haza",
+    "hint": "A nagy visszatérés egyik legismertebb dala."
+  },
+  {
+    "id": "hu_166",
+    "title": "Hamu és gyémánt",
+    "artist": "Cserháti Zsuzsa",
+    "year": 1996,
+    "decade": 1990,
+    "tags": [
+      "hungarian",
+      "pop",
+      "classic"
+    ],
+    "audioRef": "Cserháti Zsuzsa Hamu és gyémánt",
+    "hint": "Erőteljes, dívás vokál és modern produkció."
+  },
+  {
+    "id": "hu_167",
+    "title": "Gyémánt",
+    "artist": "Kimnowak",
+    "year": 1995,
+    "decade": 1990,
+    "tags": [
+      "hungarian",
+      "rock",
+      "indie"
+    ],
+    "audioRef": "Kimnowak Gyémánt",
+    "hint": "Sötét, melankolikus kilencvenes évekbeli rockballada."
+  },
+  {
+    "id": "hu_168",
+    "title": "A nagy találkozás",
+    "artist": "Tátrai Band",
+    "year": 1994,
+    "decade": 1990,
+    "tags": [
+      "hungarian",
+      "rock",
+      "blues"
+    ],
+    "audioRef": "Tátrai Band A nagy találkozás",
+    "hint": "Zseniális gitárjáték és bársonyos ének."
+  },
+  {
+    "id": "hu_169",
+    "title": "New York, New York",
+    "artist": "Tátrai Band",
+    "year": 1994,
+    "decade": 1990,
+    "tags": [
+      "hungarian",
+      "rock",
+      "blues"
+    ],
+    "audioRef": "Tátrai Band New York New York",
+    "hint": "Nagyvárosi blues-rock hangulat."
+  },
+  {
+    "id": "hu_170",
+    "title": "Don Quijote ébredése",
+    "artist": "Quimby",
+    "year": 1996,
+    "decade": 1990,
+    "tags": [
+      "hungarian",
+      "indie",
+      "rock"
+    ],
+    "audioRef": "Quimby Don Quijote ébredése",
+    "hint": "Kabarés, kissé sötét alternatív zene."
+  },
+  {
+    "id": "hu_171",
+    "title": "Libidó",
+    "artist": "Quimby",
+    "year": 1999,
+    "decade": 1990,
+    "tags": [
+      "hungarian",
+      "indie",
+      "rock"
+    ],
+    "audioRef": "Quimby Libidó",
+    "hint": "Ösztönös, vibráló gitáros-billentyűs dal."
+  },
+  {
+    "id": "hu_172",
+    "title": "Csinálj gyermeket",
+    "artist": "Anima Sound System",
+    "year": 1997,
+    "decade": 1990,
+    "tags": [
+      "hungarian",
+      "electronic",
+      "folk"
+    ],
+    "audioRef": "Anima Sound System Csinálj gyermeket",
+    "hint": "Elektronika és magyar népzenei elemek."
+  },
+  {
+    "id": "hu_173",
+    "title": "Csak egy tánc",
+    "artist": "Roy & Ádám",
+    "year": 1998,
+    "decade": 1990,
+    "tags": [
+      "hungarian",
+      "pop",
+      "rock"
+    ],
+    "audioRef": "Roy és Ádám Csak egy tánc",
+    "hint": "Könnyed, vidám magyar pop-rock."
+  },
+  {
+    "id": "hu_174",
+    "title": "Trambulin",
+    "artist": "Roy & Ádám",
+    "year": 1999,
+    "decade": 1990,
+    "tags": [
+      "hungarian",
+      "pop",
+      "rock"
+    ],
+    "audioRef": "Roy és Ádám Trambulin",
+    "hint": "Pattogó, optimista rádiósláger."
+  },
+  {
+    "id": "hu_175",
+    "title": "Végtelen út",
+    "artist": "V-Tech",
+    "year": 1999,
+    "decade": 1990,
+    "tags": [
+      "hungarian",
+      "pop",
+      "retro"
+    ],
+    "audioRef": "V-Tech Végtelen út",
+    "hint": "Melankolikus, kilencvenes évek végi pop-ballada."
+  },
+  {
+    "id": "hu_176",
+    "title": "Ezt neked",
+    "artist": "Emergency House",
+    "year": 1996,
+    "decade": 1990,
+    "tags": [
+      "hungarian",
+      "eurodance",
+      "retro"
+    ],
+    "audioRef": "Emergency House Ezt neked",
+    "hint": "Pörgős house-pop klubdal."
+  },
+  {
+    "id": "hu_177",
+    "title": "Szabó néni",
+    "artist": "Pa-Dö-Dő",
+    "year": 1993,
+    "decade": 1990,
+    "tags": [
+      "hungarian",
+      "pop",
+      "retro",
+      "karaoke"
+    ],
+    "audioRef": "Pa-Dö-Dő Szabó néni",
+    "hint": "Színes, vidám duett óriási bulihangulattal."
+  },
+  {
+    "id": "hu_178",
+    "title": "Bye-bye, Szása",
+    "artist": "Pa-Dö-Dő",
+    "year": 1990,
+    "decade": 1990,
+    "tags": [
+      "hungarian",
+      "pop",
+      "retro",
+      "karaoke"
+    ],
+    "audioRef": "Pa-Dö-Dő Bye Bye Szása",
+    "hint": "Rendszerváltós, parodisztikus magyar popsláger."
+  },
+  {
+    "id": "hu_179",
+    "title": "A csönd éve",
+    "artist": "Balázs Fecó",
+    "year": 1991,
+    "decade": 1990,
+    "tags": [
+      "hungarian",
+      "pop",
+      "classic"
+    ],
+    "audioRef": "Balázs Fecó A csönd éve",
+    "hint": "Drámai, elgondolkodtató zongorás dal."
+  },
+  {
+    "id": "hu_180",
+    "title": "Szabadon",
+    "artist": "Hooligans",
+    "year": 1998,
+    "decade": 1990,
+    "tags": [
+      "hungarian",
+      "rock",
+      "pop"
+    ],
+    "audioRef": "Hooligans Szabadon",
+    "hint": "Energetikus magyar rock-pop indulás."
+  },
+  {
+    "id": "hu_181",
+    "title": "Most múlik pontosan",
+    "artist": "Quimby",
+    "year": 2005,
+    "decade": 2000,
+    "tags": [
+      "hungarian",
+      "indie",
+      "rock",
+      "classic"
+    ],
+    "audioRef": "Quimby Most múlik pontosan",
+    "hint": "Fokozatosan építkező, színházi drámaiságú dal."
+  },
+  {
+    "id": "hu_182",
+    "title": "Ajjajjaj",
+    "artist": "Quimby",
+    "year": 2002,
+    "decade": 2000,
+    "tags": [
+      "hungarian",
+      "indie",
+      "rock"
+    ],
+    "audioRef": "Quimby Ajjajjaj",
+    "hint": "Karneváli, fúvós fesztivál-ritmus."
+  },
+  {
+    "id": "hu_183",
+    "title": "Autó egy szerpentinen",
+    "artist": "Quimby",
+    "year": 2005,
+    "decade": 2000,
+    "tags": [
+      "hungarian",
+      "indie",
+      "rock"
+    ],
+    "audioRef": "Quimby Autó egy szerpentinen",
+    "hint": "Kanyargós, feszült éjszakai rock."
+  },
+  {
+    "id": "hu_184",
+    "title": "Sehol se talállak",
+    "artist": "Quimby",
+    "year": 2005,
+    "decade": 2000,
+    "tags": [
+      "hungarian",
+      "indie",
+      "rock"
+    ],
+    "audioRef": "Quimby Sehol se talállak",
+    "hint": "Lágy, keserédes alternatív sláger."
+  },
+  {
+    "id": "hu_185",
+    "title": "Pálinka dal",
+    "artist": "Magna Cum Laude",
+    "year": 2009,
+    "decade": 2000,
+    "tags": [
+      "hungarian",
+      "pop",
+      "rock",
+      "karaoke"
+    ],
+    "audioRef": "Magna Cum Laude Pálinka dal",
+    "hint": "Társasági sláger, gitáros mulatós-pop."
+  },
+  {
+    "id": "hu_186",
+    "title": "Vidéki sanzon",
+    "artist": "Magna Cum Laude",
+    "year": 2006,
+    "decade": 2000,
+    "tags": [
+      "hungarian",
+      "pop",
+      "rock",
+      "karaoke"
+    ],
+    "audioRef": "Magna Cum Laude Vidéki sanzon",
+    "hint": "Laza, közösen énekelhető gyulai sláger."
+  },
+  {
+    "id": "hu_187",
+    "title": "Színezd újra",
+    "artist": "Magna Cum Laude",
+    "year": 2008,
+    "decade": 2000,
+    "tags": [
+      "hungarian",
+      "pop",
+      "rock"
+    ],
+    "audioRef": "Magna Cum Laude Színezd újra",
+    "hint": "Pozitív, napsütötte gitáros pop-rock."
+  },
+  {
+    "id": "hu_188",
+    "title": "Aprócska blues",
+    "artist": "Rúzsa Magdi",
+    "year": 2006,
+    "decade": 2000,
+    "tags": [
+      "hungarian",
+      "pop",
+      "blues"
+    ],
+    "audioRef": "Rúzsa Magdi Aprócska blues",
+    "hint": "Füstös, tehetségkutató utáni nagy áttörés."
+  },
+  {
+    "id": "hu_189",
+    "title": "Gábriel",
+    "artist": "Rúzsa Magdi",
+    "year": 2009,
+    "decade": 2000,
+    "tags": [
+      "hungarian",
+      "pop",
+      "classic"
+    ],
+    "audioRef": "Rúzsa Magdi Gábriel",
+    "hint": "Monumentális, torokszorító ének."
+  },
+  {
+    "id": "hu_190",
+    "title": "Nekem senkim sincsen",
+    "artist": "Vad Fruttik",
+    "year": 2008,
+    "decade": 2000,
+    "tags": [
+      "hungarian",
+      "indie",
+      "electronic"
+    ],
+    "audioRef": "Vad Fruttik Nekem senkim sincsen",
+    "hint": "Szintetizátoros alternatív sláger a kétezres évek végéről."
+  },
+  {
+    "id": "hu_191",
+    "title": "Sárga zsiguli",
+    "artist": "Vad Fruttik",
+    "year": 2006,
+    "decade": 2000,
+    "tags": [
+      "hungarian",
+      "indie",
+      "rock"
+    ],
+    "audioRef": "Vad Fruttik Sárga zsiguli",
+    "hint": "Ironikus, retró-indie veszprémi sláger."
+  },
+  {
+    "id": "hu_192",
+    "title": "Lehetek én is",
+    "artist": "Vad Fruttik",
+    "year": 2008,
+    "decade": 2000,
+    "tags": [
+      "hungarian",
+      "indie",
+      "electronic"
+    ],
+    "audioRef": "Vad Fruttik Lehetek én is",
+    "hint": "Éjszakai, álmodozó szinti-indie."
+  },
+  {
+    "id": "hu_193",
+    "title": "Királylány",
+    "artist": "Hooligans",
+    "year": 2003,
+    "decade": 2000,
+    "tags": [
+      "hungarian",
+      "rock",
+      "pop",
+      "karaoke"
+    ],
+    "audioRef": "Hooligans Királylány",
+    "hint": "Feszes pop-rock refrén, hatalmas rádiósláger."
+  },
+  {
+    "id": "hu_194",
+    "title": "Játszom",
+    "artist": "Hooligans",
+    "year": 2003,
+    "decade": 2000,
+    "tags": [
+      "hungarian",
+      "rock",
+      "pop"
+    ],
+    "audioRef": "Hooligans Játszom",
+    "hint": "Közönségénekeltetős gitáros rock."
+  },
+  {
+    "id": "hu_195",
+    "title": "Paradicsom",
+    "artist": "Hooligans",
+    "year": 2002,
+    "decade": 2000,
+    "tags": [
+      "hungarian",
+      "rock",
+      "pop"
+    ],
+    "audioRef": "Hooligans Paradicsom",
+    "hint": "Energikus, nyári hangulatú rockdal."
+  },
+  {
+    "id": "hu_196",
+    "title": "Örökké tart",
+    "artist": "Tankcsapda",
+    "year": 2003,
+    "decade": 2000,
+    "tags": [
+      "hungarian",
+      "rock",
+      "classic"
+    ],
+    "audioRef": "Tankcsapda Örökké tart",
+    "hint": "Érzelemdús, zongorás-gitáros rockballada."
+  },
+  {
+    "id": "hu_197",
+    "title": "Be vagyok rúgva",
+    "artist": "Tankcsapda",
+    "year": 2001,
+    "decade": 2000,
+    "tags": [
+      "hungarian",
+      "rock",
+      "punk"
+    ],
+    "audioRef": "Tankcsapda Be vagyok rúgva",
+    "hint": "Bulizós, pörgős punk-rock himnusz."
+  },
+  {
+    "id": "hu_198",
+    "title": "Adjon az ég",
+    "artist": "Tankcsapda",
+    "year": 2003,
+    "decade": 2000,
+    "tags": [
+      "hungarian",
+      "rock",
+      "classic"
+    ],
+    "audioRef": "Tankcsapda Adjon az ég",
+    "hint": "Konzert-himnusz dübörgő dobokkal."
+  },
+  {
+    "id": "hu_199",
+    "title": "Százszor ölelj még",
+    "artist": "NOX",
+    "year": 2002,
+    "decade": 2000,
+    "tags": [
+      "hungarian",
+      "folk",
+      "pop"
+    ],
+    "audioRef": "NOX Százszor ölelj még",
+    "hint": "Népzenei hegedű találkozik a modern poppal."
+  },
+  {
+    "id": "hu_200",
+    "title": "Forogj, világ!",
+    "artist": "NOX",
+    "year": 2005,
+    "decade": 2000,
+    "tags": [
+      "hungarian",
+      "folk",
+      "pop"
+    ],
+    "audioRef": "NOX Forogj világ",
+    "hint": "Eurovíziós lendület és néptáncos ritmus."
+  },
+  {
+    "id": "hu_201",
+    "title": "Magyarország",
+    "artist": "Oláh Ibolya",
+    "year": 2005,
+    "decade": 2000,
+    "tags": [
+      "hungarian",
+      "pop",
+      "classic"
+    ],
+    "audioRef": "Oláh Ibolya Magyarország",
+    "hint": "Ünnepélyes, nagyívű ének."
+  },
+  {
+    "id": "hu_202",
+    "title": "Lélekdonor",
+    "artist": "Caramel",
+    "year": 2005,
+    "decade": 2000,
+    "tags": [
+      "hungarian",
+      "pop",
+      "soul"
+    ],
+    "audioRef": "Caramel Lélekdonor",
+    "hint": "Bársonyos R&B-pop ballada."
+  },
+  {
+    "id": "hu_203",
+    "title": "Szállok a dallal",
+    "artist": "Caramel",
+    "year": 2005,
+    "decade": 2000,
+    "tags": [
+      "hungarian",
+      "pop",
+      "soul"
+    ],
+    "audioRef": "Caramel Szállok a dallal",
+    "hint": "Pozitív, lelkesítő éneklős sláger."
+  },
+  {
+    "id": "hu_204",
+    "title": "A zene az kell",
+    "artist": "Caramel",
+    "year": 2006,
+    "decade": 2000,
+    "tags": [
+      "hungarian",
+      "pop",
+      "soul"
+    ],
+    "audioRef": "Caramel A zene az kell",
+    "hint": "Dinamikus, ritmusos soul-pop."
+  },
+  {
+    "id": "hu_205",
+    "title": "Szeress most!",
+    "artist": "Zséda",
+    "year": 2002,
+    "decade": 2000,
+    "tags": [
+      "hungarian",
+      "pop",
+      "soul"
+    ],
+    "audioRef": "Zséda Szeress most",
+    "hint": "Elegáns, rádiós magyar popsláger."
+  },
+  {
+    "id": "hu_206",
+    "title": "Motel",
+    "artist": "Zséda",
+    "year": 2004,
+    "decade": 2000,
+    "tags": [
+      "hungarian",
+      "pop",
+      "soul"
+    ],
+    "audioRef": "Zséda Motel",
+    "hint": "Fülledt, éjszakai R&B-hangulat."
+  },
+  {
+    "id": "hu_207",
+    "title": "Mindhalálig mellettem",
+    "artist": "Zséda",
+    "year": 2005,
+    "decade": 2000,
+    "tags": [
+      "hungarian",
+      "pop",
+      "classic"
+    ],
+    "audioRef": "Zséda Mindhalálig mellettem",
+    "hint": "Érzelmes, zongorás szerelmes dal."
+  },
+  {
+    "id": "hu_208",
+    "title": "Két utazó",
+    "artist": "Crystal",
+    "year": 2000,
+    "decade": 2000,
+    "tags": [
+      "hungarian",
+      "pop",
+      "retro"
+    ],
+    "audioRef": "Crystal Két utazó",
+    "hint": "Könnyed, ír furulyás popsláger."
+  },
+  {
+    "id": "hu_209",
+    "title": "Csillagom",
+    "artist": "Unique",
+    "year": 2004,
+    "decade": 2000,
+    "tags": [
+      "hungarian",
+      "electronic",
+      "pop"
+    ],
+    "audioRef": "Unique Csillagom",
+    "hint": "Finom, álmodozó magyar elektropop."
+  },
+  {
+    "id": "hu_210",
+    "title": "Nemzeti hip-hop",
+    "artist": "Belga",
+    "year": 2002,
+    "decade": 2000,
+    "tags": [
+      "hungarian",
+      "hiphop",
+      "comedy"
+    ],
+    "audioRef": "Belga Nemzeti hip-hop",
+    "hint": "Gúnyos, szórakoztató magyar hiphop."
+  },
+  {
+    "id": "hu_211",
+    "title": "Szerelmes vagyok",
+    "artist": "Belga",
+    "year": 2004,
+    "decade": 2000,
+    "tags": [
+      "hungarian",
+      "hiphop",
+      "comedy"
+    ],
+    "audioRef": "Belga Szerelmes vagyok",
+    "hint": "Pörgős, vicces szövegáradat."
+  },
+  {
+    "id": "hu_212",
+    "title": "Gyere kislány",
+    "artist": "Sub Bass Monster",
+    "year": 2000,
+    "decade": 2000,
+    "tags": [
+      "hungarian",
+      "hiphop",
+      "rap"
+    ],
+    "audioRef": "Sub Bass Monster Gyere kislány",
+    "hint": "Fülbemászó, játékos magyar rap."
+  },
+  {
+    "id": "hu_213",
+    "title": "Négy ütem",
+    "artist": "Sub Bass Monster",
+    "year": 2001,
+    "decade": 2000,
+    "tags": [
+      "hungarian",
+      "hiphop",
+      "rap"
+    ],
+    "audioRef": "Sub Bass Monster Négy ütem",
+    "hint": "Pörgős magyar hiphop-klasszikus."
+  },
+  {
+    "id": "hu_214",
+    "title": "Raggamoffin",
+    "artist": "LL Junior",
+    "year": 2001,
+    "decade": 2000,
+    "tags": [
+      "hungarian",
+      "pop",
+      "party"
+    ],
+    "audioRef": "LL Junior Raggamoffin",
+    "hint": "Pörgős, ragga-pop klubhangulat."
+  },
+  {
+    "id": "hu_215",
+    "title": "Angelina",
+    "artist": "Fiesta",
+    "year": 2001,
+    "decade": 2000,
+    "tags": [
+      "hungarian",
+      "latin",
+      "pop"
+    ],
+    "audioRef": "Fiesta Angelina",
+    "hint": "Latinos gitár és nyári ritmus."
+  },
+  {
+    "id": "hu_216",
+    "title": "Jöjj el",
+    "artist": "Fiesta",
+    "year": 2003,
+    "decade": 2000,
+    "tags": [
+      "hungarian",
+      "latin",
+      "pop"
+    ],
+    "audioRef": "Fiesta Jöjj el",
+    "hint": "Lágy spanyol gitárkíséret."
+  },
+  {
+    "id": "hu_217",
+    "title": "Hajolj bele a hajamba",
+    "artist": "Péterfy Bori & Love Band",
+    "year": 2007,
+    "decade": 2000,
+    "tags": [
+      "hungarian",
+      "indie",
+      "rock"
+    ],
+    "audioRef": "Péterfy Bori Hajolj bele a hajamba",
+    "hint": "Dögös, színházi indie-rock sláger."
+  },
+  {
+    "id": "hu_218",
+    "title": "Vámpír",
+    "artist": "Péterfy Bori & Love Band",
+    "year": 2007,
+    "decade": 2000,
+    "tags": [
+      "hungarian",
+      "indie",
+      "rock"
+    ],
+    "audioRef": "Péterfy Bori Vámpír",
+    "hint": "Sötét, táncos alternatív gitárzene."
+  },
+  {
+    "id": "hu_219",
+    "title": "Bogdán",
+    "artist": "30Y",
+    "year": 2006,
+    "decade": 2000,
+    "tags": [
+      "hungarian",
+      "indie",
+      "rock"
+    ],
+    "audioRef": "30Y Bogdán",
+    "hint": "Pécsi alternatív rock érzelmes énekkel."
+  },
+  {
+    "id": "hu_220",
+    "title": "Csészényi idő",
+    "artist": "30Y",
+    "year": 2008,
+    "decade": 2000,
+    "tags": [
+      "hungarian",
+      "indie",
+      "rock"
+    ],
+    "audioRef": "30Y Csészényi idő",
+    "hint": "Lágy, elgondolkodtató indie-ballada."
+  },
+  {
+    "id": "hu_221",
+    "title": "Ha én lennék",
+    "artist": "Kiscsillag",
+    "year": 2006,
+    "decade": 2000,
+    "tags": [
+      "hungarian",
+      "indie",
+      "rock"
+    ],
+    "audioRef": "Kiscsillag Ha én lennék",
+    "hint": "Lovasi-féle karcos, sodró rockzene."
+  },
+  {
+    "id": "hu_222",
+    "title": "Menj tovább",
+    "artist": "Kiscsillag",
+    "year": 2009,
+    "decade": 2000,
+    "tags": [
+      "hungarian",
+      "indie",
+      "rock"
+    ],
+    "audioRef": "Kiscsillag Menj tovább",
+    "hint": "Energikus fesztivál-gitár."
+  },
+  {
+    "id": "hu_223",
+    "title": "Ez már a nyár",
+    "artist": "Heaven Street Seven",
+    "year": 2002,
+    "decade": 2000,
+    "tags": [
+      "hungarian",
+      "indie",
+      "rock"
+    ],
+    "audioRef": "Heaven Street Seven Ez már a nyár",
+    "hint": "Lendületes britpopos magyar alternatív."
+  },
+  {
+    "id": "hu_224",
+    "title": "Hol van az a krézi srác?",
+    "artist": "Heaven Street Seven",
+    "year": 2000,
+    "decade": 2000,
+    "tags": [
+      "hungarian",
+      "indie",
+      "rock"
+    ],
+    "audioRef": "Heaven Street Seven Hol van az a krézi srác",
+    "hint": "Ikonikus, pörgős gitársláger a kétezres évek elejéről."
+  },
+  {
+    "id": "hu_225",
+    "title": "Dél-Amerika",
+    "artist": "Heaven Street Seven",
+    "year": 2004,
+    "decade": 2000,
+    "tags": [
+      "hungarian",
+      "indie",
+      "rock"
+    ],
+    "audioRef": "Heaven Street Seven Dél-Amerika",
+    "hint": "Szárnyaló, vidám indie-himnusz."
+  },
+  {
+    "id": "hu_226",
+    "title": "Hideaway",
+    "artist": "The Carbonfools",
+    "year": 2008,
+    "decade": 2000,
+    "tags": [
+      "hungarian",
+      "electronic",
+      "indie"
+    ],
+    "audioRef": "The Carbonfools Hideaway",
+    "hint": "Sötét klubos elektronikus rock."
+  },
+  {
+    "id": "hu_227",
+    "title": "Fekete lemez",
+    "artist": "Kowalsky meg a Vega",
+    "year": 2004,
+    "decade": 2000,
+    "tags": [
+      "hungarian",
+      "rock",
+      "pop"
+    ],
+    "audioRef": "Kowalsky meg a Vega Fekete lemez",
+    "hint": "Erőteljes, dallamos modern rock."
+  },
+  {
+    "id": "hu_228",
+    "title": "Ennyi csak",
+    "artist": "Kowalsky meg a Vega",
+    "year": 2008,
+    "decade": 2000,
+    "tags": [
+      "hungarian",
+      "rock",
+      "pop"
+    ],
+    "audioRef": "Kowalsky meg a Vega Ennyi csak",
+    "hint": "Közösen énekelhető, pozitív rockhimnusz."
+  },
+  {
+    "id": "hu_229",
+    "title": "Bomba vagy baby",
+    "artist": "Majka",
+    "year": 2003,
+    "decade": 2000,
+    "tags": [
+      "hungarian",
+      "hiphop",
+      "pop"
+    ],
+    "audioRef": "Majka Bomba vagy baby",
+    "hint": "Ózdi rap-pop a kétezres évek elejéről."
+  },
+  {
+    "id": "hu_230",
+    "title": "Hands in the Air",
+    "artist": "Irie Maffia",
+    "year": 2007,
+    "decade": 2000,
+    "tags": [
+      "hungarian",
+      "reggae",
+      "hiphop"
+    ],
+    "audioRef": "Irie Maffia Hands in the Air",
+    "hint": "Multikulturális, pörgős reggae-hiphop."
+  },
+  {
+    "id": "hu_231",
+    "title": "Szívvel-lélekkel",
+    "artist": "Groovehouse",
+    "year": 2003,
+    "decade": 2000,
+    "tags": [
+      "hungarian",
+      "pop",
+      "dance"
+    ],
+    "audioRef": "Groovehouse Szívvel-lélekkel",
+    "hint": "Lágy, romantikus magyar pop-dance."
+  },
+  {
+    "id": "hu_232",
+    "title": "Ha újra látnám",
+    "artist": "Groovehouse",
+    "year": 2001,
+    "decade": 2000,
+    "tags": [
+      "hungarian",
+      "pop",
+      "dance"
+    ],
+    "audioRef": "Groovehouse Ha újra látnám",
+    "hint": "Nagy sláger a kétezres évek elejéről."
+  },
+  {
+    "id": "hu_233",
+    "title": "Tartós béke",
+    "artist": "Kaukázus",
+    "year": 2006,
+    "decade": 2000,
+    "tags": [
+      "hungarian",
+      "indie",
+      "rock"
+    ],
+    "audioRef": "Kaukázus Tartós béke",
+    "hint": "Ironikus, nyers magyar alternatív."
+  },
+  {
+    "id": "hu_234",
+    "title": "Most múlik pontosan (feldolgozás)",
+    "artist": "Csík Zenekar",
+    "year": 2008,
+    "decade": 2000,
+    "tags": [
+      "hungarian",
+      "folk",
+      "indie"
+    ],
+    "audioRef": "Csík Zenekar Most múlik pontosan",
+    "hint": "Népzenei hegedűvel átdolgozott sláger."
+  },
+  {
+    "id": "hu_235",
+    "title": "Kell ott fenn egy ország",
+    "artist": "Zorán",
+    "year": 2001,
+    "decade": 2000,
+    "tags": [
+      "hungarian",
+      "pop",
+      "classic"
+    ],
+    "audioRef": "Zorán Kell ott fenn egy ország",
+    "hint": "Érett, mély gondolatokat hordozó ballada."
+  },
+  {
+    "id": "hu_236",
+    "title": "Élvezd",
+    "artist": "Punnany Massif",
+    "year": 2010,
+    "decade": 2010,
+    "tags": [
+      "hungarian",
+      "hiphop",
+      "pop"
+    ],
+    "audioRef": "Punnany Massif Élvezd",
+    "hint": "Pécsi funk-hiphop életérzés, nyári basszusvonal."
+  },
+  {
+    "id": "hu_237",
+    "title": "Hétköznapi hősök",
+    "artist": "Punnany Massif",
+    "year": 2013,
+    "decade": 2010,
+    "tags": [
+      "hungarian",
+      "hiphop",
+      "pop"
+    ],
+    "audioRef": "Punnany Massif Hétköznapi hősök",
+    "hint": "Lelkesítő, fúvós-rap fesztiválhimnusz."
+  },
+  {
+    "id": "hu_238",
+    "title": "Valami van a levegőben",
+    "artist": "Halott Pénz",
+    "year": 2014,
+    "decade": 2010,
+    "tags": [
+      "hungarian",
+      "hiphop",
+      "pop",
+      "karaoke"
+    ],
+    "audioRef": "Halott Pénz Valami van a levegőben",
+    "hint": "Pozitív, fütyülős nyári fesztiválhimnusz."
+  },
+  {
+    "id": "hu_239",
+    "title": "Darabokra törted a szívem",
+    "artist": "Halott Pénz",
+    "year": 2016,
+    "decade": 2010,
+    "tags": [
+      "hungarian",
+      "hiphop",
+      "pop"
+    ],
+    "audioRef": "Halott Pénz Darabokra törted a szívem",
+    "hint": "Ikonikus retró refrén modern hiphop alapban."
+  },
+  {
+    "id": "hu_240",
+    "title": "Élnünk kellett volna",
+    "artist": "Halott Pénz",
+    "year": 2015,
+    "decade": 2010,
+    "tags": [
+      "hungarian",
+      "hiphop",
+      "pop"
+    ],
+    "audioRef": "Halott Pénz Élnünk kellett volna",
+    "hint": "Érzelmes, zongorás-rap életérzés."
+  },
+  {
+    "id": "hu_241",
+    "title": "Amikor feladnád",
+    "artist": "Halott Pénz",
+    "year": 2016,
+    "decade": 2010,
+    "tags": [
+      "hungarian",
+      "hiphop",
+      "pop"
+    ],
+    "audioRef": "Halott Pénz Amikor feladnád",
+    "hint": "Felemelő, lendületes stadion-pop."
+  },
+  {
+    "id": "hu_242",
+    "title": "Apuveddmeg",
+    "artist": "Wellhello",
+    "year": 2014,
+    "decade": 2010,
+    "tags": [
+      "hungarian",
+      "pop",
+      "hiphop"
+    ],
+    "audioRef": "Wellhello Apuveddmeg",
+    "hint": "Ironikus, lüktető klub-pop sláger."
+  },
+  {
+    "id": "hu_243",
+    "title": "Rakpart",
+    "artist": "Wellhello",
+    "year": 2014,
+    "decade": 2010,
+    "tags": [
+      "hungarian",
+      "pop",
+      "hiphop"
+    ],
+    "audioRef": "Wellhello Rakpart",
+    "hint": "Budapesti nyári éjszakák hangulata."
+  },
+  {
+    "id": "hu_244",
+    "title": "Emlékszem, Sopronban",
+    "artist": "Wellhello & Halott Pénz",
+    "year": 2015,
+    "decade": 2010,
+    "tags": [
+      "hungarian",
+      "pop",
+      "hiphop",
+      "karaoke"
+    ],
+    "audioRef": "Wellhello Halott Pénz Emlékszem Sopronban",
+    "hint": "A VOLT Fesztivál örökzöld himnusza."
+  },
+  {
+    "id": "hu_245",
+    "title": "Nem tudja senki",
+    "artist": "Follow The Flow",
+    "year": 2018,
+    "decade": 2010,
+    "tags": [
+      "hungarian",
+      "hiphop",
+      "pop"
+    ],
+    "audioRef": "Follow The Flow Nem tudja senki",
+    "hint": "Közös éneklésre született dallamos rap-refrén."
+  },
+  {
+    "id": "hu_246",
+    "title": "Maradok távol",
+    "artist": "Follow The Flow",
+    "year": 2018,
+    "decade": 2010,
+    "tags": [
+      "hungarian",
+      "hiphop",
+      "pop"
+    ],
+    "audioRef": "Follow The Flow Maradok távol",
+    "hint": "Melankolikus, rádiós modern rap."
+  },
+  {
+    "id": "hu_247",
+    "title": "Anyám mondta",
+    "artist": "Follow The Flow",
+    "year": 2019,
+    "decade": 2010,
+    "tags": [
+      "hungarian",
+      "hiphop",
+      "pop"
+    ],
+    "audioRef": "Follow The Flow Anyám mondta",
+    "hint": "Őszinte, finom gitáros-rap ballada."
+  },
+  {
+    "id": "hu_248",
+    "title": "Visszajövök",
+    "artist": "Bagossy Brothers Company",
+    "year": 2018,
+    "decade": 2010,
+    "tags": [
+      "hungarian",
+      "indie",
+      "rock"
+    ],
+    "audioRef": "Bagossy Brothers Company Visszajövök",
+    "hint": "Erdélyi indie-pop, könnyű gitármotívum."
+  },
+  {
+    "id": "hu_249",
+    "title": "Olyan ő",
+    "artist": "Bagossy Brothers Company",
+    "year": 2019,
+    "decade": 2010,
+    "tags": [
+      "hungarian",
+      "indie",
+      "rock"
+    ],
+    "audioRef": "Bagossy Brothers Company Olyan ő",
+    "hint": "Nagyívű, romantikus indie-rock sláger."
+  },
+  {
+    "id": "hu_250",
+    "title": "Belehalok",
+    "artist": "Majka, Curtis, BLR",
+    "year": 2012,
+    "decade": 2010,
+    "tags": [
+      "hungarian",
+      "hiphop",
+      "pop",
+      "karaoke"
+    ],
+    "audioRef": "Majka Curtis BLR Belehalok",
+    "hint": "Elképesztő nézettségű magyar rap-himnusz."
+  },
+  {
+    "id": "hu_251",
+    "title": "Mindenki táncol",
+    "artist": "Majka",
+    "year": 2017,
+    "decade": 2010,
+    "tags": [
+      "hungarian",
+      "pop",
+      "party"
+    ],
+    "audioRef": "Majka Mindenki táncol",
+    "hint": "Pörgős, 90-es évek hangulatát idéző bulisláger."
+  },
+  {
+    "id": "hu_252",
+    "title": "Füttyös",
+    "artist": "Majka, Curtis, Király Viktor",
+    "year": 2018,
+    "decade": 2010,
+    "tags": [
+      "hungarian",
+      "hiphop",
+      "pop"
+    ],
+    "audioRef": "Majka Curtis Király Viktor Füttyös",
+    "hint": "Fütyülős, nyári rádiósláger."
+  },
+  {
+    "id": "hu_253",
+    "title": "A legnagyobb hős",
+    "artist": "Honeybeast",
+    "year": 2014,
+    "decade": 2010,
+    "tags": [
+      "hungarian",
+      "pop",
+      "rock"
+    ],
+    "audioRef": "Honeybeast A legnagyobb hős",
+    "hint": "Drámai, feszült női ének és szép refrén."
+  },
+  {
+    "id": "hu_254",
+    "title": "Így játszom",
+    "artist": "Honeybeast",
+    "year": 2017,
+    "decade": 2010,
+    "tags": [
+      "hungarian",
+      "pop",
+      "rock"
+    ],
+    "audioRef": "Honeybeast Így játszom",
+    "hint": "Erőteljes, határozott magyar pop-rock."
+  },
+  {
+    "id": "hu_255",
+    "title": "Eső",
+    "artist": "Margaret Island",
+    "year": 2015,
+    "decade": 2010,
+    "tags": [
+      "hungarian",
+      "indie",
+      "pop"
+    ],
+    "audioRef": "Margaret Island Eső",
+    "hint": "Légies, akusztikus gitáros nyári dal."
+  },
+  {
+    "id": "hu_256",
+    "title": "Veled minden",
+    "artist": "Margaret Island",
+    "year": 2018,
+    "decade": 2010,
+    "tags": [
+      "hungarian",
+      "indie",
+      "pop"
+    ],
+    "audioRef": "Margaret Island Veled minden",
+    "hint": "Pozitív, napsütötte indie-pop."
+  },
+  {
+    "id": "hu_257",
+    "title": "Kedvesem",
+    "artist": "ByeAlex",
+    "year": 2012,
+    "decade": 2010,
+    "tags": [
+      "hungarian",
+      "indie",
+      "pop"
+    ],
+    "audioRef": "ByeAlex Kedvesem",
+    "hint": "Minimalista, fütyülős Eurovíziós siker."
+  },
+  {
+    "id": "hu_258",
+    "title": "Még mindig...",
+    "artist": "ByeAlex és a Slepp",
+    "year": 2016,
+    "decade": 2010,
+    "tags": [
+      "hungarian",
+      "pop",
+      "hiphop"
+    ],
+    "audioRef": "ByeAlex Még mindig",
+    "hint": "Modern elektronikus-gitáros pop."
+  },
+  {
+    "id": "hu_259",
+    "title": "Together",
+    "artist": "Ivan & The Parazol",
+    "year": 2014,
+    "decade": 2010,
+    "tags": [
+      "hungarian",
+      "rock",
+      "retro"
+    ],
+    "audioRef": "Ivan and the Parazol Together",
+    "hint": "Hatvanas éveket idéző modern garázsrock."
+  },
+  {
+    "id": "hu_260",
+    "title": "Alagút",
+    "artist": "Elefánt",
+    "year": 2015,
+    "decade": 2010,
+    "tags": [
+      "hungarian",
+      "indie",
+      "rock"
+    ],
+    "audioRef": "Elefánt Alagút",
+    "hint": "Méltóságteljes, rézfúvós indie-rock."
+  },
+  {
+    "id": "hu_261",
+    "title": "Kardhal",
+    "artist": "Elefánt",
+    "year": 2017,
+    "decade": 2010,
+    "tags": [
+      "hungarian",
+      "indie",
+      "rock"
+    ],
+    "audioRef": "Elefánt Kardhal",
+    "hint": "Mély, színházi hangulatú alternatív."
+  },
+  {
+    "id": "hu_262",
+    "title": "Ég veled",
+    "artist": "Rúzsa Magdi",
+    "year": 2016,
+    "decade": 2010,
+    "tags": [
+      "hungarian",
+      "pop",
+      "classic"
+    ],
+    "audioRef": "Rúzsa Magdi Ég veled",
+    "hint": "Erőteljes, stadionos magyar popballada."
+  },
+  {
+    "id": "hu_263",
+    "title": "Április",
+    "artist": "Rúzsa Magdi",
+    "year": 2015,
+    "decade": 2010,
+    "tags": [
+      "hungarian",
+      "pop",
+      "classic"
+    ],
+    "audioRef": "Rúzsa Magdi Április",
+    "hint": "Tavaszi, finoman lüktető ének."
+  },
+  {
+    "id": "hu_264",
+    "title": "Tombold ki",
+    "artist": "Kowalsky meg a Vega",
+    "year": 2015,
+    "decade": 2010,
+    "tags": [
+      "hungarian",
+      "rock",
+      "pop"
+    ],
+    "audioRef": "Kowalsky meg a Vega Tombold ki",
+    "hint": "Hatalmas sláger lendületes gitárral."
+  },
+  {
+    "id": "hu_265",
+    "title": "Amilyen hülye vagy, én úgy szeretlek",
+    "artist": "Kowalsky meg a Vega",
+    "year": 2014,
+    "decade": 2010,
+    "tags": [
+      "hungarian",
+      "rock",
+      "pop",
+      "karaoke"
+    ],
+    "audioRef": "Kowalsky meg a Vega Amilyen hülye vagy",
+    "hint": "Játékos, nagyon fülbemászó szerelmes rock."
+  },
+  {
+    "id": "hu_266",
+    "title": "Szerelemről szó sem volt",
+    "artist": "Blahalouisiana",
+    "year": 2015,
+    "decade": 2010,
+    "tags": [
+      "hungarian",
+      "indie",
+      "pop"
+    ],
+    "audioRef": "Blahalouisiana Szerelemről szó sem volt",
+    "hint": "Beat-korszakot idéző, friss női indie-rock."
+  },
+  {
+    "id": "hu_267",
+    "title": "Megjöttünk",
+    "artist": "Bohemian Betyars",
+    "year": 2016,
+    "decade": 2010,
+    "tags": [
+      "hungarian",
+      "folk",
+      "punk"
+    ],
+    "audioRef": "Bohemian Betyars Megjöttünk",
+    "hint": "Speed-folk freak-punk hegedűvel."
+  },
+  {
+    "id": "hu_268",
+    "title": "Már nem szédülök",
+    "artist": "Parno Graszt",
+    "year": 2016,
+    "decade": 2010,
+    "tags": [
+      "hungarian",
+      "folk",
+      "world"
+    ],
+    "audioRef": "Parno Graszt Már nem szédülök",
+    "hint": "Hiteles, energikus magyar cigányzene."
+  },
+  {
+    "id": "hu_269",
+    "title": "Sound of Our Hearts",
+    "artist": "Compact Disco",
+    "year": 2012,
+    "decade": 2010,
+    "tags": [
+      "hungarian",
+      "electronic",
+      "pop"
+    ],
+    "audioRef": "Compact Disco Sound of Our Hearts",
+    "hint": "Modern, szinti-alapú Eurovíziós dal."
+  },
+  {
+    "id": "hu_270",
+    "title": "Running",
+    "artist": "Kállay-Saunders",
+    "year": 2014,
+    "decade": 2010,
+    "tags": [
+      "hungarian",
+      "pop",
+      "electronic"
+    ],
+    "audioRef": "Kállay-Saunders Running",
+    "hint": "Feszült, dob és basszus alapú versenydal."
+  },
+  {
+    "id": "hu_271",
+    "title": "Viszlát nyár",
+    "artist": "AWS",
+    "year": 2017,
+    "decade": 2010,
+    "tags": [
+      "hungarian",
+      "rock",
+      "metal"
+    ],
+    "audioRef": "AWS Viszlát nyár",
+    "hint": "Kirobbanó, érzelmes magyar modern metal."
+  },
+  {
+    "id": "hu_272",
+    "title": "Pioneer",
+    "artist": "Freddie",
+    "year": 2016,
+    "decade": 2010,
+    "tags": [
+      "hungarian",
+      "pop",
+      "rock"
+    ],
+    "audioRef": "Freddie Pioneer",
+    "hint": "Fütyülős, rekedtes hangú pop-rock."
+  },
+  {
+    "id": "hu_273",
+    "title": "Meggyfa",
+    "artist": "Horváth Tamás",
+    "year": 2018,
+    "decade": 2010,
+    "tags": [
+      "hungarian",
+      "pop",
+      "folk"
+    ],
+    "audioRef": "Horváth Tamás Meggyfa",
+    "hint": "Modern popba ágyazott magyaros dallam."
+  },
+  {
+    "id": "hu_274",
+    "title": "Nehéz vagyok",
+    "artist": "Krúbi",
+    "year": 2018,
+    "decade": 2010,
+    "tags": [
+      "hungarian",
+      "hiphop",
+      "rap"
+    ],
+    "audioRef": "Krúbi Nehéz vagyok",
+    "hint": "Provokatív, ironikus új hullámos magyar rap."
+  },
+  {
+    "id": "hu_275",
+    "title": "Lej",
+    "artist": "Dzsúdló",
+    "year": 2019,
+    "decade": 2010,
+    "tags": [
+      "hungarian",
+      "hiphop",
+      "pop"
+    ],
+    "audioRef": "Dzsúdló Lej",
+    "hint": "Melankolikus, sötét tónusú trap-pop."
+  },
+  {
+    "id": "hu_276",
+    "title": "INTROVERTÁLT DAL",
+    "artist": "Azahriah",
+    "year": 2022,
+    "decade": 2020,
+    "tags": [
+      "hungarian",
+      "pop",
+      "trap"
+    ],
+    "audioRef": "Azahriah INTROVERTÁLT DAL",
+    "hint": "Modern elektronikus-latinos lüktetés, generációs sláger."
+  },
+  {
+    "id": "hu_277",
+    "title": "Mind1",
+    "artist": "Azahriah & Desh",
+    "year": 2021,
+    "decade": 2020,
+    "tags": [
+      "hungarian",
+      "pop",
+      "trap"
+    ],
+    "audioRef": "Azahriah Desh Mind1",
+    "hint": "Hatalmas sláger, afrobeat-trap keverék."
+  },
+  {
+    "id": "hu_278",
+    "title": "Rampapapam",
+    "artist": "Azahriah & Desh",
+    "year": 2023,
+    "decade": 2020,
+    "tags": [
+      "hungarian",
+      "pop",
+      "trap"
+    ],
+    "audioRef": "Azahriah Desh Rampapapam",
+    "hint": "Fülbemászó, táncos modern ritmus."
+  },
+  {
+    "id": "hu_279",
+    "title": "Úristen",
+    "artist": "ValMar feat. Szikora Róbert",
+    "year": 2022,
+    "decade": 2020,
+    "tags": [
+      "hungarian",
+      "pop",
+      "retro",
+      "karaoke"
+    ],
+    "audioRef": "ValMar Szikora Róbert Úristen",
+    "hint": "Retro-modern nyári duett csikidám hangulattal."
+  },
+  {
+    "id": "hu_280",
+    "title": "Színvak",
+    "artist": "ValMar",
+    "year": 2021,
+    "decade": 2020,
+    "tags": [
+      "hungarian",
+      "pop",
+      "party"
+    ],
+    "audioRef": "ValMar Színvak",
+    "hint": "Könnyed, fülbemászó nyári pop."
+  },
+  {
+    "id": "hu_281",
+    "title": "Unokahúgom",
+    "artist": "Dzsúdló",
+    "year": 2020,
+    "decade": 2020,
+    "tags": [
+      "hungarian",
+      "hiphop",
+      "pop"
+    ],
+    "audioRef": "Dzsúdló Unokahúgom",
+    "hint": "Borsodi trap-pop, erős basszus."
+  },
+  {
+    "id": "hu_282",
+    "title": "Fura",
+    "artist": "Dzsúdló",
+    "year": 2021,
+    "decade": 2020,
+    "tags": [
+      "hungarian",
+      "hiphop",
+      "pop"
+    ],
+    "audioRef": "Dzsúdló Fura",
+    "hint": "Energikus, érzelmes új hullámos sláger."
+  },
+  {
+    "id": "hu_283",
+    "title": "Keringő",
+    "artist": "Dzsúdló",
+    "year": 2023,
+    "decade": 2020,
+    "tags": [
+      "hungarian",
+      "hiphop",
+      "pop"
+    ],
+    "audioRef": "Dzsúdló Keringő",
+    "hint": "Sodró, sötét hangulatú klubdal."
+  },
+  {
+    "id": "hu_284",
+    "title": "BAGIRA",
+    "artist": "Beton.Hofi",
+    "year": 2022,
+    "decade": 2020,
+    "tags": [
+      "hungarian",
+      "hiphop",
+      "rap"
+    ],
+    "audioRef": "Beton.Hofi Bagira",
+    "hint": "Ötletes rímek és modern hiphop hangzás."
+  },
+  {
+    "id": "hu_285",
+    "title": "PLAYBÁL",
+    "artist": "Beton.Hofi",
+    "year": 2021,
+    "decade": 2020,
+    "tags": [
+      "hungarian",
+      "hiphop",
+      "rap"
+    ],
+    "audioRef": "Beton.Hofi Playbál",
+    "hint": "Pörgős, szellemes kortárs budapesti rap."
+  },
+  {
+    "id": "hu_286",
+    "title": "Póker",
+    "artist": "Beton.Hofi",
+    "year": 2023,
+    "decade": 2020,
+    "tags": [
+      "hungarian",
+      "hiphop",
+      "rap"
+    ],
+    "audioRef": "Beton.Hofi Póker",
+    "hint": "Feszes alap és karakteres előadás."
+  },
+  {
+    "id": "hu_287",
+    "title": "Kék",
+    "artist": "Carson Coma",
+    "year": 2021,
+    "decade": 2020,
+    "tags": [
+      "hungarian",
+      "indie",
+      "rock"
+    ],
+    "audioRef": "Carson Coma Kék",
+    "hint": "Fiatalos, hatvanas évek ihletésű budapesti indie."
+  },
+  {
+    "id": "hu_288",
+    "title": "Pók",
+    "artist": "Carson Coma",
+    "year": 2022,
+    "decade": 2020,
+    "tags": [
+      "hungarian",
+      "indie",
+      "rock"
+    ],
+    "audioRef": "Carson Coma Pók",
+    "hint": "Táncolható, gitáros generációs sláger."
+  },
+  {
+    "id": "hu_289",
+    "title": "Feldobom a követ",
+    "artist": "Carson Coma",
+    "year": 2023,
+    "decade": 2020,
+    "tags": [
+      "hungarian",
+      "indie",
+      "rock"
+    ],
+    "audioRef": "Carson Coma Feldobom a követ",
+    "hint": "Lendületes, közéleti hangvételű rock."
+  },
+  {
+    "id": "hu_290",
+    "title": "Újra",
+    "artist": "Pogány Induló",
+    "year": 2022,
+    "decade": 2020,
+    "tags": [
+      "hungarian",
+      "hiphop",
+      "rap"
+    ],
+    "audioRef": "Pogány Induló Újra",
+    "hint": "Old-school hiphop alap friss energiával."
+  },
+  {
+    "id": "hu_291",
+    "title": "Zummer",
+    "artist": "Pogány Induló",
+    "year": 2023,
+    "decade": 2020,
+    "tags": [
+      "hungarian",
+      "hiphop",
+      "rap"
+    ],
+    "audioRef": "Pogány Induló Zummer",
+    "hint": "Szigorú dob és karcos flow."
+  },
+  {
+    "id": "hu_292",
+    "title": "Popstar",
+    "artist": "T. Danny",
+    "year": 2022,
+    "decade": 2020,
+    "tags": [
+      "hungarian",
+      "pop",
+      "trap"
+    ],
+    "audioRef": "T. Danny Popstar",
+    "hint": "Fülbemászó, csillogó modern pop-rap."
+  },
+  {
+    "id": "hu_293",
+    "title": "Megmondtam",
+    "artist": "T. Danny",
+    "year": 2021,
+    "decade": 2020,
+    "tags": [
+      "hungarian",
+      "pop",
+      "trap"
+    ],
+    "audioRef": "T. Danny Megmondtam",
+    "hint": "Dallamos refrén és gyors ütemek."
+  },
+  {
+    "id": "hu_294",
+    "title": "Zombi",
+    "artist": "Manuel",
+    "year": 2022,
+    "decade": 2020,
+    "tags": [
+      "hungarian",
+      "pop",
+      "trap"
+    ],
+    "audioRef": "Manuel Zombi",
+    "hint": "Sodró, érzelmes új generációs pop."
+  },
+  {
+    "id": "hu_295",
+    "title": "Tele van a város",
+    "artist": "Manuel",
+    "year": 2023,
+    "decade": 2020,
+    "tags": [
+      "hungarian",
+      "pop",
+      "trap"
+    ],
+    "audioRef": "Manuel Tele van a város",
+    "hint": "Éjszakai autózós modern sláger."
+  },
+  {
+    "id": "hu_296",
+    "title": "Nincs más",
+    "artist": "Paulina",
+    "year": 2022,
+    "decade": 2020,
+    "tags": [
+      "hungarian",
+      "pop",
+      "indie"
+    ],
+    "audioRef": "Paulina Nincs más",
+    "hint": "Friss, könnyed magyar női pop."
+  },
+  {
+    "id": "hu_297",
+    "title": "Ajándék",
+    "artist": "Paulina",
+    "year": 2021,
+    "decade": 2020,
+    "tags": [
+      "hungarian",
+      "pop",
+      "indie"
+    ],
+    "audioRef": "Paulina Ajándék",
+    "hint": "Pozitív, rádiós modern hangzás."
+  },
+  {
+    "id": "hu_298",
+    "title": "Kutya",
+    "artist": "Krúbi",
+    "year": 2020,
+    "decade": 2020,
+    "tags": [
+      "hungarian",
+      "hiphop",
+      "rap"
+    ],
+    "audioRef": "Krúbi Kutya",
+    "hint": "Szarkasztikus, színházi hiphop."
+  },
+  {
+    "id": "hu_299",
+    "title": "Kukásautó",
+    "artist": "Desh",
+    "year": 2023,
+    "decade": 2020,
+    "tags": [
+      "hungarian",
+      "pop",
+      "trap"
+    ],
+    "audioRef": "Desh Kukásautó",
+    "hint": "Afro-trap hangulat és fülbemászó refrén."
+  },
+  {
+    "id": "hu_300",
+    "title": "0112",
+    "artist": "Analog Balaton",
+    "year": 2021,
+    "decade": 2020,
+    "tags": [
+      "hungarian",
+      "electronic",
+      "indie"
+    ],
+    "audioRef": "Analog Balaton 0112",
+    "hint": "Hipnotikus, hajnalig lüktető elektronika."
+  },
+  {
+    "id": "hu_301",
+    "title": "Szerelemről szó sem volt",
+    "artist": "Hollós Ilona",
+    "year": 1960,
+    "decade": 1960,
+    "tags": [
+      "hungarian",
+      "pop",
+      "retro"
+    ],
+    "audioRef": "Hollós Ilona Szerelemről szó sem volt",
+    "hint": "Bájos, elegáns hatvanas évek eleji táncdal."
+  },
+  {
+    "id": "hu_302",
+    "title": "Fogj egy sétapálcát",
+    "artist": "Németh Lehel",
+    "year": 1961,
+    "decade": 1960,
+    "tags": [
+      "hungarian",
+      "pop",
+      "retro",
+      "karaoke"
+    ],
+    "audioRef": "Németh Lehel Fogj egy sétapálcát",
+    "hint": "Vidám, sétálós régi magyar sláger."
+  },
+  {
+    "id": "hu_303",
+    "title": "Egyedül a tóparton",
+    "artist": "Németh Lehel",
+    "year": 1962,
+    "decade": 1960,
+    "tags": [
+      "hungarian",
+      "pop",
+      "retro"
+    ],
+    "audioRef": "Németh Lehel Egyedül a tóparton",
+    "hint": "Lágy, nosztalgikus sanzon a hatvanas évek elejéről."
+  },
+  {
+    "id": "hu_304",
+    "title": "Nem adom vissza",
+    "artist": "Sárosi Katalin",
+    "year": 1961,
+    "decade": 1960,
+    "tags": [
+      "hungarian",
+      "pop",
+      "retro"
+    ],
+    "audioRef": "Sárosi Katalin Nem adom vissza",
+    "hint": "Elegáns női hang és régi tánczene."
+  },
+  {
+    "id": "hu_305",
+    "title": "Ugye, te is akarod",
+    "artist": "Sárosi Katalin",
+    "year": 1962,
+    "decade": 1960,
+    "tags": [
+      "hungarian",
+      "pop",
+      "retro"
+    ],
+    "audioRef": "Sárosi Katalin Ugye, te is akarod",
+    "hint": "Romantikus, klasszikus magyar rádiósláger."
+  },
+  {
+    "id": "hu_306",
+    "title": "Kéglidal",
+    "artist": "Korda György",
+    "year": 1963,
+    "decade": 1960,
+    "tags": [
+      "hungarian",
+      "pop",
+      "retro",
+      "karaoke"
+    ],
+    "audioRef": "Korda György Kéglidal",
+    "hint": "Bársonyos hang és házibulis nosztalgia."
+  },
+  {
+    "id": "hu_307",
+    "title": "Lady N",
+    "artist": "Korda György",
+    "year": 1979,
+    "decade": 1970,
+    "tags": [
+      "hungarian",
+      "pop",
+      "classic",
+      "karaoke"
+    ],
+    "audioRef": "Korda György Lady N",
+    "hint": "Elegáns, ikonikus magyar sláger nagy refrénnel."
+  },
+  {
+    "id": "hu_308",
+    "title": "Reptér",
+    "artist": "Korda György",
+    "year": 1981,
+    "decade": 1980,
+    "tags": [
+      "hungarian",
+      "pop",
+      "retro",
+      "karaoke"
+    ],
+    "audioRef": "Korda György Reptér",
+    "hint": "Minden buli elmaradhatatlan klasszikusa."
+  },
+  {
+    "id": "hu_309",
+    "title": "Homokóra",
+    "artist": "Záray Márta & Vámosi János",
+    "year": 1960,
+    "decade": 1960,
+    "tags": [
+      "hungarian",
+      "pop",
+      "classic"
+    ],
+    "audioRef": "Záray Márta & Vámosi János Homokóra",
+    "hint": "Legendás magyar házaspár meghitt duettje."
+  },
+  {
+    "id": "hu_310",
+    "title": "Köszönet mindenért",
+    "artist": "Záray Márta & Vámosi János",
+    "year": 1964,
+    "decade": 1960,
+    "tags": [
+      "hungarian",
+      "pop",
+      "classic"
+    ],
+    "audioRef": "Záray Márta & Vámosi János Köszönet mindenért",
+    "hint": "Érzelmes, klasszikus magyar táncdal-duett."
+  },
+  {
+    "id": "hu_311",
+    "title": "Pesti nő",
+    "artist": "Toldy Mária",
+    "year": 1963,
+    "decade": 1960,
+    "tags": [
+      "hungarian",
+      "pop",
+      "retro"
+    ],
+    "audioRef": "Toldy Mária Pesti nő",
+    "hint": "Elegáns, pörgős hatvanas évekbeli sláger."
+  },
+  {
+    "id": "hu_312",
+    "title": "Más ez a szerelem",
+    "artist": "Toldy Mária",
+    "year": 1966,
+    "decade": 1960,
+    "tags": [
+      "hungarian",
+      "pop",
+      "retro"
+    ],
+    "audioRef": "Toldy Mária Más ez a szerelem",
+    "hint": "Táncdalfesztiválos, lendületes előadás."
+  },
+  {
+    "id": "hu_313",
+    "title": "A boldogság és én",
+    "artist": "Cserháti Zsuzsa",
+    "year": 1978,
+    "decade": 1970,
+    "tags": [
+      "hungarian",
+      "pop",
+      "soul",
+      "retro"
+    ],
+    "audioRef": "Cserháti Zsuzsa A boldogság és én",
+    "hint": "Érzéki, felejthetetlen balladai előadás a hetvenes évekből."
+  },
+  {
+    "id": "hu_314",
+    "title": "Úgy szeretnék hinni",
+    "artist": "Poór Péter",
+    "year": 1967,
+    "decade": 1960,
+    "tags": [
+      "hungarian",
+      "pop",
+      "retro"
+    ],
+    "audioRef": "Poór Péter Úgy szeretnék hinni",
+    "hint": "Szenvedélyes hatvanas évekbeli táncdal."
+  },
+  {
+    "id": "hu_315",
+    "title": "Fekete vonat",
+    "artist": "Poór Péter",
+    "year": 1968,
+    "decade": 1960,
+    "tags": [
+      "hungarian",
+      "pop",
+      "classic"
+    ],
+    "audioRef": "Poór Péter Fekete vonat",
+    "hint": "Drámai, mély érzelmű régi sláger."
+  },
+  {
+    "id": "hu_316",
+    "title": "Kövek a vízparton",
+    "artist": "Dobos Attila",
+    "year": 1967,
+    "decade": 1960,
+    "tags": [
+      "hungarian",
+      "pop",
+      "retro"
+    ],
+    "audioRef": "Dobos Attila Kövek a vízparton",
+    "hint": "Finom, lírai táncdalfesztiválos örökzöld."
+  },
+  {
+    "id": "hu_317",
+    "title": "Napsugár",
+    "artist": "Ambrus Kyri",
+    "year": 1964,
+    "decade": 1960,
+    "tags": [
+      "hungarian",
+      "pop",
+      "retro"
+    ],
+    "audioRef": "Ambrus Kyri Napsugár",
+    "hint": "Derűs, nyári hangulatú hatvanas évekbeli táncdal."
+  },
+  {
+    "id": "hu_318",
+    "title": "Nem csak a húszéveseké a világ",
+    "artist": "Aradszky László",
+    "year": 1966,
+    "decade": 1960,
+    "tags": [
+      "hungarian",
+      "pop",
+      "retro",
+      "karaoke"
+    ],
+    "audioRef": "Aradszky László Nem csak a húszéveseké a világ",
+    "hint": "Generációk örök életigenlő slágere."
+  },
+  {
+    "id": "hu_319",
+    "title": "Pillangó",
+    "artist": "Szécsi Pál",
+    "year": 1971,
+    "decade": 1970,
+    "tags": [
+      "hungarian",
+      "pop",
+      "ballad",
+      "retro"
+    ],
+    "audioRef": "Szécsi Pál Pillangó",
+    "hint": "Finom, érzelmes Szécsi Pál örökzöld."
+  },
+  {
+    "id": "hu_320",
+    "title": "Annyi ember él a földön",
+    "artist": "Aradszky László",
+    "year": 1967,
+    "decade": 1960,
+    "tags": [
+      "hungarian",
+      "pop",
+      "retro"
+    ],
+    "audioRef": "Aradszky László Annyi ember él a földön",
+    "hint": "Optimista, dallamos táncdalfesztivál-sláger."
+  },
+  {
+    "id": "hu_321",
+    "title": "Régi csibészek",
+    "artist": "Omega",
+    "year": 1968,
+    "decade": 1960,
+    "tags": [
+      "hungarian",
+      "rock",
+      "classic"
+    ],
+    "audioRef": "Omega Régi csibészek",
+    "hint": "Pörgős, csengő beat-rock klasszikus."
+  },
+  {
+    "id": "hu_322",
+    "title": "Tízezer lépés",
+    "artist": "Omega",
+    "year": 1969,
+    "decade": 1960,
+    "tags": [
+      "hungarian",
+      "rock",
+      "classic"
+    ],
+    "audioRef": "Omega Tízezer lépés",
+    "hint": "Hosszú, dallamos gitáros-orgonás ballada."
+  },
+  {
+    "id": "hu_323",
+    "title": "Ezüst eső",
+    "artist": "Omega",
+    "year": 1976,
+    "decade": 1970,
+    "tags": [
+      "hungarian",
+      "rock",
+      "classic"
+    ],
+    "audioRef": "Omega Ezüst eső",
+    "hint": "Kozmikus szintetizátor és epikus rockhangzás."
+  },
+  {
+    "id": "hu_324",
+    "title": "Időrabló",
+    "artist": "Omega",
+    "year": 1977,
+    "decade": 1970,
+    "tags": [
+      "hungarian",
+      "rock",
+      "classic"
+    ],
+    "audioRef": "Omega Időrabló",
+    "hint": "Feszült, űrhangulatú hetvenes évekbeli rock."
+  },
+  {
+    "id": "hu_325",
+    "title": "Fekete pillangó",
+    "artist": "Omega",
+    "year": 1981,
+    "decade": 1980,
+    "tags": [
+      "hungarian",
+      "rock",
+      "classic"
+    ],
+    "audioRef": "Omega Fekete pillangó",
+    "hint": "Sodró nyolcvanas évekbeli billentyűs rock."
+  },
+  {
+    "id": "hu_326",
+    "title": "Képeslapok",
+    "artist": "Illés",
+    "year": 1969,
+    "decade": 1960,
+    "tags": [
+      "hungarian",
+      "beat",
+      "classic"
+    ],
+    "audioRef": "Illés Képeslapok",
+    "hint": "Finom gitárok és költői magyar beat."
+  },
+  {
+    "id": "hu_327",
+    "title": "Ne gondold",
+    "artist": "Illés",
+    "year": 1968,
+    "decade": 1960,
+    "tags": [
+      "hungarian",
+      "beat",
+      "rock"
+    ],
+    "audioRef": "Illés Ne gondold",
+    "hint": "Pörgős, lázadó beat-sláger."
+  },
+  {
+    "id": "hu_328",
+    "title": "Eltávozott nap",
+    "artist": "Illés",
+    "year": 1968,
+    "decade": 1960,
+    "tags": [
+      "hungarian",
+      "beat",
+      "classic"
+    ],
+    "audioRef": "Illés Eltávozott nap",
+    "hint": "Melankolikus, akusztikus-orgonás líra."
+  },
+  {
+    "id": "hu_329",
+    "title": "Good-bye London",
+    "artist": "Illés",
+    "year": 1971,
+    "decade": 1970,
+    "tags": [
+      "hungarian",
+      "rock",
+      "classic"
+    ],
+    "audioRef": "Illés Good-bye London",
+    "hint": "Nosztalgikus, dúdolható utazós sláger."
+  },
+  {
+    "id": "hu_330",
+    "title": "Kugli",
+    "artist": "Illés",
+    "year": 1970,
+    "decade": 1970,
+    "tags": [
+      "hungarian",
+      "beat",
+      "classic"
+    ],
+    "audioRef": "Illés Kugli",
+    "hint": "Könnyed, humoros hetvenes évekbeli beat."
+  },
+  {
+    "id": "hu_331",
+    "title": "Nem is olyan nagy dolog",
+    "artist": "Fonográf",
+    "year": 1976,
+    "decade": 1970,
+    "tags": [
+      "hungarian",
+      "country",
+      "rock"
+    ],
+    "audioRef": "Fonográf Nem is olyan nagy dolog",
+    "hint": "Fülbemászó vokálok és vidám country-rock."
+  },
+  {
+    "id": "hu_332",
+    "title": "Lökd ide a sört!",
+    "artist": "Fonográf",
+    "year": 1976,
+    "decade": 1970,
+    "tags": [
+      "hungarian",
+      "country",
+      "karaoke"
+    ],
+    "audioRef": "Fonográf Lökd ide a sört!",
+    "hint": "Kocsmahangulatú, vicces magyar örökzöld."
+  },
+  {
+    "id": "hu_333",
+    "title": "Utazás",
+    "artist": "Fonográf",
+    "year": 1974,
+    "decade": 1970,
+    "tags": [
+      "hungarian",
+      "country",
+      "rock"
+    ],
+    "audioRef": "Fonográf Utazás",
+    "hint": "Szárnyaló, akusztikus országúti dal."
+  },
+  {
+    "id": "hu_334",
+    "title": "Mondd, hogy nem haragszol",
+    "artist": "Fonográf",
+    "year": 1977,
+    "decade": 1970,
+    "tags": [
+      "hungarian",
+      "country",
+      "pop"
+    ],
+    "audioRef": "Fonográf Mondd, hogy nem haragszol",
+    "hint": "Kedves, dallamos hetvenes évekbeli pop-rock."
+  },
+  {
+    "id": "hu_335",
+    "title": "A rádió",
+    "artist": "Locomotiv GT",
+    "year": 1975,
+    "decade": 1970,
+    "tags": [
+      "hungarian",
+      "rock",
+      "classic"
+    ],
+    "audioRef": "Locomotiv GT A rádió",
+    "hint": "Pattogó billentyűk és rádióhullámok."
+  },
+  {
+    "id": "hu_336",
+    "title": "Szólj rám, ha hangosan énekelek",
+    "artist": "Locomotiv GT",
+    "year": 1974,
+    "decade": 1970,
+    "tags": [
+      "hungarian",
+      "rock",
+      "classic",
+      "karaoke"
+    ],
+    "audioRef": "Locomotiv GT Szólj rám, ha hangosan énekelek",
+    "hint": "Szellemes, mindenki által énekelt LGT-dal."
+  },
+  {
+    "id": "hu_337",
+    "title": "Zenevonat",
+    "artist": "Locomotiv GT",
+    "year": 1980,
+    "decade": 1980,
+    "tags": [
+      "hungarian",
+      "rock",
+      "classic"
+    ],
+    "audioRef": "Locomotiv GT Zenevonat",
+    "hint": "Zakózó, lüktető szaxofonos rock-klasszikus."
+  },
+  {
+    "id": "hu_338",
+    "title": "Embertelen dal",
+    "artist": "Locomotiv GT",
+    "year": 1980,
+    "decade": 1980,
+    "tags": [
+      "hungarian",
+      "rock",
+      "classic"
+    ],
+    "audioRef": "Locomotiv GT Embertelen dal",
+    "hint": "Súlyos, mély gondolatú Presser-himnusz."
+  },
+  {
+    "id": "hu_339",
+    "title": "Így szólt hozzám a dédapám",
+    "artist": "Skorpió",
+    "year": 1974,
+    "decade": 1970,
+    "tags": [
+      "hungarian",
+      "rock",
+      "retro"
+    ],
+    "audioRef": "Skorpió Így szólt hozzám a dédapám",
+    "hint": "Ikonikus magyar hard rock himnusz generációk üzenetével."
+  },
+  {
+    "id": "hu_340",
+    "title": "Táncolj még!",
+    "artist": "Szűcs Judith",
+    "year": 1978,
+    "decade": 1970,
+    "tags": [
+      "hungarian",
+      "disco",
+      "pop",
+      "retro"
+    ],
+    "audioRef": "Szűcs Judith Táncolj még!",
+    "hint": "A magyar diszkókirálynő egyik legnagyobb táncos slágere."
+  },
+  {
+    "id": "hu_341",
+    "title": "Azt beszéli már az egész város",
+    "artist": "Skorpió",
+    "year": 1977,
+    "decade": 1970,
+    "tags": [
+      "hungarian",
+      "rock",
+      "classic"
+    ],
+    "audioRef": "Skorpió Azt beszéli már az egész város",
+    "hint": "Lendületes, bluesos magyar rocksláger."
+  },
+  {
+    "id": "hu_342",
+    "title": "Oh, yeah",
+    "artist": "P. Mobil",
+    "year": 1978,
+    "decade": 1970,
+    "tags": [
+      "hungarian",
+      "rock",
+      "retro"
+    ],
+    "audioRef": "P. Mobil Oh, yeah",
+    "hint": "Dübörgő hetvenes évekbeli P. Mobil koncertfavorit."
+  },
+  {
+    "id": "hu_343",
+    "title": "Kétforintos dal",
+    "artist": "P. Mobil",
+    "year": 1978,
+    "decade": 1970,
+    "tags": [
+      "hungarian",
+      "rock",
+      "classic",
+      "karaoke"
+    ],
+    "audioRef": "P. Mobil Kétforintos dal",
+    "hint": "Legendás koncertkedvenc közös énekléssel."
+  },
+  {
+    "id": "hu_344",
+    "title": "Menj tovább",
+    "artist": "P. Mobil",
+    "year": 1979,
+    "decade": 1970,
+    "tags": [
+      "hungarian",
+      "rock",
+      "classic"
+    ],
+    "audioRef": "P. Mobil Menj tovább",
+    "hint": "Feszes, klasszikus magyar hard rock."
+  },
+  {
+    "id": "hu_345",
+    "title": "Utolsó cigaretta",
+    "artist": "P. Mobil",
+    "year": 1981,
+    "decade": 1980,
+    "tags": [
+      "hungarian",
+      "rock",
+      "classic"
+    ],
+    "audioRef": "P. Mobil Utolsó cigaretta",
+    "hint": "Sodró tempójú, ikonikus rockklasszikus."
+  },
+  {
+    "id": "hu_346",
+    "title": "Budapest",
+    "artist": "Cseh Tamás",
+    "year": 1977,
+    "decade": 1970,
+    "tags": [
+      "hungarian",
+      "folk",
+      "classic"
+    ],
+    "audioRef": "Cseh Tamás Budapest",
+    "hint": "Egy szál gitár és költői fővárosi történet."
+  },
+  {
+    "id": "hu_347",
+    "title": "Desiré",
+    "artist": "Cseh Tamás",
+    "year": 1978,
+    "decade": 1970,
+    "tags": [
+      "hungarian",
+      "folk",
+      "classic"
+    ],
+    "audioRef": "Cseh Tamás Desiré",
+    "hint": "Ironikus, színházi hangulatú gitárdal."
+  },
+  {
+    "id": "hu_348",
+    "title": "Antoine és Désiré",
+    "artist": "Cseh Tamás",
+    "year": 1978,
+    "decade": 1970,
+    "tags": [
+      "hungarian",
+      "folk",
+      "classic"
+    ],
+    "audioRef": "Cseh Tamás Antoine és Désiré",
+    "hint": "Finom humor és elgondolkodtató líra."
+  },
+  {
+    "id": "hu_349",
+    "title": "Amikor én még...",
+    "artist": "Zorán",
+    "year": 1978,
+    "decade": 1970,
+    "tags": [
+      "hungarian",
+      "pop",
+      "classic"
+    ],
+    "audioRef": "Zorán Amikor én még...",
+    "hint": "Nosztalgikus, meleg hangú sanzon."
+  },
+  {
+    "id": "hu_350",
+    "title": "Romantika",
+    "artist": "Zorán",
+    "year": 1979,
+    "decade": 1970,
+    "tags": [
+      "hungarian",
+      "pop",
+      "classic"
+    ],
+    "audioRef": "Zorán Romantika",
+    "hint": "Finom zongorás-gitáros életérzés."
+  },
+  {
+    "id": "hu_351",
+    "title": "Szép holnap",
+    "artist": "Zorán",
+    "year": 1987,
+    "decade": 1980,
+    "tags": [
+      "hungarian",
+      "pop",
+      "ballad",
+      "retro"
+    ],
+    "audioRef": "Zorán Szép holnap",
+    "hint": "Elgondolkodtató, gyönyörűen hangszerelt Zorán-klasszikus."
+  },
+  {
+    "id": "hu_352",
+    "title": "Volt egy tánc",
+    "artist": "Zorán",
+    "year": 1995,
+    "decade": 1990,
+    "tags": [
+      "hungarian",
+      "pop",
+      "ballad"
+    ],
+    "audioRef": "Zorán Volt egy tánc",
+    "hint": "Elegáns, nosztalgikus keringős hangulatú sláger."
+  },
+  {
+    "id": "hu_353",
+    "title": "Nika se perimeno",
+    "artist": "Delhusa Gjon",
+    "year": 1979,
+    "decade": 1970,
+    "tags": [
+      "hungarian",
+      "pop",
+      "classic",
+      "karaoke"
+    ],
+    "audioRef": "Delhusa Gjon Nika se perimeno",
+    "hint": "Görögös dallam, hatalmas magyar sláger."
+  },
+  {
+    "id": "hu_354",
+    "title": "Harmónika",
+    "artist": "Express",
+    "year": 1977,
+    "decade": 1970,
+    "tags": [
+      "hungarian",
+      "pop",
+      "retro",
+      "karaoke"
+    ],
+    "audioRef": "Express Harmónika",
+    "hint": "Pörgős, harmonikás magyar táncdal-klasszikus."
+  },
+  {
+    "id": "hu_355",
+    "title": "Nem tudok élni nélküled",
+    "artist": "Apostol",
+    "year": 1977,
+    "decade": 1970,
+    "tags": [
+      "hungarian",
+      "pop",
+      "retro",
+      "karaoke"
+    ],
+    "audioRef": "Apostol Nem tudok élni nélküled",
+    "hint": "Fúvós-szintetizátoros bulisláger."
+  },
+  {
+    "id": "hu_356",
+    "title": "Okosabban kéne élni",
+    "artist": "Apostol",
+    "year": 1978,
+    "decade": 1970,
+    "tags": [
+      "hungarian",
+      "pop",
+      "retro"
+    ],
+    "audioRef": "Apostol Okosabban kéne élni",
+    "hint": "Örökzöld, mindenki által dúdolt refrén."
+  },
+  {
+    "id": "hu_357",
+    "title": "Eladó, kiadó most a szívem",
+    "artist": "Apostol",
+    "year": 1975,
+    "decade": 1970,
+    "tags": [
+      "hungarian",
+      "pop",
+      "retro",
+      "karaoke"
+    ],
+    "audioRef": "Apostol Eladó, kiadó most a szívem",
+    "hint": "Lendületes, vidám retró sláger."
+  },
+  {
+    "id": "hu_358",
+    "title": "Középeurópai hobo blues",
+    "artist": "Hobo Blues Band",
+    "year": 1984,
+    "decade": 1980,
+    "tags": [
+      "hungarian",
+      "rock",
+      "blues",
+      "retro"
+    ],
+    "audioRef": "Hobo Blues Band Középeurópai hobo blues",
+    "hint": "A magyar blues egyik legnagyobb legendás darabja."
+  },
+  {
+    "id": "hu_359",
+    "title": "Vadászat",
+    "artist": "Hobo Blues Band",
+    "year": 1984,
+    "decade": 1980,
+    "tags": [
+      "hungarian",
+      "blues",
+      "rock"
+    ],
+    "audioRef": "Hobo Blues Band Vadászat",
+    "hint": "Kultikus magyar rockalbum címadója."
+  },
+  {
+    "id": "hu_360",
+    "title": "Kopaszkutya",
+    "artist": "Hobo Blues Band",
+    "year": 1981,
+    "decade": 1980,
+    "tags": [
+      "hungarian",
+      "blues",
+      "movie"
+    ],
+    "audioRef": "Hobo Blues Band Kopaszkutya",
+    "hint": "Legendás magyar rockfilm sodró blues-dala."
+  },
+  {
+    "id": "hu_361",
+    "title": "Tinédzser dal",
+    "artist": "Dinamit",
+    "year": 1980,
+    "decade": 1980,
+    "tags": [
+      "hungarian",
+      "rock",
+      "retro"
+    ],
+    "audioRef": "Dinamit Tinédzser dal",
+    "hint": "Energikus nyolcvanas évek eleji magyar rocksláger."
+  },
+  {
+    "id": "hu_362",
+    "title": "Zöld csillag",
+    "artist": "Taurus",
+    "year": 1972,
+    "decade": 1970,
+    "tags": [
+      "hungarian",
+      "rock",
+      "retro"
+    ],
+    "audioRef": "Taurus Zöld csillag",
+    "hint": "A magyar hard rock egyik ikonikus alapműve."
+  },
+  {
+    "id": "hu_363",
+    "title": "Szép nyári nap",
+    "artist": "Neoton Família",
+    "year": 1982,
+    "decade": 1980,
+    "tags": [
+      "hungarian",
+      "disco",
+      "pop",
+      "karaoke"
+    ],
+    "audioRef": "Neoton Família Szép nyári nap",
+    "hint": "Napsütötte, boldog nyolcvanas évekbeli diszkó."
+  },
+  {
+    "id": "hu_364",
+    "title": "Maraton",
+    "artist": "Neoton Família",
+    "year": 1980,
+    "decade": 1980,
+    "tags": [
+      "hungarian",
+      "disco",
+      "pop"
+    ],
+    "audioRef": "Neoton Família Maraton",
+    "hint": "Feszes, futós tempójú diszkósláger."
+  },
+  {
+    "id": "hu_365",
+    "title": "Pago Pago",
+    "artist": "Neoton Família",
+    "year": 1983,
+    "decade": 1980,
+    "tags": [
+      "hungarian",
+      "pop",
+      "disco",
+      "retro"
+    ],
+    "audioRef": "Neoton Família Pago Pago",
+    "hint": "Egzotikus, napfényes Neoton diszkósláger."
+  },
+  {
+    "id": "hu_366",
+    "title": "Kell, hogy várj",
+    "artist": "Neoton Família",
+    "year": 1980,
+    "decade": 1980,
+    "tags": [
+      "hungarian",
+      "disco",
+      "pop"
+    ],
+    "audioRef": "Neoton Família Kell, hogy várj",
+    "hint": "Lágy, romantikus diszkóballada."
+  },
+  {
+    "id": "hu_367",
+    "title": "I Love You",
+    "artist": "Neoton Família",
+    "year": 1986,
+    "decade": 1980,
+    "tags": [
+      "hungarian",
+      "disco",
+      "pop"
+    ],
+    "audioRef": "Neoton Família I Love You",
+    "hint": "Csillogó nyolcvanas évekbeli popdal."
+  },
+  {
+    "id": "hu_368",
+    "title": "Vándorének",
+    "artist": "Neoton Família",
+    "year": 1981,
+    "decade": 1980,
+    "tags": [
+      "hungarian",
+      "pop",
+      "retro"
+    ],
+    "audioRef": "Neoton Família Vándorének",
+    "hint": "Szép, dallamos nyolcvanas évekbeli Neoton-szám."
+  },
+  {
+    "id": "hu_369",
+    "title": "Casino Twist",
+    "artist": "Hungária",
+    "year": 1981,
+    "decade": 1980,
+    "tags": [
+      "hungarian",
+      "rock",
+      "retro",
+      "party"
+    ],
+    "audioRef": "Hungária Casino Twist",
+    "hint": "Frenetikus rock and roll táncdal a Hungáriától."
+  },
+  {
+    "id": "hu_370",
+    "title": "Zenegép",
+    "artist": "Generál",
+    "year": 1977,
+    "decade": 1970,
+    "tags": [
+      "hungarian",
+      "rock",
+      "pop",
+      "retro"
+    ],
+    "audioRef": "Generál Zenegép",
+    "hint": "Pörgős, dallamos hetvenes évekbeli Generál-klasszikus."
+  },
+  {
+    "id": "hu_371",
+    "title": "Duci Juci",
+    "artist": "Hungária",
+    "year": 1982,
+    "decade": 1980,
+    "tags": [
+      "hungarian",
+      "rockandroll",
+      "retro"
+    ],
+    "audioRef": "Hungária Duci Juci",
+    "hint": "Játékos, vicces rock and roll."
+  },
+  {
+    "id": "hu_372",
+    "title": "Cha-cha-cha",
+    "artist": "Hungária",
+    "year": 1982,
+    "decade": 1980,
+    "tags": [
+      "hungarian",
+      "rockandroll",
+      "retro"
+    ],
+    "audioRef": "Hungária Cha-cha-cha",
+    "hint": "Táncos, vidám latinos-rock and roll."
+  },
+  {
+    "id": "hu_373",
+    "title": "Made in Hungária",
+    "artist": "Fenyő Miklós",
+    "year": 1995,
+    "decade": 1990,
+    "tags": [
+      "hungarian",
+      "rockandroll",
+      "movie",
+      "karaoke"
+    ],
+    "audioRef": "Fenyő Miklós Made in Hungária",
+    "hint": "Musical-himnusz, tiszta ötvenes-hatvanas életérzés."
+  },
+  {
+    "id": "hu_374",
+    "title": "Csókkirály",
+    "artist": "Hungária",
+    "year": 1981,
+    "decade": 1980,
+    "tags": [
+      "hungarian",
+      "rockandroll",
+      "retro",
+      "karaoke"
+    ],
+    "audioRef": "Hungária Csókkirály",
+    "hint": "Minden házibuli táncparkett-kedvence."
+  },
+  {
+    "id": "hu_375",
+    "title": "Windsurfing",
+    "artist": "Dolly Roll",
+    "year": 1983,
+    "decade": 1980,
+    "tags": [
+      "hungarian",
+      "pop",
+      "retro",
+      "summer"
+    ],
+    "audioRef": "Dolly Roll Windsurfing",
+    "hint": "Könnyed, balatoni hangulatú nyári sláger."
+  },
+  {
+    "id": "hu_376",
+    "title": "Modern románc",
+    "artist": "Dolly Roll",
+    "year": 1983,
+    "decade": 1980,
+    "tags": [
+      "hungarian",
+      "pop",
+      "retro"
+    ],
+    "audioRef": "Dolly Roll Modern románc",
+    "hint": "Könnyed, nyári hangulatú Dolly Roll klasszikus."
+  },
+  {
+    "id": "hu_377",
+    "title": "Maria",
+    "artist": "Dolly Roll",
+    "year": 1986,
+    "decade": 1980,
+    "tags": [
+      "hungarian",
+      "pop",
+      "retro"
+    ],
+    "audioRef": "Dolly Roll Maria",
+    "hint": "Édes, dúdolható nyolcvanas évekbeli sláger."
+  },
+  {
+    "id": "hu_378",
+    "title": "Mambo Italiano",
+    "artist": "Komár László",
+    "year": 1983,
+    "decade": 1980,
+    "tags": [
+      "hungarian",
+      "pop",
+      "retro",
+      "party"
+    ],
+    "audioRef": "Komár László Mambo Italiano",
+    "hint": "Fergeteges olaszos lendületű Komár-sláger."
+  },
+  {
+    "id": "hu_379",
+    "title": "Húsz év múlva",
+    "artist": "Komár László",
+    "year": 1983,
+    "decade": 1980,
+    "tags": [
+      "hungarian",
+      "pop",
+      "ballad",
+      "retro"
+    ],
+    "audioRef": "Komár László Húsz év múlva",
+    "hint": "Érzéki, nosztalgikus Komár László örökzöld."
+  },
+  {
+    "id": "hu_380",
+    "title": "Filléres emlékeim",
+    "artist": "Bródy János",
+    "year": 1980,
+    "decade": 1980,
+    "tags": [
+      "hungarian",
+      "pop",
+      "folk",
+      "retro"
+    ],
+    "audioRef": "Bródy János Filléres emlékeim",
+    "hint": "Kedves, keserédes emlékidéző Bródy-örökzöld."
+  },
+  {
+    "id": "hu_381",
+    "title": "Boldog születésnapot!",
+    "artist": "Halász Judit",
+    "year": 1986,
+    "decade": 1980,
+    "tags": [
+      "hungarian",
+      "pop",
+      "retro",
+      "karaoke"
+    ],
+    "audioRef": "Halász Judit Boldog születésnapot!",
+    "hint": "A dal, amit Magyarországon minden születésnapon elénekelnek."
+  },
+  {
+    "id": "hu_382",
+    "title": "Összetartozunk",
+    "artist": "Bojtorján",
+    "year": 1981,
+    "decade": 1980,
+    "tags": [
+      "hungarian",
+      "country",
+      "folk",
+      "retro"
+    ],
+    "audioRef": "Bojtorján Összetartozunk",
+    "hint": "Magyar country-rock alapvetés a nyolcvanas évekből."
+  },
+  {
+    "id": "hu_383",
+    "title": "Paff, a bűvös sárkány",
+    "artist": "100 Folk Celsius",
+    "year": 1984,
+    "decade": 1980,
+    "tags": [
+      "hungarian",
+      "folk",
+      "karaoke"
+    ],
+    "audioRef": "100 Folk Celsius Paff, a bűvös sárkány",
+    "hint": "Minden gyerekkor legkedvesebb dala."
+  },
+  {
+    "id": "hu_384",
+    "title": "Ohio",
+    "artist": "100 Folk Celsius",
+    "year": 1985,
+    "decade": 1980,
+    "tags": [
+      "hungarian",
+      "country",
+      "retro"
+    ],
+    "audioRef": "100 Folk Celsius Ohio",
+    "hint": "Vidám, bendzsós magyar country-sláger."
+  },
+  {
+    "id": "hu_385",
+    "title": "Valami véget ért",
+    "artist": "Bonanza Banzai",
+    "year": 1991,
+    "decade": 1990,
+    "tags": [
+      "hungarian",
+      "synthpop",
+      "retro"
+    ],
+    "audioRef": "Bonanza Banzai Valami véget ért",
+    "hint": "Felejthetetlen, melankolikus kilencvenes évek eleji szintipop himnusz."
+  },
+  {
+    "id": "hu_386",
+    "title": "Elmondatott",
+    "artist": "Bonanza Banzai",
+    "year": 1990,
+    "decade": 1990,
+    "tags": [
+      "hungarian",
+      "synthpop",
+      "retro"
+    ],
+    "audioRef": "Bonanza Banzai Elmondatott",
+    "hint": "Jellegzetes, erőteljes Kovács Ákos-hangzás a rendszerváltás idejéből."
+  },
+  {
+    "id": "hu_387",
+    "title": "Kihalt minden",
+    "artist": "Bonanza Banzai",
+    "year": 1991,
+    "decade": 1990,
+    "tags": [
+      "hungarian",
+      "synthpop",
+      "electronic"
+    ],
+    "audioRef": "Bonanza Banzai Kihalt minden",
+    "hint": "Sötét, hipnotikus kilencvenes évekbeli szintipop."
+  },
+  {
+    "id": "hu_388",
+    "title": "Amíg élünk",
+    "artist": "Step",
+    "year": 1987,
+    "decade": 1980,
+    "tags": [
+      "hungarian",
+      "pop",
+      "retro"
+    ],
+    "audioRef": "Step Amíg élünk",
+    "hint": "Nyolcvanas évek végi lendületes magyar popsláger."
+  },
+  {
+    "id": "hu_389",
+    "title": "Eliza",
+    "artist": "KFT",
+    "year": 1985,
+    "decade": 1980,
+    "tags": [
+      "hungarian",
+      "new-wave",
+      "pop",
+      "retro"
+    ],
+    "audioRef": "KFT Eliza",
+    "hint": "A KFT egyik legismertebb szellemes új hullámos dala."
+  },
+  {
+    "id": "hu_390",
+    "title": "Tea",
+    "artist": "KFT",
+    "year": 1983,
+    "decade": 1980,
+    "tags": [
+      "hungarian",
+      "new-wave",
+      "retro"
+    ],
+    "audioRef": "KFT Tea",
+    "hint": "Jellegzetes magyar újhullámos sláger a nyolcvanas évekből."
+  },
+  {
+    "id": "hu_391",
+    "title": "Angyali vallomás",
+    "artist": "Első Emelet",
+    "year": 1986,
+    "decade": 1980,
+    "tags": [
+      "hungarian",
+      "pop",
+      "ballad",
+      "retro"
+    ],
+    "audioRef": "Első Emelet Angyali vallomás",
+    "hint": "Lágy, romantikus nyolcvanas évekbeli balladaklasszikus."
+  },
+  {
+    "id": "hu_392",
+    "title": "Dadogós break",
+    "artist": "Első Emelet",
+    "year": 1984,
+    "decade": 1980,
+    "tags": [
+      "hungarian",
+      "pop",
+      "synthpop",
+      "retro"
+    ],
+    "audioRef": "Első Emelet Dadogós break",
+    "hint": "Szellemes, vidám nyolcvanas évekbeli Első Emelet sláger."
+  },
+  {
+    "id": "hu_393",
+    "title": "Ki visz haza",
+    "artist": "Bikini",
+    "year": 1988,
+    "decade": 1980,
+    "tags": [
+      "hungarian",
+      "rock",
+      "retro",
+      "karaoke"
+    ],
+    "audioRef": "Bikini Ki visz haza",
+    "hint": "Igazi éjszakai rockhimnusz, amit mindenki együtt énekel."
+  },
+  {
+    "id": "hu_394",
+    "title": "Fagyi",
+    "artist": "Bikini",
+    "year": 1987,
+    "decade": 1980,
+    "tags": [
+      "hungarian",
+      "rock",
+      "retro"
+    ],
+    "audioRef": "Bikini Fagyi",
+    "hint": "Kultikus, fülbemászó nyolcvanas évekbeli Bikini-sláger."
+  },
+  {
+    "id": "hu_395",
+    "title": "Olcsó vigasz",
+    "artist": "Bikini",
+    "year": 1990,
+    "decade": 1990,
+    "tags": [
+      "hungarian",
+      "rock",
+      "retro"
+    ],
+    "audioRef": "Bikini Olcsó vigasz",
+    "hint": "Fanyar szövegű, erőteljes Bikini-rocksláger."
+  },
+  {
+    "id": "hu_396",
+    "title": "Ördögi kör",
+    "artist": "Edda Művek",
+    "year": 1986,
+    "decade": 1980,
+    "tags": [
+      "hungarian",
+      "rock",
+      "retro"
+    ],
+    "audioRef": "Edda Művek Ördögi kör",
+    "hint": "Súlyos riffű miskolci rockklasszikus."
+  },
+  {
+    "id": "hu_397",
+    "title": "Hűtlen",
+    "artist": "Edda Művek",
+    "year": 1981,
+    "decade": 1980,
+    "tags": [
+      "hungarian",
+      "rock",
+      "classic",
+      "karaoke"
+    ],
+    "audioRef": "Edda Művek Hűtlen",
+    "hint": "A magyar rock egyik legismertebb szívfájdalma."
+  },
+  {
+    "id": "hu_398",
+    "title": "Érzés",
+    "artist": "Edda Művek",
+    "year": 1988,
+    "decade": 1980,
+    "tags": [
+      "hungarian",
+      "rock",
+      "classic"
+    ],
+    "audioRef": "Edda Művek Érzés",
+    "hint": "Szenvedélyes, dallamos rocksláger."
+  },
+  {
+    "id": "hu_399",
+    "title": "Mindhalálig rock n roll",
+    "artist": "Pokolgép",
+    "year": 1986,
+    "decade": 1980,
+    "tags": [
+      "hungarian",
+      "metal",
+      "rock",
+      "retro"
+    ],
+    "audioRef": "Pokolgép Mindhalálig rock n roll",
+    "hint": "A magyar heavy metal egyik legnagyobb himnusza."
+  },
+  {
+    "id": "hu_400",
+    "title": "Acélszív",
+    "artist": "Ossian",
+    "year": 1988,
+    "decade": 1980,
+    "tags": [
+      "hungarian",
+      "metal",
+      "rock",
+      "retro"
+    ],
+    "audioRef": "Ossian Acélszív",
+    "hint": "Ikonikus magyar metal-ballada és koncertkedvenc."
+  },
+  {
+    "id": "hu_401",
+    "title": "A csend beszél tovább",
+    "artist": "Republic",
+    "year": 1996,
+    "decade": 1990,
+    "tags": [
+      "hungarian",
+      "rock",
+      "ballad"
+    ],
+    "audioRef": "Republic A csend beszél tovább",
+    "hint": "Lírai, szívhez szóló Republic-dal a kilencvenes évekből."
+  },
+  {
+    "id": "hu_402",
+    "title": "16 tonna fekete szén",
+    "artist": "Republic",
+    "year": 1997,
+    "decade": 1990,
+    "tags": [
+      "hungarian",
+      "rock",
+      "classic"
+    ],
+    "audioRef": "Republic 16 tonna fekete szén",
+    "hint": "Dübörgő, ütős ritmusú koncertkedvenc."
+  },
+  {
+    "id": "hu_403",
+    "title": "Kék és narancssárga",
+    "artist": "Republic",
+    "year": 1995,
+    "decade": 1990,
+    "tags": [
+      "hungarian",
+      "rock",
+      "classic"
+    ],
+    "audioRef": "Republic Kék és narancssárga",
+    "hint": "Lírai, szívhez szóló dallam."
+  },
+  {
+    "id": "hu_404",
+    "title": "Igazi szerelem",
+    "artist": "Republic",
+    "year": 1995,
+    "decade": 1990,
+    "tags": [
+      "hungarian",
+      "rock",
+      "pop"
+    ],
+    "audioRef": "Republic Igazi szerelem",
+    "hint": "Dallamos, derűs Cipő-szerzemény a kilencvenes évekből."
+  },
+  {
+    "id": "hu_405",
+    "title": "Egyszer fenn, egyszer lenn",
+    "artist": "Tankcsapda",
+    "year": 1999,
+    "decade": 1990,
+    "tags": [
+      "hungarian",
+      "rock",
+      "punk"
+    ],
+    "audioRef": "Tankcsapda Egyszer fenn, egyszer lenn",
+    "hint": "Pörgős debreceni gitár- és dobhimnusz."
+  },
+  {
+    "id": "hu_406",
+    "title": "Riot",
+    "artist": "Tankcsapda",
+    "year": 2001,
+    "decade": 2000,
+    "tags": [
+      "hungarian",
+      "rock",
+      "punk"
+    ],
+    "audioRef": "Tankcsapda Riot",
+    "hint": "Pörgős debreceni rockenergia a kétezres évek elejéről."
+  },
+  {
+    "id": "hu_407",
+    "title": "Köpök rátok",
+    "artist": "Tankcsapda",
+    "year": 2009,
+    "decade": 2000,
+    "tags": [
+      "hungarian",
+      "rock",
+      "punk"
+    ],
+    "audioRef": "Tankcsapda Köpök rátok",
+    "hint": "Nyers, lázadó kétezres évek végi dal."
+  },
+  {
+    "id": "hu_408",
+    "title": "Mindenki vár valamit",
+    "artist": "Tankcsapda",
+    "year": 2012,
+    "decade": 2010,
+    "tags": [
+      "hungarian",
+      "rock",
+      "classic"
+    ],
+    "audioRef": "Tankcsapda Mindenki vár valamit",
+    "hint": "Közönségkedvenc stadion-rock refrén."
+  },
+  {
+    "id": "hu_409",
+    "title": "Autók a tenger felé",
+    "artist": "Kispál és a Borz",
+    "year": 1998,
+    "decade": 1990,
+    "tags": [
+      "hungarian",
+      "alternative",
+      "rock"
+    ],
+    "audioRef": "Kispál és a Borz Autók a tenger felé",
+    "hint": "Keserédes, költői pécsi alternatív himnusz."
+  },
+  {
+    "id": "hu_410",
+    "title": "Bál",
+    "artist": "Pál Utcai Fiúk",
+    "year": 1990,
+    "decade": 1990,
+    "tags": [
+      "hungarian",
+      "alternative",
+      "rock"
+    ],
+    "audioRef": "Pál Utcai Fiúk Bál",
+    "hint": "Az egyik legnagyobb magyar alternatív rockhimnusz."
+  },
+  {
+    "id": "hu_411",
+    "title": "De szeretnék",
+    "artist": "Kispál és a Borz",
+    "year": 1994,
+    "decade": 1990,
+    "tags": [
+      "hungarian",
+      "alternative",
+      "rock"
+    ],
+    "audioRef": "Kispál és a Borz De szeretnék",
+    "hint": "Kultikus gitáros alternatív rockdal a kilencvenes évekből."
+  },
+  {
+    "id": "hu_412",
+    "title": "Indiántánc",
+    "artist": "Ákos",
+    "year": 1995,
+    "decade": 1990,
+    "tags": [
+      "hungarian",
+      "pop",
+      "rock"
+    ],
+    "audioRef": "Ákos Indiántánc",
+    "hint": "Lendületes, jellegzetes ritmusú Ákos-sláger."
+  },
+  {
+    "id": "hu_413",
+    "title": "Tipikusan ilyen",
+    "artist": "Ákos",
+    "year": 1996,
+    "decade": 1990,
+    "tags": [
+      "hungarian",
+      "pop",
+      "rock"
+    ],
+    "audioRef": "Ákos Tipikusan ilyen",
+    "hint": "Dallamos, ritmusos Ákos-dal a kilencvenes évekből."
+  },
+  {
+    "id": "hu_414",
+    "title": "Szindbád dala",
+    "artist": "Ákos",
+    "year": 1997,
+    "decade": 1990,
+    "tags": [
+      "hungarian",
+      "pop",
+      "classic"
+    ],
+    "audioRef": "Ákos Szindbád dala",
+    "hint": "Érett, lírai gitárballada."
+  },
+  {
+    "id": "hu_415",
+    "title": "Adj hitet",
+    "artist": "Ákos",
+    "year": 2006,
+    "decade": 2000,
+    "tags": [
+      "hungarian",
+      "pop",
+      "rock"
+    ],
+    "audioRef": "Ákos Adj hitet",
+    "hint": "Dübörgő dobok és nagyívű refrén."
+  },
+  {
+    "id": "hu_416",
+    "title": "Minden most kezdődik el",
+    "artist": "Ákos",
+    "year": 2006,
+    "decade": 2000,
+    "tags": [
+      "hungarian",
+      "pop",
+      "rock"
+    ],
+    "audioRef": "Ákos Minden most kezdődik el",
+    "hint": "Lelkesítő, himnikus sláger."
+  },
+  {
+    "id": "hu_417",
+    "title": "Melegszívű",
+    "artist": "Ámokfutók",
+    "year": 1998,
+    "decade": 1990,
+    "tags": [
+      "hungarian",
+      "eurodance",
+      "party"
+    ],
+    "audioRef": "Ámokfutók Melegszívű",
+    "hint": "Klasszikus kilencvenes évek végi magyar klubsláger."
+  },
+  {
+    "id": "hu_418",
+    "title": "Kérlek, ne sírj!",
+    "artist": "Betty Love",
+    "year": 1999,
+    "decade": 1990,
+    "tags": [
+      "hungarian",
+      "eurodance",
+      "pop"
+    ],
+    "audioRef": "Betty Love Kérlek, ne sírj!",
+    "hint": "Napsütötte, édes eurodance."
+  },
+  {
+    "id": "hu_419",
+    "title": "Szerelemdoktor",
+    "artist": "UFO",
+    "year": 1997,
+    "decade": 1990,
+    "tags": [
+      "hungarian",
+      "eurodance",
+      "retro"
+    ],
+    "audioRef": "UFO Szerelemdoktor",
+    "hint": "Pörgős magyar házibuli-diszkó."
+  },
+  {
+    "id": "hu_420",
+    "title": "Fáj a szívem",
+    "artist": "Kozmix",
+    "year": 1997,
+    "decade": 1990,
+    "tags": [
+      "hungarian",
+      "eurodance",
+      "retro"
+    ],
+    "audioRef": "Kozmix Fáj a szívem",
+    "hint": "Villámgyors rave-tempó és nosztalgia."
+  },
+  {
+    "id": "hu_421",
+    "title": "Holnapután",
+    "artist": "Kozmix",
+    "year": 1998,
+    "decade": 1990,
+    "tags": [
+      "hungarian",
+      "eurodance",
+      "retro"
+    ],
+    "audioRef": "Kozmix Holnapután",
+    "hint": "Közönségkedvenc klubsláger."
+  },
+  {
+    "id": "hu_422",
+    "title": "Tedd fel a kezed",
+    "artist": "Splash",
+    "year": 1999,
+    "decade": 1990,
+    "tags": [
+      "hungarian",
+      "pop",
+      "dance"
+    ],
+    "audioRef": "Splash Tedd fel a kezed",
+    "hint": "Nyári házibulis sláger a kilencvenes évek végéről."
+  },
+  {
+    "id": "hu_423",
+    "title": "Kis világ",
+    "artist": "Kozmix",
+    "year": 1997,
+    "decade": 1990,
+    "tags": [
+      "hungarian",
+      "eurodance",
+      "party"
+    ],
+    "audioRef": "Kozmix Kis világ",
+    "hint": "Klasszikus kilencvenes évek végi rave-sláger."
+  },
+  {
+    "id": "hu_424",
+    "title": "Boogie Nights",
+    "artist": "Fresh",
+    "year": 1998,
+    "decade": 1990,
+    "tags": [
+      "hungarian",
+      "pop",
+      "dance"
+    ],
+    "audioRef": "Fresh Boogie Nights",
+    "hint": "Táncos lánycsapat-sláger a kilencvenes évek végéről."
+  },
+  {
+    "id": "hu_425",
+    "title": "Rólad álmodom",
+    "artist": "Baby Sisters",
+    "year": 1997,
+    "decade": 1990,
+    "tags": [
+      "hungarian",
+      "pop",
+      "retro"
+    ],
+    "audioRef": "Baby Sisters Rólad álmodom",
+    "hint": "Csillogó kilencvenes évekbeli lánycsapat-pop."
+  },
+  {
+    "id": "hu_426",
+    "title": "Rossz vagyok",
+    "artist": "Manhattan",
+    "year": 1994,
+    "decade": 1990,
+    "tags": [
+      "hungarian",
+      "pop",
+      "retro"
+    ],
+    "audioRef": "Manhattan Rossz vagyok",
+    "hint": "Magyar fiúcsapat-sláger a kilencvenes évek közepéről."
+  },
+  {
+    "id": "hu_427",
+    "title": "Helló",
+    "artist": "Shygys",
+    "year": 1998,
+    "decade": 1990,
+    "tags": [
+      "hungarian",
+      "pop",
+      "retro"
+    ],
+    "audioRef": "Shygys Helló",
+    "hint": "Ikonikus magyar fiúcsapat-sláger."
+  },
+  {
+    "id": "hu_428",
+    "title": "Sírni tudnék",
+    "artist": "TNT",
+    "year": 1998,
+    "decade": 1990,
+    "tags": [
+      "hungarian",
+      "pop",
+      "ballad"
+    ],
+    "audioRef": "TNT Sírni tudnék",
+    "hint": "Érzelemdús, nagy ívű TNT-sláger."
+  },
+  {
+    "id": "hu_429",
+    "title": "Kicsi gesztenye",
+    "artist": "TNT",
+    "year": 1998,
+    "decade": 1990,
+    "tags": [
+      "hungarian",
+      "pop",
+      "retro",
+      "karaoke"
+    ],
+    "audioRef": "TNT Kicsi gesztenye",
+    "hint": "Generációk egyik legvidámabb házibuli-slágere."
+  },
+  {
+    "id": "hu_430",
+    "title": "Bolond, aki sír",
+    "artist": "TNT",
+    "year": 2002,
+    "decade": 2000,
+    "tags": [
+      "hungarian",
+      "pop",
+      "retro"
+    ],
+    "audioRef": "TNT Bolond, aki sír",
+    "hint": "Pattogó refrén és keserédes szöveg."
+  },
+  {
+    "id": "hu_431",
+    "title": "Álomlány",
+    "artist": "V-Tech",
+    "year": 2000,
+    "decade": 2000,
+    "tags": [
+      "hungarian",
+      "pop",
+      "retro"
+    ],
+    "audioRef": "V-Tech Álomlány",
+    "hint": "Romantikus kétezres évekbeli pop."
+  },
+  {
+    "id": "hu_432",
+    "title": "Vele minden jó",
+    "artist": "V-Tech",
+    "year": 2001,
+    "decade": 2000,
+    "tags": [
+      "hungarian",
+      "pop",
+      "retro"
+    ],
+    "audioRef": "V-Tech Vele minden jó",
+    "hint": "Vidám, pozitív nyári sláger."
+  },
+  {
+    "id": "hu_433",
+    "title": "Vándor",
+    "artist": "Groovehouse",
+    "year": 2001,
+    "decade": 2000,
+    "tags": [
+      "hungarian",
+      "pop",
+      "dance"
+    ],
+    "audioRef": "Groovehouse Vándor",
+    "hint": "Fülbemászó kétezres évek eleji pop-dance kedvenc."
+  },
+  {
+    "id": "hu_434",
+    "title": "Amíg csak élek",
+    "artist": "Crystal",
+    "year": 2000,
+    "decade": 2000,
+    "tags": [
+      "hungarian",
+      "pop",
+      "ballad"
+    ],
+    "audioRef": "Crystal Amíg csak élek",
+    "hint": "Érzelemdús kétezres évek eleji popballada."
+  },
+  {
+    "id": "hu_435",
+    "title": "Fáj a fejem",
+    "artist": "Pa-Dö-Dő",
+    "year": 1995,
+    "decade": 1990,
+    "tags": [
+      "hungarian",
+      "pop",
+      "party",
+      "karaoke"
+    ],
+    "audioRef": "Pa-Dö-Dő Fáj a fejem",
+    "hint": "Humoros, mindenki által ismert Pa-Dö-Dő sláger."
+  },
+  {
+    "id": "hu_436",
+    "title": "Kismalac",
+    "artist": "Kerozin",
+    "year": 1999,
+    "decade": 1990,
+    "tags": [
+      "hungarian",
+      "pop",
+      "party",
+      "retro"
+    ],
+    "audioRef": "Kerozin Kismalac",
+    "hint": "Felejthetetlen, poénos kilencvenes évek végi bulidal."
+  },
+  {
+    "id": "hu_437",
+    "title": "Hófehér jaguár",
+    "artist": "United",
+    "year": 2001,
+    "decade": 2000,
+    "tags": [
+      "hungarian",
+      "pop",
+      "soul"
+    ],
+    "audioRef": "United Hófehér jaguár",
+    "hint": "Elegáns, fúvósos magyar pop-soul örökzöld."
+  },
+  {
+    "id": "hu_438",
+    "title": "Tevagyazakinek",
+    "artist": "Back II Black",
+    "year": 2000,
+    "decade": 2000,
+    "tags": [
+      "hungarian",
+      "funk",
+      "pop"
+    ],
+    "audioRef": "Back II Black Tevagyazakinek",
+    "hint": "Dögös, fúvósos magyar funk-sláger a kétezres évek elejéről."
+  },
+  {
+    "id": "hu_439",
+    "title": "Végtelen nyár",
+    "artist": "United",
+    "year": 2002,
+    "decade": 2000,
+    "tags": [
+      "hungarian",
+      "pop",
+      "soul"
+    ],
+    "audioRef": "United Végtelen nyár",
+    "hint": "Laza, könnyed tengerparti hangulat."
+  },
+  {
+    "id": "hu_440",
+    "title": "Nincsenek szavak",
+    "artist": "United",
+    "year": 2003,
+    "decade": 2000,
+    "tags": [
+      "hungarian",
+      "pop",
+      "soul"
+    ],
+    "audioRef": "United Nincsenek szavak",
+    "hint": "Finom, érzelmes pop-funk."
+  },
+  {
+    "id": "hu_441",
+    "title": "Legyen valami",
+    "artist": "Hooligans",
+    "year": 2003,
+    "decade": 2000,
+    "tags": [
+      "hungarian",
+      "rock",
+      "party"
+    ],
+    "audioRef": "Hooligans Legyen valami",
+    "hint": "Zúzós, slágeres Hooligans-himnusz a kétezres évekből."
+  },
+  {
+    "id": "hu_442",
+    "title": "Evolúció",
+    "artist": "Hooligans",
+    "year": 2006,
+    "decade": 2000,
+    "tags": [
+      "hungarian",
+      "rock",
+      "pop"
+    ],
+    "audioRef": "Hooligans Evolúció",
+    "hint": "Lendületes, gitáros stadionrock."
+  },
+  {
+    "id": "hu_443",
+    "title": "Kéne egy jó nő",
+    "artist": "Hooligans",
+    "year": 2004,
+    "decade": 2000,
+    "tags": [
+      "hungarian",
+      "rock",
+      "pop"
+    ],
+    "audioRef": "Hooligans Kéne egy jó nő",
+    "hint": "Humoros, pörgős buli-rock."
+  },
+  {
+    "id": "hu_444",
+    "title": "Nem akarok elszakadni",
+    "artist": "Depresszió",
+    "year": 2004,
+    "decade": 2000,
+    "tags": [
+      "hungarian",
+      "rock",
+      "metal"
+    ],
+    "audioRef": "Depresszió Nem akarok elszakadni",
+    "hint": "Nagy hatású magyar rockballada a kétezres évekből."
+  },
+  {
+    "id": "hu_445",
+    "title": "Világ csavargója",
+    "artist": "Road",
+    "year": 2008,
+    "decade": 2000,
+    "tags": [
+      "hungarian",
+      "rock",
+      "metal"
+    ],
+    "audioRef": "Road Világ csavargója",
+    "hint": "Energikus domoszlói motoros rock."
+  },
+  {
+    "id": "hu_446",
+    "title": "Kettőből egy",
+    "artist": "Road",
+    "year": 2010,
+    "decade": 2010,
+    "tags": [
+      "hungarian",
+      "rock",
+      "metal"
+    ],
+    "audioRef": "Road Kettőből egy",
+    "hint": "Dübörgő, közönségénekeltetős rock."
+  },
+  {
+    "id": "hu_447",
+    "title": "Mi van velem",
+    "artist": "Junkies",
+    "year": 2000,
+    "decade": 2000,
+    "tags": [
+      "hungarian",
+      "punk",
+      "rock"
+    ],
+    "audioRef": "Junkies Mi van velem",
+    "hint": "Kultikus magyar punk-rock sláger."
+  },
+  {
+    "id": "hu_448",
+    "title": "Kurva élet",
+    "artist": "Alvin és a Mókusok",
+    "year": 2003,
+    "decade": 2000,
+    "tags": [
+      "hungarian",
+      "punk",
+      "rock"
+    ],
+    "audioRef": "Alvin és a Mókusok Kurva élet",
+    "hint": "Nyers, őszinte nyíregyházi punk."
+  },
+  {
+    "id": "hu_449",
+    "title": "Kemikáliák",
+    "artist": "Vad Fruttik",
+    "year": 2006,
+    "decade": 2000,
+    "tags": [
+      "hungarian",
+      "alternative",
+      "rock"
+    ],
+    "audioRef": "Vad Fruttik Kemikáliák",
+    "hint": "Szókimondó, pörgős veszprémi alter himnusz."
+  },
+  {
+    "id": "hu_450",
+    "title": "Válaszok nélkül",
+    "artist": "Vad Fruttik",
+    "year": 2011,
+    "decade": 2010,
+    "tags": [
+      "hungarian",
+      "indie",
+      "rock"
+    ],
+    "audioRef": "Vad Fruttik Válaszok nélkül",
+    "hint": "Lágy, elgondolkodtató alternatív sláger."
+  },
+  {
+    "id": "hu_451",
+    "title": "Kicsi ország",
+    "artist": "Quimby",
+    "year": 2009,
+    "decade": 2000,
+    "tags": [
+      "hungarian",
+      "alternative",
+      "rock"
+    ],
+    "audioRef": "Quimby Kicsi ország",
+    "hint": "Szarkasztikus, költői Quimby-klasszikus."
+  },
+  {
+    "id": "hu_452",
+    "title": "Csodák",
+    "artist": "Quimby",
+    "year": 2013,
+    "decade": 2010,
+    "tags": [
+      "hungarian",
+      "indie",
+      "rock"
+    ],
+    "audioRef": "Quimby Csodák",
+    "hint": "Szárnyaló, érzelmes fesztivál-ballada."
+  },
+  {
+    "id": "hu_453",
+    "title": "Öldöklő",
+    "artist": "30Y",
+    "year": 2007,
+    "decade": 2000,
+    "tags": [
+      "hungarian",
+      "alternative",
+      "rock"
+    ],
+    "audioRef": "30Y Öldöklő",
+    "hint": "Jellegzetes gitárhangzású pécsi alter kedvenc."
+  },
+  {
+    "id": "hu_454",
+    "title": "Újra lesz",
+    "artist": "30Y",
+    "year": 2012,
+    "decade": 2010,
+    "tags": [
+      "hungarian",
+      "alternative",
+      "rock"
+    ],
+    "audioRef": "30Y Újra lesz",
+    "hint": "Érzékeny, felemelő 30Y-dal a kétezertízes évekből."
+  },
+  {
+    "id": "hu_455",
+    "title": "Bódottá",
+    "artist": "Honeybeast",
+    "year": 2015,
+    "decade": 2010,
+    "tags": [
+      "hungarian",
+      "pop",
+      "rock"
+    ],
+    "audioRef": "Honeybeast Bódottá",
+    "hint": "Játékos, énekelhető magyar pop-rock."
+  },
+  {
+    "id": "hu_456",
+    "title": "Maraton",
+    "artist": "Honeybeast",
+    "year": 2014,
+    "decade": 2010,
+    "tags": [
+      "hungarian",
+      "pop",
+      "rock"
+    ],
+    "audioRef": "Honeybeast Maraton",
+    "hint": "Feszes ritmus és karakteres női ének."
+  },
+  {
+    "id": "hu_457",
+    "title": "Tele a szívem",
+    "artist": "Honeybeast",
+    "year": 2018,
+    "decade": 2010,
+    "tags": [
+      "hungarian",
+      "pop",
+      "rock"
+    ],
+    "audioRef": "Honeybeast Tele a szívem",
+    "hint": "Érzelmes, rádiós modern sláger."
+  },
+  {
+    "id": "hu_458",
+    "title": "Viharban születtem",
+    "artist": "Kowalsky meg a Vega",
+    "year": 2016,
+    "decade": 2010,
+    "tags": [
+      "hungarian",
+      "rock",
+      "pop"
+    ],
+    "audioRef": "Kowalsky meg a Vega Viharban születtem",
+    "hint": "Erőteljes, stadionos magyar rockhimnusz."
+  },
+  {
+    "id": "hu_459",
+    "title": "Minden rendben",
+    "artist": "Kowalsky meg a Vega",
+    "year": 2018,
+    "decade": 2010,
+    "tags": [
+      "hungarian",
+      "rock",
+      "pop"
+    ],
+    "audioRef": "Kowalsky meg a Vega Minden rendben",
+    "hint": "Pozitív, lelkesítő dal."
+  },
+  {
+    "id": "hu_460",
+    "title": "Köszönet",
+    "artist": "Magna Cum Laude",
+    "year": 2011,
+    "decade": 2010,
+    "tags": [
+      "hungarian",
+      "pop",
+      "rock"
+    ],
+    "audioRef": "Magna Cum Laude Köszönet",
+    "hint": "Melegszívű, dallamos gyulai pop-rock szám."
+  },
+  {
+    "id": "hu_461",
+    "title": "Kopogj",
+    "artist": "Punnany Massif",
+    "year": 2013,
+    "decade": 2010,
+    "tags": [
+      "hungarian",
+      "hiphop",
+      "pop"
+    ],
+    "audioRef": "Punnany Massif Kopogj",
+    "hint": "Lüktető pécsi funk-hiphop sláger."
+  },
+  {
+    "id": "hu_462",
+    "title": "Partizán",
+    "artist": "Punnany Massif",
+    "year": 2013,
+    "decade": 2010,
+    "tags": [
+      "hungarian",
+      "hiphop",
+      "funk"
+    ],
+    "audioRef": "Punnany Massif Partizán",
+    "hint": "Lendületes, fúvós fesztiválsláger."
+  },
+  {
+    "id": "hu_463",
+    "title": "Superheroes",
+    "artist": "Brains",
+    "year": 2012,
+    "decade": 2010,
+    "tags": [
+      "hungarian",
+      "electronic",
+      "party"
+    ],
+    "audioRef": "Brains Superheroes",
+    "hint": "Fesztiválrobbantó magyar drum and bass sláger."
+  },
+  {
+    "id": "hu_464",
+    "title": "Jó nekem",
+    "artist": "Ocho Macho",
+    "year": 2011,
+    "decade": 2010,
+    "tags": [
+      "hungarian",
+      "ska",
+      "party"
+    ],
+    "audioRef": "Ocho Macho Jó nekem",
+    "hint": "Napfényes, pozitív fesztiválhimnusz Szombathelyről."
+  },
+  {
+    "id": "hu_465",
+    "title": "Lights",
+    "artist": "Cloud 9+",
+    "year": 2015,
+    "decade": 2010,
+    "tags": [
+      "hungarian",
+      "electronic",
+      "rock"
+    ],
+    "audioRef": "Cloud 9+ Lights",
+    "hint": "Fesztiválhimnusz energikus refrénnel."
+  },
+  {
+    "id": "hu_466",
+    "title": "Libikóka",
+    "artist": "Margaret Island",
+    "year": 2016,
+    "decade": 2010,
+    "tags": [
+      "hungarian",
+      "indie",
+      "pop"
+    ],
+    "audioRef": "Margaret Island Libikóka",
+    "hint": "Kedves, akusztikus indie-pop dal."
+  },
+  {
+    "id": "hu_467",
+    "title": "Boldogság",
+    "artist": "Margaret Island",
+    "year": 2017,
+    "decade": 2010,
+    "tags": [
+      "hungarian",
+      "indie",
+      "pop"
+    ],
+    "audioRef": "Margaret Island Boldogság",
+    "hint": "Mosolygós, gitáros magyar pop."
+  },
+  {
+    "id": "hu_468",
+    "title": "Add vissza a jövőm",
+    "artist": "Bagossy Brothers Company",
+    "year": 2016,
+    "decade": 2010,
+    "tags": [
+      "hungarian",
+      "indie",
+      "rock"
+    ],
+    "audioRef": "Bagossy Brothers Company Add vissza a jövőm",
+    "hint": "Érzékeny, lendületes Bagossy-dal."
+  },
+  {
+    "id": "hu_469",
+    "title": "Van egy ház",
+    "artist": "Bagossy Brothers Company",
+    "year": 2020,
+    "decade": 2020,
+    "tags": [
+      "hungarian",
+      "indie",
+      "rock"
+    ],
+    "audioRef": "Bagossy Brothers Company Van egy ház",
+    "hint": "Érzelmes, akusztikus-gitáros sláger."
+  },
+  {
+    "id": "hu_470",
+    "title": "Fekszünk a fűben",
+    "artist": "Bagossy Brothers Company",
+    "year": 2021,
+    "decade": 2020,
+    "tags": [
+      "hungarian",
+      "indie",
+      "rock"
+    ],
+    "audioRef": "Bagossy Brothers Company Fekszünk a fűben",
+    "hint": "Napsütötte, gondtalan nyári dallam."
+  },
+  {
+    "id": "hu_471",
+    "title": "Éljünk úgy",
+    "artist": "Bagossy Brothers Company",
+    "year": 2023,
+    "decade": 2020,
+    "tags": [
+      "hungarian",
+      "indie",
+      "rock"
+    ],
+    "audioRef": "Bagossy Brothers Company Éljünk úgy",
+    "hint": "Nagyívű, optimista modern indie."
+  },
+  {
+    "id": "hu_472",
+    "title": "Plátói",
+    "artist": "Follow The Flow",
+    "year": 2019,
+    "decade": 2010,
+    "tags": [
+      "hungarian",
+      "pop",
+      "rap"
+    ],
+    "audioRef": "Follow The Flow Plátói",
+    "hint": "Slágerlistás, énekelős magyar pop-rap kedvenc."
+  },
+  {
+    "id": "hu_473",
+    "title": "Szélcsend",
+    "artist": "Follow The Flow",
+    "year": 2020,
+    "decade": 2020,
+    "tags": [
+      "hungarian",
+      "hiphop",
+      "pop"
+    ],
+    "audioRef": "Follow The Flow Szélcsend",
+    "hint": "Érzelmes, rádiós modern sláger."
+  },
+  {
+    "id": "hu_474",
+    "title": "Világom",
+    "artist": "Follow The Flow",
+    "year": 2022,
+    "decade": 2020,
+    "tags": [
+      "hungarian",
+      "hiphop",
+      "pop"
+    ],
+    "audioRef": "Follow The Flow Világom",
+    "hint": "Lendületes, közösen énekelhető refrén."
+  },
+  {
+    "id": "hu_475",
+    "title": "Szeretni akartam",
+    "artist": "Halott Pénz",
+    "year": 2020,
+    "decade": 2020,
+    "tags": [
+      "hungarian",
+      "pop",
+      "hiphop"
+    ],
+    "audioRef": "Halott Pénz Szeretni akartam",
+    "hint": "Érzelmes, rádiós Halott Pénz sláger."
+  },
+  {
+    "id": "hu_476",
+    "title": "Arany",
+    "artist": "Halott Pénz",
+    "year": 2019,
+    "decade": 2010,
+    "tags": [
+      "hungarian",
+      "pop",
+      "hiphop"
+    ],
+    "audioRef": "Halott Pénz Arany",
+    "hint": "Fülbemászó, pozitív nyári sláger."
+  },
+  {
+    "id": "hu_477",
+    "title": "Ébren álmodtunk",
+    "artist": "TNT",
+    "year": 2025,
+    "decade": 2020,
+    "tags": [
+      "hungarian",
+      "pop",
+      "radio"
+    ],
+    "audioRef": "TNT Ébren álmodtunk",
+    "hint": "A legendás duó nagy sikerű rádiós visszatérő slágere."
+  },
+  {
+    "id": "hu_478",
+    "title": "Sokszor volt már így",
+    "artist": "Wellhello",
+    "year": 2016,
+    "decade": 2010,
+    "tags": [
+      "hungarian",
+      "pop",
+      "party"
+    ],
+    "audioRef": "Wellhello Sokszor volt már így",
+    "hint": "Fülbemászó, bulizós Wellhello-sláger."
+  },
+  {
+    "id": "hu_479",
+    "title": "Késő már",
+    "artist": "Wellhello",
+    "year": 2021,
+    "decade": 2020,
+    "tags": [
+      "hungarian",
+      "pop",
+      "hiphop"
+    ],
+    "audioRef": "Wellhello Késő már",
+    "hint": "Fülbemászó, táncos modern pop."
+  },
+  {
+    "id": "hu_480",
+    "title": "Hurrikán",
+    "artist": "Majka",
+    "year": 2021,
+    "decade": 2020,
+    "tags": [
+      "hungarian",
+      "hiphop",
+      "pop"
+    ],
+    "audioRef": "Majka Hurrikán",
+    "hint": "Erőteljes, dinamikus Majka-sláger."
+  },
+  {
+    "id": "hu_481",
+    "title": "Csurran, cseppen",
+    "artist": "Majka",
+    "year": 2025,
+    "decade": 2020,
+    "tags": [
+      "hungarian",
+      "hiphop",
+      "pop"
+    ],
+    "audioRef": "Majka Csurran, cseppen",
+    "hint": "Hatalmas visszhangot kiváltó 2025-ös rap-sláger."
+  },
+  {
+    "id": "hu_482",
+    "title": "Rúzs",
+    "artist": "Rúzsa Magdi",
+    "year": 2025,
+    "decade": 2020,
+    "tags": [
+      "hungarian",
+      "pop",
+      "radio"
+    ],
+    "audioRef": "Rúzsa Magdi Rúzs",
+    "hint": "Karakteres, rádiós slágerlista-vezető magyar dal."
+  },
+  {
+    "id": "hu_483",
+    "title": "Four Moods",
+    "artist": "Azahriah",
+    "year": 2022,
+    "decade": 2020,
+    "tags": [
+      "hungarian",
+      "pop",
+      "trap"
+    ],
+    "audioRef": "Azahriah Four Moods",
+    "hint": "Ikonikus, többszörösen díjazott modern sláger."
+  },
+  {
+    "id": "hu_484",
+    "title": "Pullup",
+    "artist": "Azahriah & Desh",
+    "year": 2021,
+    "decade": 2020,
+    "tags": [
+      "hungarian",
+      "pop",
+      "trap"
+    ],
+    "audioRef": "Azahriah & Desh Pullup",
+    "hint": "Nyári, afrobeat-trap fesztiválhimnusz."
+  },
+  {
+    "id": "hu_485",
+    "title": "3korty",
+    "artist": "Azahriah",
+    "year": 2023,
+    "decade": 2020,
+    "tags": [
+      "hungarian",
+      "pop",
+      "trap"
+    ],
+    "audioRef": "Azahriah 3korty",
+    "hint": "Fülbemászó, táncolható sláger."
+  },
+  {
+    "id": "hu_486",
+    "title": "cipoe",
+    "artist": "Azahriah",
+    "year": 2024,
+    "decade": 2020,
+    "tags": [
+      "hungarian",
+      "pop",
+      "trap"
+    ],
+    "audioRef": "Azahriah cipoe",
+    "hint": "Stadionokat megtöltő 2024-es sláger."
+  },
+  {
+    "id": "hu_487",
+    "title": "mariana.árok",
+    "artist": "Azahriah",
+    "year": 2024,
+    "decade": 2020,
+    "tags": [
+      "hungarian",
+      "pop",
+      "trap"
+    ],
+    "audioRef": "Azahriah mariana.árok",
+    "hint": "Mély, különleges atmoszférájú modern dal."
+  },
+  {
+    "id": "hu_488",
+    "title": "Jól leszek újra",
+    "artist": "Nagy Bogi & DESH",
+    "year": 2025,
+    "decade": 2020,
+    "tags": [
+      "hungarian",
+      "pop",
+      "radio"
+    ],
+    "audioRef": "Nagy Bogi & DESH Jól leszek újra",
+    "hint": "Modern, érzelmes hazai duett és rádiós kedvenc."
+  },
+  {
+    "id": "hu_489",
+    "title": "Pannonia",
+    "artist": "Desh",
+    "year": 2024,
+    "decade": 2020,
+    "tags": [
+      "hungarian",
+      "pop",
+      "trap"
+    ],
+    "audioRef": "Desh Pannonia",
+    "hint": "Nyári, fülbemászó afro-trap sláger."
+  },
+  {
+    "id": "hu_490",
+    "title": "Strawberry",
+    "artist": "Desh",
+    "year": 2025,
+    "decade": 2020,
+    "tags": [
+      "hungarian",
+      "pop",
+      "trap"
+    ],
+    "audioRef": "Desh Strawberry",
+    "hint": "Könnyed, édes kortárs klubsláger."
+  },
+  {
+    "id": "hu_491",
+    "title": "Bárcsak lennék",
+    "artist": "Honeybeast & DÁNIELFY",
+    "year": 2025,
+    "decade": 2020,
+    "tags": [
+      "hungarian",
+      "pop",
+      "ballad"
+    ],
+    "audioRef": "Honeybeast & DÁNIELFY Bárcsak lennék",
+    "hint": "Kifejező, erőteljes modern magyar kollaboráció."
+  },
+  {
+    "id": "hu_492",
+    "title": "Valencia",
+    "artist": "ValMar",
+    "year": 2023,
+    "decade": 2020,
+    "tags": [
+      "hungarian",
+      "pop",
+      "latin"
+    ],
+    "audioRef": "ValMar Valencia",
+    "hint": "Spanyolos, napfényes nyári pop."
+  },
+  {
+    "id": "hu_493",
+    "title": "Méreg",
+    "artist": "DiazMentha",
+    "year": 2025,
+    "decade": 2020,
+    "tags": [
+      "hungarian",
+      "pop",
+      "radio"
+    ],
+    "audioRef": "DiazMentha Méreg",
+    "hint": "2025-ös rádiós toplistás magyar sláger."
+  },
+  {
+    "id": "hu_494",
+    "title": "Presszó",
+    "artist": "Dzsúdló",
+    "year": 2024,
+    "decade": 2020,
+    "tags": [
+      "hungarian",
+      "hiphop",
+      "pop"
+    ],
+    "audioRef": "Dzsúdló Presszó",
+    "hint": "Éjszakai, hangulatos kortárs trap-pop."
+  },
+  {
+    "id": "hu_495",
+    "title": "Szörnyeteg",
+    "artist": "Dzsúdló",
+    "year": 2022,
+    "decade": 2020,
+    "tags": [
+      "hungarian",
+      "hiphop",
+      "pop"
+    ],
+    "audioRef": "Dzsúdló Szörnyeteg",
+    "hint": "Sötét, karakteres modern sláger."
+  },
+  {
+    "id": "hu_496",
+    "title": "BEG",
+    "artist": "Beton.Hofi",
+    "year": 2024,
+    "decade": 2020,
+    "tags": [
+      "hungarian",
+      "hiphop",
+      "rap"
+    ],
+    "audioRef": "Beton.Hofi BEG",
+    "hint": "Ütős kortárs budapesti hiphop."
+  },
+  {
+    "id": "hu_497",
+    "title": "Celica",
+    "artist": "Manuel",
+    "year": 2025,
+    "decade": 2020,
+    "tags": [
+      "hungarian",
+      "rap",
+      "pop"
+    ],
+    "audioRef": "Manuel Celica",
+    "hint": "Streaming-listák élén szereplő modern magyar rap-pop sláger."
+  },
+  {
+    "id": "hu_498",
+    "title": "Csak",
+    "artist": "Pogány Induló",
+    "year": 2024,
+    "decade": 2020,
+    "tags": [
+      "hungarian",
+      "hiphop",
+      "rap"
+    ],
+    "audioRef": "Pogány Induló Csak",
+    "hint": "Old-school alap, nyers fiatal energia."
+  },
+  {
+    "id": "hu_499",
+    "title": "INTERREGNUM",
+    "artist": "Beton.Hofi",
+    "year": 2026,
+    "decade": 2020,
+    "tags": [
+      "hungarian",
+      "rap",
+      "hiphop"
+    ],
+    "audioRef": "Beton.Hofi INTERREGNUM",
+    "hint": "2026-os, toplistás magyar hiphop dal Beton.Hofitól."
+  },
+  {
+    "id": "hu_500",
+    "title": "Ugye, itt alszol?",
+    "artist": "TNT",
+    "year": 2026,
+    "decade": 2020,
+    "tags": [
+      "hungarian",
+      "pop",
+      "radio"
+    ],
+    "audioRef": "TNT Ugye, itt alszol?",
+    "hint": "Friss, 2026-os rádiós magyar sláger a visszatért TNT-től."
+  }
+]
