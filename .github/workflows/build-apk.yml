@@ -16,7 +16,10 @@ jobs:
           distribution: temurin
           java-version: '21'
       - name: Install Android SDK platform 37
-        run: yes | "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" "platforms;android-37" "build-tools;37.0.0" || yes | sdkmanager "platforms;android-37" "build-tools;37.0.0"
+        run: |
+          yes | "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" --licenses > /dev/null || true
+          ls "$ANDROID_HOME/platforms" || true
+          yes | "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" "platforms;android-37" "build-tools;37.0.0" || echo "android-37 platform nem elérhető, a Gradle próbálja letölteni"
       - name: Generate debug keystore if missing
         run: |
           if [ ! -f debug.keystore ]; then
